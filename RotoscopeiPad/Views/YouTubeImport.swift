@@ -60,10 +60,6 @@ struct VideoLinkImportSheet: View {
                           urlText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
             }
 
-            if isLoading {
-                Text("동영상을 여는 중이에요…")
-                    .foregroundStyle(.secondary)
-            }
             if let errorText {
                 Text(errorText)
                     .foregroundStyle(.red)
