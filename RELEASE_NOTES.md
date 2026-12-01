@@ -1,5 +1,157 @@
 # 팔랑북 릴리즈 노트
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+화면에서 겹치던 글을 걷어내 더 깔끔해졌어요
+의견은 피드백 보내기 한 곳에서 보내면 돼요
+보낸 의견이 몇 개 채택됐는지 볼 수 있어요
+
+### 앱스토어 (English)
+
+Screens are cleaner with repeated text removed
+Send all your feedback from one place
+See how many of your suggestions were adopted
+
+### 앱스토어 (日本語)
+
+重複していた表示を整理し、画面がすっきりしました
+ご意見は「フィードバックを送る」からまとめて送れます
+送った意見がいくつ採用されたか確認できます
+
+### 앱스토어 (简体中文)
+
+去除了重复信息，界面更清爽
+所有意见都可在一个地方发送
+可以查看你的建议被采纳了多少条
+
+### 앱스토어 (繁體中文)
+
+移除重複資訊，畫面更清爽
+所有意見都能在同一個地方傳送
+可以查看你的建議被採納了幾則
+
+### 앱스토어 (Español (México))
+
+Pantallas más limpias, sin textos repetidos
+Envía tus comentarios desde un solo lugar
+Consulta cuántas de tus sugerencias se adoptaron
+
+### 앱스토어 (Deutsch)
+
+Aufgeräumtere Ansichten ohne doppelte Texte
+Feedback sendest du jetzt an einer Stelle
+Sieh, wie viele deiner Vorschläge übernommen wurden
+
+### 앱스토어 (Français)
+
+Des écrans plus clairs, sans texte en double
+Envoyez vos retours depuis un seul endroit
+Voyez combien de vos suggestions ont été retenues
+
+### 앱스토어 (pt-BR)
+
+Telas mais limpas, sem textos repetidos
+Envie seu feedback de um só lugar
+Veja quantas sugestões suas foram adotadas
+
+### 앱스토어 (Italiano)
+
+Schermate più pulite, senza testi ripetuti
+Invia i tuoi commenti da un unico posto
+Vedi quanti tuoi suggerimenti sono stati accolti
+
+### 앱스토어 (en-GB)
+
+Screens are tidier with repeated text removed
+Send all your feedback from one place
+See how many of your suggestions were adopted
+
+### 앱스토어 (Русский)
+
+Убрали повторы, и экраны стали чище
+Все отзывы теперь отправляются из одного места
+Видно, сколько ваших идей мы приняли
+
+### 앱스토어 (ไทย)
+
+หน้าจอดูสะอาดขึ้น ไม่มีข้อความซ้ำ
+ส่งความคิดเห็นได้จากที่เดียว
+ดูได้ว่าความคิดเห็นของคุณได้รับเลือกกี่ข้อ
+
+### 앱스토어 (Tiếng Việt)
+
+Màn hình gọn gàng hơn, không còn chữ lặp lại
+Gửi góp ý ở một chỗ duy nhất
+Xem bao nhiêu góp ý của bạn đã được chọn
+
+### 앱스토어 (Čeština)
+
+Přehlednější obrazovky bez opakovaného textu
+Zpětnou vazbu pošlete z jednoho místa
+Uvidíte, kolik vašich návrhů jsme přijali
+
+### 앱스토어 (Dansk)
+
+Renere skærme uden gentagen tekst
+Send al din feedback fra ét sted
+Se hvor mange af dine forslag vi har brugt
+
+### 앱스토어 (Ελληνικά)
+
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+Στείλτε τα σχόλιά σας από ένα σημείο
+Δείτε πόσες προτάσεις σας υιοθετήθηκαν
+
+### 앱스토어 (Suomi)
+
+Selkeämmät näkymät ilman toistuvaa tekstiä
+Lähetä palaute yhdestä paikasta
+Näet, montako ehdotustasi on otettu käyttöön
+
+### 앱스토어 (Indonesia)
+
+Layar lebih rapi tanpa teks berulang
+Kirim masukan dari satu tempat saja
+Lihat berapa saran Anda yang sudah diterima
+
+### 앱스토어 (Norsk bokmål)
+
+Ryddigere skjermer uten gjentatt tekst
+Send all tilbakemelding fra ett sted
+Se hvor mange av forslagene dine vi har brukt
+
+### 앱스토어 (Nederlands)
+
+Rustigere schermen zonder dubbele tekst
+Stuur al je feedback vanaf één plek
+Zie hoeveel van je suggesties zijn overgenomen
+
+### 앱스토어 (Polski)
+
+Czytelniejsze ekrany bez powtarzanych tekstów
+Opinie wyślesz teraz z jednego miejsca
+Zobacz, ile Twoich sugestii przyjęliśmy
+
+### 앱스토어 (Svenska)
+
+Renare skärmar utan upprepad text
+Skicka all feedback från ett ställe
+Se hur många av dina förslag vi har använt
+
+### 앱스토어 (Türkçe)
+
+Tekrarlanan yazılar kaldırıldı, ekranlar daha sade
+Tüm geri bildirimini tek yerden gönder
+Önerilerinden kaçının kabul edildiğini gör
+
+### 앱스토어 (아랍어)
+
+شاشات أوضح بلا نصوص مكررة
+أرسل ملاحظاتك كلها من مكان واحد
+اعرف عدد اقتراحاتك التي تم اعتمادها
+
 ## 1.0.7
 
 ### 앱스토어 (한국어)
