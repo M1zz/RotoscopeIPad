@@ -84,7 +84,7 @@ Draw a flipbook that moves
 
 ### 키워드
 
-animator,animation maker,learn to draw,animate,motion,stamp,trace,stopmotion,doodle,cartoon,frames
+animator,maker,learn,animate,motion,stamp,trace,stopmotion,doodle,cartoon,frames,coloring,toddler
 
 ### 프로모션 텍스트
 
@@ -735,7 +735,7 @@ Palang Book: วาดการ์ตูนเด็ก
 
 ### 키워드
 
-ระบายสี,วาดรูป,เด็ก,อนุบาล,แอนิเมชัน,ตราประทับ,ลายเส้น,สมุดภาพ,ศิลปะ,สต็อปโมชัน,ขีดเขียน,เด็กเล็ก
+ระบายสี,วาดรูป,อนุบาล,แอนิเมชัน,ตราประทับ,ลายเส้น,สมุดภาพ,ศิลปะ,สต็อปโมชัน,ขีดเขียน,เด็กเล็ก,ฝึกวาด
 
 ### 프로모션 텍스트
 
@@ -786,7 +786,7 @@ Vẽ theo nét, tranh chuyển động
 
 ### 키워드
 
-tô màu,vẽ tranh,trẻ em,mầm non,bé tập vẽ,con dấu,sáng tạo,nghệ thuật,tô theo,stop motion,hoạt hình
+tô màu,trẻ em,mầm non,mẫu giáo,con dấu,sáng tạo,nghệ thuật,stop motion,thiếu nhi,hội họa,lật trang
 
 ### 프로모션 텍스트
 
@@ -888,7 +888,7 @@ Tegn efter, så bevæger det sig
 
 ### 키워드
 
-tegne,male,børn,farvelægning,børnehave,stempler,kreativ,krible,kunst,animation,stopmotion,småbørn
+tegning,male,unger,farvelægning,børnehave,stempler,kreativ,krible,kunst,animation,stopmotion,småbørn
 
 ### 프로모션 텍스트
 
@@ -1092,7 +1092,7 @@ Tegn etter, så beveger det seg
 
 ### 키워드
 
-tegne,male,barn,fargelegging,barnehage,stempler,kreativ,krafse,kunst,animasjon,stopmotion,småbarn
+tegning,male,unger,fargelegging,barnehage,stempler,kreativ,krafse,kunst,animasjon,stopmotion,småbarn
 
 ### 프로모션 텍스트
 
@@ -1143,7 +1143,7 @@ Overtrekken en laten bewegen
 
 ### 키워드
 
-tekenen,kleuren,kinderen,peuter,kleuter,stempels,knutselen,krabbel,kunst,animatie,stopmotion
+tekenen,kleuren,kinderen,peuter,kleuter,stempels,knutselen,krabbel,kunst,animatie,stopmotion,kids
 
 ### 프로모션 텍스트
 
@@ -1245,7 +1245,7 @@ Rita av och se det röra sig
 
 ### 키워드
 
-måla,barn,förskola,stämplar,pyssel,kreativ,konst,animation,stopmotion,småbarn,klottra,teckna,flipbok
+måla,förskola,stämplar,pyssel,kreativ,konst,animation,stopmotion,småbarn,klottra,teckna,flipbok
 
 ### 프로모션 텍스트
 
@@ -1296,7 +1296,7 @@ Palang Book: Çocuk Animasyonu
 
 ### 키워드
 
-çizim,boyama,resim,okul öncesi,damga,karalama,sanat,çizgi film,bebek,oyun,yaratıcı,stop motion
+çizim,boyama,resim,okul öncesi,damga,karalama,sanat,çizgi film,bebek,oyun,yaratıcı,stop motion,kreş
 
 ### 프로모션 텍스트
 
