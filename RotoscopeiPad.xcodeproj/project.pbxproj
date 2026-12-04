@@ -40,7 +40,9 @@
 		D115A3F0D2A184F36A0DC3AC /* RotoscopeiPadSupportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 925FF54F8FD6B11267BD271D /* RotoscopeiPadSupportView.swift */; };
 		E5A1000000000000000000A2 /* FirstRunOnboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000A1 /* FirstRunOnboarding.swift */; };
 		5A6E000000000000000000A2 /* StagePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A1 /* StagePalette.swift */; };
+		5A6E000000000000000000A6 /* LegacyHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A5 /* LegacyHomeView.swift */; };
 		5A6E000000000000000000A4 /* PageStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A3 /* PageStrip.swift */; };
+		5A6E000000000000000000A8 /* LegacyEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A7 /* LegacyEditorView.swift */; };
 		E5A1000000000000000000B2 /* PalangTips.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000B1 /* PalangTips.swift */; };
 		E5A1000000000000000000C2 /* PalangShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000C1 /* PalangShortcuts.swift */; };
 		E5A1000000000000000000D2 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000D1 /* AppShortcuts.xcstrings */; };
@@ -93,7 +95,9 @@
 		B10000A0 /* Flipbooks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flipbooks.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000A1 /* FirstRunOnboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstRunOnboarding.swift; sourceTree = "<group>"; };
 		5A6E000000000000000000A1 /* StagePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StagePalette.swift; sourceTree = "<group>"; };
+		5A6E000000000000000000A5 /* LegacyHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyHomeView.swift; sourceTree = "<group>"; };
 		5A6E000000000000000000A3 /* PageStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageStrip.swift; sourceTree = "<group>"; };
+		5A6E000000000000000000A7 /* LegacyEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyEditorView.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000B1 /* PalangTips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalangTips.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000C1 /* PalangShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalangShortcuts.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000D1 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
@@ -192,7 +196,9 @@
 				F7EE0A010000000000000003 /* UnlockSheet.swift */,
 				E5A1000000000000000000A1 /* FirstRunOnboarding.swift */,
 				5A6E000000000000000000A1 /* StagePalette.swift */,
+				5A6E000000000000000000A5 /* LegacyHomeView.swift */,
 				5A6E000000000000000000A3 /* PageStrip.swift */,
+				5A6E000000000000000000A7 /* LegacyEditorView.swift */,
 				E5A1000000000000000000B1 /* PalangTips.swift */,
 			);
 			path = Views;
@@ -380,7 +386,9 @@
 				D115A3F0D2A184F36A0DC3AC /* RotoscopeiPadSupportView.swift in Sources */,
 				E5A1000000000000000000A2 /* FirstRunOnboarding.swift in Sources */,
 				5A6E000000000000000000A2 /* StagePalette.swift in Sources */,
+				5A6E000000000000000000A6 /* LegacyHomeView.swift in Sources */,
 				5A6E000000000000000000A4 /* PageStrip.swift in Sources */,
+				5A6E000000000000000000A8 /* LegacyEditorView.swift in Sources */,
 				E5A1000000000000000000B2 /* PalangTips.swift in Sources */,
 				E5A1000000000000000000C2 /* PalangShortcuts.swift in Sources */,
 			);
@@ -568,7 +576,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.63.1;
+				minimumVersion = 3.65.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

@@ -17,6 +17,9 @@ import LeeoKit
 
 extension RotoscopeiPadSpec {
     static var roadmap: [LeeoRoadmapItem] {[
+        // 미리 써 보기: 새 화면 짜임(밤 무대 홈 · 장 띠가 있는 그리는 화면). 기본은 꺼짐.
+        .newDesign(),
+
         // MARK: 만들고 있어요
         .init(id: "gift", status: .building,
               title: NSLocalizedString("평생 이용권 선물하기", comment: "Roadmap item: gift the lifetime pass"),

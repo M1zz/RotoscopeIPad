@@ -34,6 +34,8 @@ struct ContentView: View {
     private let nextPageTip = NextPageTip()
     @ObservedObject private var shortcuts = ShortcutRouter.shared
     private let dubTip = DubTip()
+    /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인. 꺼져 있으면 지금 화면(Legacy…)을 보인다.
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     var body: some View {
         screen
@@ -83,7 +85,11 @@ struct ContentView: View {
     /// The editor while a work is open, the home grid otherwise.
     private var screen: some View {
         VStack(spacing: 0) {
-            if project.isOpen {
+            if project.isOpen, !newDesign {
+                LegacyEditorView(askClear: $askClear, showTransport: $showTransport,
+                                 nextPageTip: nextPageTip, dubTip: dubTip,
+                                 onNext: nextPage, onExport: runExport)
+            } else if project.isOpen {
                 toolbar
                 HStack(spacing: 0) {
                     canvasArea
@@ -95,18 +101,35 @@ struct ContentView: View {
                         withAnimation { showTransport = false }
                     }
                 }
-            } else {
+            } else if newDesign {
                 HomeView()
+            } else {
+                LegacyHomeView()
             }
         }
-        .background(project.isOpen ? AnyView(Stage.bar.ignoresSafeArea()) : AnyView(Stage.backdrop))
+        .background {
+            if newDesign {
+                if project.isOpen { Stage.bar.ignoresSafeArea() } else { Stage.backdrop }
+            }
+        }
     }
 
     private var showsTransport: Bool { showTransport && !project.isSketchbook }
 
     @ViewBuilder
     private var settingsGear: some View {
-        if !project.isOpen {
+        if !project.isOpen, !newDesign {
+            // 지금 홈의 톱니바퀴 (새 디자인을 켜지 않았을 때).
+            Button { showSupport = true } label: {
+                Image(systemName: "gearshape")
+                    .font(.system(size: 26))
+                    .frame(width: 48, height: 48)
+            }
+            .buttonStyle(.bordered)
+            .accessibilityLabel(Text("설정"))
+            .padding(.trailing, 16)
+            .padding(.top, 8)
+        } else if !project.isOpen {
             Button { showSupport = true } label: {
                 Image(systemName: "gearshape.fill")
                     .font(.system(size: 24))
@@ -568,7 +591,7 @@ struct ContentView: View {
     // MARK: - VoiceOver names
     // The screen has no words for pre-readers, so every icon needs a spoken one.
 
-    private static func colorName(_ hex: String) -> Text {
+    static func colorName(_ hex: String) -> Text {
         switch hex {
         case "FF3B30": return Text("빨강")
         case "FF9500": return Text("주황")
@@ -585,7 +608,7 @@ struct ContentView: View {
     }
 
     /// Brush presets are ordered thin → thick.
-    private static func brushSizeLabel(_ value: Double) -> Text {
+    static func brushSizeLabel(_ value: Double) -> Text {
         switch RotoProject.widthPresets.firstIndex(where: { abs($0.value - value) < 0.0005 }) {
         case 0:  return Text("가는 붓")
         case 1:  return Text("보통 붓")
@@ -594,7 +617,7 @@ struct ContentView: View {
     }
 
     /// Stamp sizes are ordered small → big.
-    private static func stampSizeLabel(_ value: Double) -> Text {
+    static func stampSizeLabel(_ value: Double) -> Text {
         switch RotoProject.stampSizePresets.firstIndex(where: { abs($0 - value) < 0.001 }) {
         case 0:  return Text("작은 도장")
         case 1:  return Text("중간 도장")
