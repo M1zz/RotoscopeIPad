@@ -25,7 +25,7 @@ struct VideoLinkImportSheet: View {
         VStack(spacing: 24) {
             Image(systemName: "link.circle.fill")
                 .font(.system(size: 52))
-                .foregroundStyle(.indigo)
+                .foregroundStyle(Color.accentColor)
 
             TextField("https://…", text: $urlText)
                 .textFieldStyle(.roundedBorder)

@@ -5,13 +5,13 @@ import TipKit
 /// the first stroke ("now turn the page"), and after a few pages ("add your
 /// voice"). Each disappears for good once the button it points at is used.
 
-/// Points at the orange "draw the next picture" button.
+/// Points at the "draw the next picture" button (pencil and arrow).
 struct NextPageTip: Tip {
     /// Donated whenever a stroke or stamp lands on the page.
     static let drewOnPage = Tips.Event(id: "drewOnPage")
 
     var title: Text { Text("다음 장 그리기") }
-    var message: Text? { Text("한 장을 다 그렸으면 주황 버튼을 눌러 다음 그림을 그려요.") }
+    var message: Text? { Text("한 장을 다 그렸으면 연필 버튼을 눌러 다음 그림을 그려요.") }
     var image: Image? { Image(systemName: "pencil.and.outline") }
 
     var rules: [Rule] {

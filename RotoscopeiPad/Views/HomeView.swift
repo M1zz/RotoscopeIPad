@@ -2,9 +2,10 @@ import AppIntents
 import SwiftUI
 import LeeoKit
 
-/// Icon-only home screen: every card sits in one grid. When everything fits
-/// the grid fills the screen with no scrolling at all; only when there are
-/// more projects than cells does the grid scroll vertically.
+/// Icon-only home screen on the night stage, in three rows, each marked by
+/// one picture instead of a word:
+/// my drawings (new paper first) · trace-along sets · draw over a video.
+/// The last two are flipbooks, which a grown-up opens in Settings.
 struct HomeView: View {
     @EnvironmentObject var project: RotoProject
     @EnvironmentObject var store: LeeoStore
@@ -16,79 +17,72 @@ struct HomeView: View {
     /// Off: just the sketchbook. A grown-up opens flipbooks in Settings.
     @AppStorage(Flipbooks.key) private var flipbooksOpen = false
 
-    /// Everything shown on the home grid, in display order.
-    private enum Item: Identifiable {
-        case camera            // shoot a new video
-        case video             // pick a video from Photos
-        case link              // paste a video URL (parent enters it)
-        case blank             // 빈 화면: empty white flipbook, no video
-        case picture(URL)      // a grown-up's picture to draw over
-        case preset(GuidePreset)
-        case project(URL)
+    /// Sizes that follow the screen (iPad either way up, or a phone): the
+    /// three rows grow to fill the height, so everything is as big as a
+    /// small hand could want and no stage is left empty below.
+    struct Metrics: Equatable {
+        static let rowSpacing: CGFloat = 28
+        static let markHeight: CGFloat = 34
+        static let markSpacing: CGFloat = 12
+        static let bottom: CGFloat = 24
 
-        var id: String {
-            switch self {
-            case .camera: return "camera"
-            case .video: return "video"
-            case .link: return "link"
-            case .blank: return "blank"
-            case .picture(let url): return "picture-\(url.path)"
-            case .preset(let p): return "preset-\(p.id)"
-            case .project(let url): return url.path
+        let pad: CGFloat
+        let gap: CGFloat
+        /// A card in "my drawings": big, and the next one peeks in from the edge.
+        let mine: CGSize
+        let traceColumns: Int
+        let pillHeight: CGFloat
+
+        /// `sets` is how many trace-along cards there are (0 when flipbooks are closed).
+        init(size: CGSize, sets: Int) {
+            let width = size.width
+            let phone = width < 500
+            pad = phone ? 16 : 24
+            gap = phone ? 12 : 16
+            let p = pad, g = gap
+            let minPill: CGFloat = phone ? 56 : 76
+            let minMine: CGFloat = 112
+            // No taller than this, so two cards and a peek of the third still show.
+            let maxMine = (width - p * 2) / 2.4 * 0.75
+
+            func traceHeight(_ columns: Int) -> CGFloat {
+                let w = (width - p * 2 - g * CGFloat(columns - 1)) / CGFloat(columns)
+                let rows = CGFloat((sets + columns - 1) / columns)
+                return rows * w * 0.75 + max(rows - 1, 0) * g
             }
+            // Everything but the cards: three marks, the space between rows, the bottom.
+            let chrome = 3 * (Self.markHeight + Self.markSpacing) + 2 * Self.rowSpacing + Self.bottom
+            // The fewest columns (the biggest cards) that still leave room for the other rows.
+            let fallback = phone ? 3 : 5
+            let columns = (2...fallback).first {
+                size.height - chrome - traceHeight($0) >= minMine + minPill
+            } ?? fallback
+            let room = size.height - chrome - traceHeight(columns)
+
+            traceColumns = columns
+            pillHeight = min(max(room * 0.22, minPill), 120)
+            let h = sets == 0 ? max((width - p * 2) / 3.3, 150) * 0.75
+                              : min(max(room - pillHeight, minMine), maxMine)
+            mine = CGSize(width: h / 0.75, height: h)
         }
     }
-
-    private var items: [Item] {
-        var list: [Item] = [.blank] + pictures.map { .picture($0) }
-        if flipbooksOpen {
-            if CameraVideoPicker.isAvailable { list.append(.camera) }
-            list.append(.video)
-            // Remote kill switch: the link card can be hidden without an update.
-            if LeeoRemoteFlags.isEnabled(PalangFlag.videoLinkImport) { list.append(.link) }
-            list += PresetLibrary.all.map { .preset($0) }
-        }
-        list += projects.map { .project($0) }
-        return list
-    }
-
-    private struct GridLayout {
-        var columns: Int
-        var fitRows: Int      // rows that fit on screen without scrolling
-        var cellHeight: CGFloat
-    }
-
-    private let cellSpacing: CGFloat = 20
-    private let outerPadding: CGFloat = 24
 
     var body: some View {
         GeometryReader { geo in
-            let all = items
-            let layout = gridLayout(for: geo.size)
-
-            if all.count <= layout.columns * layout.fitRows {
-                // Everything fits: a fixed grid fills the screen, no scrolling.
-                fixedGrid(all, layout: layout)
-                    .padding(outerPadding)
-                    .frame(width: geo.size.width, height: geo.size.height)
-            } else {
-                // Too many projects for one screen: same cells, scrolls.
-                ScrollView {
-                    LazyVGrid(columns: Array(repeating: GridItem(.flexible(),
-                                                                 spacing: cellSpacing),
-                                             count: layout.columns),
-                              spacing: cellSpacing) {
-                        ForEach(all) { item in
-                            cell(item)
-                                .frame(height: layout.cellHeight)
-                        }
+            let m = Metrics(size: geo.size, sets: flipbooksOpen ? PresetLibrary.all.count : 0)
+            ScrollView {
+                VStack(alignment: .leading, spacing: Metrics.rowSpacing) {
+                    section("pencil.and.scribble", m) { mine(m) }
+                    if flipbooksOpen {
+                        section("pencil.tip.crop.circle.badge.plus", m) { traceGrid(m) }
+                        section("movieclapper.fill", m) { videoRow(m) }
                     }
-                    .padding(outerPadding)
                 }
+                .padding(.bottom, Metrics.bottom)
             }
         }
         // Room for the settings gear (top right) so it never sits on a card.
-        .padding(.top, 56)
+        .padding(.top, 64)
         .onAppear(perform: reload)
         .onReceive(NotificationCenter.default.publisher(for: RotoProject.projectsDidChange)) { _ in
             reload()
@@ -111,62 +105,48 @@ struct HomeView: View {
         pictures = PictureLibrary.list()
     }
 
-    // MARK: - Grid geometry
+    // MARK: - Rows
 
-    /// Fits as many equal cells as the screen allows.
-    private func gridLayout(for size: CGSize) -> GridLayout {
-        let width = max(size.width - outerPadding * 2, 200)
-        let columns = max(2, Int((width + cellSpacing) / (230 + cellSpacing)))
-        let cellW = (width - cellSpacing * CGFloat(columns - 1)) / CGFloat(columns)
-        let cellH = cellW * 0.72
-        let height = max(size.height - outerPadding * 2, 1)
-        let fitRows = max(1, Int((height + cellSpacing) / (cellH + cellSpacing)))
-        return GridLayout(columns: columns, fitRows: fitRows, cellHeight: cellH)
-    }
-
-    /// The no-scroll layout: rows stretch so the cells fill the screen.
-    private func fixedGrid(_ all: [Item], layout: GridLayout) -> some View {
-        VStack(spacing: cellSpacing) {
-            ForEach(0..<layout.fitRows, id: \.self) { row in
-                HStack(spacing: cellSpacing) {
-                    ForEach(0..<layout.columns, id: \.self) { col in
-                        let i = row * layout.columns + col
-                        Group {
-                            if i < all.count {
-                                cell(all[i])
-                            } else {
-                                Color.clear
-                            }
-                        }
-                        .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    }
-                }
-                .frame(maxHeight: .infinity)
-            }
+    /// One row: its picture, then what's in it.
+    private func section(_ symbol: String, _ m: Metrics,
+                         @ViewBuilder content: () -> some View) -> some View {
+        VStack(alignment: .leading, spacing: Metrics.markSpacing) {
+            Image(systemName: symbol)
+                .font(.system(size: 28, weight: .semibold))
+                .foregroundStyle(Stage.stageInk)
+                .frame(height: Metrics.markHeight)
+                .padding(.horizontal, m.pad)
+                .accessibilityHidden(true)
+            content()
         }
     }
 
-    // MARK: - Cells
+    /// My drawings: new paper, a grown-up's pictures to draw over, then every work.
+    /// With flipbooks open it's one row that slides sideways, so the rows
+    /// below stay in sight; a sketchbook-only home lets the cards wrap.
+    @ViewBuilder
+    private func mine(_ m: Metrics) -> some View {
+        if flipbooksOpen {
+            ScrollView(.horizontal, showsIndicators: false) {
+                LazyHStack(spacing: m.gap) {
+                    mineCards.frame(width: m.mine.width, height: m.mine.height)
+                }
+                .padding(.horizontal, m.pad)
+            }
+            .frame(height: m.mine.height)
+        } else {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: m.mine.width * 0.8), spacing: m.gap)],
+                      spacing: m.gap) {
+                mineCards.aspectRatio(4 / 3, contentMode: .fit)
+            }
+            .padding(.horizontal, m.pad)
+        }
+    }
 
     @ViewBuilder
-    private func cell(_ item: Item) -> some View {
-        switch item {
-        case .camera:
-            createCell("camera.fill", tint: .blue, label: "동영상 찍기", locked: !videoAllowed) {
-                startVideo { project.showCameraPicker = true }
-            }
-        case .video:
-            createCell("video.fill", tint: .green, label: "사진에서 동영상 가져오기",
-                       locked: !videoAllowed) {
-                startVideo { project.showPhotoPicker = true }
-            }
-        case .link:
-            createCell("link", tint: .indigo, label: "동영상 링크 열기", locked: !videoAllowed) {
-                startVideo { project.showLinkImport = true }
-            }
-        case .blank:
-            blankCell
-        case .picture(let url):
+    private var mineCards: some View {
+        blankCell
+        ForEach(pictures, id: \.path) { url in
             Button {
                 if canAddProject() { project.createFromPicture(url, faded: picturesFaded) }
             } label: {
@@ -174,21 +154,8 @@ struct HomeView: View {
             }
             .buttonStyle(.plain)
             .accessibilityLabel(Text("그림 위에 그리기"))
-        case .preset(let preset):
-            let locked = !FreeTier.isFree(preset) && !store.gate.allows(FreeTier.premiumPresetKey)
-            Button {
-                if locked {
-                    lock = .presets
-                } else if canAddProject() {
-                    project.createFromPreset(preset)
-                }
-            } label: {
-                presetCard(preset, locked: locked)
-            }
-            .buttonStyle(.plain)
-            .accessibilityLabel(Text("따라 그리기 \(presetNumber(preset))"))
-            .accessibilityValue(locked ? Text("잠김") : Text(verbatim: ""))
-        case .project(let dir):
+        }
+        ForEach(projects, id: \.path) { dir in
             Button { project.openProject(at: dir) } label: {
                 thumbnail(for: dir)
             }
@@ -204,6 +171,52 @@ struct HomeView: View {
                 }
             }
         }
+    }
+
+    /// Trace along: every guide set. A locked one is dimmed and wears a lock.
+    private func traceGrid(_ m: Metrics) -> some View {
+        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: m.gap), count: m.traceColumns),
+                  spacing: m.gap) {
+            ForEach(PresetLibrary.all) { preset in
+                let locked = !FreeTier.isFree(preset) && !store.gate.allows(FreeTier.premiumPresetKey)
+                Button {
+                    if locked {
+                        lock = .presets
+                    } else if canAddProject() {
+                        project.createFromPreset(preset)
+                    }
+                } label: {
+                    presetCard(preset, locked: locked)
+                        .aspectRatio(4 / 3, contentMode: .fit)
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(Text("따라 그리기 \(presetNumber(preset))"))
+                .accessibilityValue(locked ? Text("잠김") : Text(verbatim: ""))
+            }
+        }
+        .padding(.horizontal, m.pad)
+    }
+
+    /// Draw over a video: shoot one, pick one, or open a link. Three of a kind.
+    private func videoRow(_ m: Metrics) -> some View {
+        HStack(spacing: m.gap) {
+            if CameraVideoPicker.isAvailable {
+                videoPill("camera.fill", label: "동영상 찍기") {
+                    startVideo { project.showCameraPicker = true }
+                }
+            }
+            videoPill("video.fill", label: "사진에서 동영상 가져오기") {
+                startVideo { project.showPhotoPicker = true }
+            }
+            // Remote kill switch: the link pill can be hidden without an update.
+            if LeeoRemoteFlags.isEnabled(PalangFlag.videoLinkImport) {
+                videoPill("link", label: "동영상 링크 열기") {
+                    startVideo { project.showLinkImport = true }
+                }
+            }
+        }
+        .frame(height: m.pillHeight)
+        .padding(.horizontal, m.pad)
     }
 
     // MARK: - Free tier
@@ -230,11 +243,11 @@ struct HomeView: View {
 
     private func lockBadge() -> some View {
         Image(systemName: "lock.fill")
-            .font(.system(size: 18, weight: .bold))
-            .foregroundStyle(.white)
+            .font(.system(size: 16, weight: .bold))
+            .foregroundStyle(Stage.stageInk)
             .padding(8)
-            .background(Circle().fill(Color.gray))
-            .padding(8)
+            .background(Circle().fill(Stage.stage))
+            .padding(6)
     }
 
     /// 1-based position of a guide set on the home grid, for VoiceOver.
@@ -242,29 +255,25 @@ struct HomeView: View {
         (PresetLibrary.all.firstIndex { $0.id == preset.id } ?? 0) + 1
     }
 
-    private func createCell(_ symbol: String, tint: Color, label: LocalizedStringKey,
-                            locked: Bool = false,
-                            action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            VStack(spacing: 10) {
-                Image(systemName: symbol)
-                    .font(.system(size: 44))
-                Image(systemName: "plus")
-                    .font(.system(size: 28, weight: .bold))
-            }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
+    private func videoPill(_ symbol: String, label: LocalizedStringKey,
+                           action: @escaping () -> Void) -> some View {
+        let locked = !videoAllowed
+        return Button(action: action) {
+            Image(systemName: symbol)
+                .font(.system(size: 34, weight: .semibold))
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .opacity(locked ? 0.5 : 1)
         }
-        .buttonStyle(.borderedProminent)
-        .tint(tint)
-        .overlay(alignment: .topTrailing) {
+        .buttonStyle(StripButtonStyle(fill: Stage.stageLight, ink: Stage.stageInk))
+        .overlay(alignment: .trailing) {
             if locked { lockBadge() }
         }
         .accessibilityLabel(Text(label))
         .accessibilityValue(locked ? Text("잠김") : Text(verbatim: ""))
     }
 
-    /// 빈 화면: a plain white page with a big plus — a new project that starts
-    /// from nothing, just empty pages to draw on.
+    /// 새 종이: a sky outline with a big plus. A new work that starts from
+    /// nothing, just an empty page to draw on.
     private var blankCell: some View {
         Button {
             guard canAddProject() else { return }
@@ -272,84 +281,63 @@ struct HomeView: View {
             // Teach Siri that starting a blank flipbook is something this app does.
             IntentDonationManager.shared.donate(intent: NewBlankFlipbookIntent())
         } label: {
-            ZStack {
-                Color.white
-                VStack(spacing: 12) {
-                    Image(systemName: "plus")
-                        .font(.system(size: 52, weight: .bold))
-                    Image(systemName: "pencil.and.outline")
-                        .font(.system(size: 30))
-                }
-                .foregroundStyle(Color.gray.opacity(0.55))
-            }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .clipShape(RoundedRectangle(cornerRadius: 16))
-            .overlay(RoundedRectangle(cornerRadius: 16)
-                .strokeBorder(Color.gray.opacity(0.45),
-                              style: StrokeStyle(lineWidth: 2, dash: [7, 5])))
+            Image(systemName: "plus")
+                .font(.system(size: 52, weight: .bold))
+                .foregroundStyle(Stage.sky)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
+                    .strokeBorder(Stage.sky, lineWidth: 3))
+                .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .accessibilityLabel(Text("빈 종이 스케치북 만들기"))
     }
 
-    /// A guide set card: the mid-animation pose on a white page, with a
-    /// dashed border and a pencil badge that say "trace me" without words.
+    /// A guide set card: the mid-animation pose on white paper.
     private func presetCard(_ preset: GuidePreset, locked: Bool) -> some View {
-        ZStack(alignment: .bottomTrailing) {
-            Color.white
-                .overlay {
-                    if let thumb = preset.thumbnail {
-                        Image(uiImage: thumb)
-                            .resizable()
-                            .aspectRatio(contentMode: .fit)
-                            .padding(10)
-                    }
+        Stage.paper
+            .overlay {
+                if let thumb = preset.thumbnail {
+                    Image(uiImage: thumb)
+                        .resizable()
+                        .aspectRatio(contentMode: .fit)
+                        .padding(10)
                 }
-            if locked {
-                lockBadge()
-            } else {
-                Image(systemName: "pencil.tip.crop.circle.badge.plus")
-                    .font(.system(size: 26))
-                    .foregroundStyle(.white, .orange)
-                    .padding(8)
             }
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .clipShape(RoundedRectangle(cornerRadius: 16))
-        .overlay(RoundedRectangle(cornerRadius: 16)
-            .strokeBorder(Color.orange.opacity(0.6),
-                          style: StrokeStyle(lineWidth: 2, dash: [7, 5])))
+            .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+            .opacity(locked ? 0.5 : 1)
+            .overlay(alignment: .bottomTrailing) {
+                if locked { lockBadge() }
+            }
     }
 
-    /// A grown-up's picture, the way it will lie on the page, with the
-    /// same dashed "draw on me" border and a plus.
+    /// A grown-up's picture, the way it will lie on the page, with a plus:
+    /// "start a new drawing on me".
     private func pictureCard(_ url: URL) -> some View {
-        ZStack(alignment: .bottomTrailing) {
-            Color.white
-                .overlay {
-                    if let image = PictureLibrary.thumbnail(url) {
-                        Image(uiImage: image)
-                            .resizable()
-                            .aspectRatio(contentMode: .fit)
-                            .opacity(picturesFaded ? PictureLibrary.fadedOpacity : 1)
-                    }
+        Stage.paper
+            .overlay {
+                if let image = PictureLibrary.thumbnail(url) {
+                    Image(uiImage: image)
+                        .resizable()
+                        .aspectRatio(contentMode: .fit)
+                        .opacity(picturesFaded ? PictureLibrary.fadedOpacity : 1)
                 }
-            Image(systemName: "plus.circle.fill")
-                .font(.system(size: 30))
-                .foregroundStyle(.white, Color.gray.opacity(0.7))
-                .padding(8)
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .clipShape(RoundedRectangle(cornerRadius: 16))
-        .overlay(RoundedRectangle(cornerRadius: 16)
-            .strokeBorder(Color.gray.opacity(0.45),
-                          style: StrokeStyle(lineWidth: 2, dash: [7, 5])))
+            }
+            .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+            .overlay(alignment: .bottomTrailing) {
+                Image(systemName: "plus")
+                    .font(.system(size: 16, weight: .bold))
+                    .foregroundStyle(Stage.stageInk)
+                    .padding(8)
+                    .background(Circle().fill(Stage.stage))
+                    .padding(6)
+            }
     }
 
     private func thumbnail(for dir: URL) -> some View {
         Group {
             if let ui = RotoProject.thumbnail(for: dir) {
-                Color.clear
+                Stage.paper
                     .overlay(
                         Image(uiImage: ui)
                             .resizable()
@@ -358,14 +346,12 @@ struct HomeView: View {
             } else {
                 Image(systemName: "film")
                     .font(.system(size: 44))
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Stage.stage.opacity(0.5))
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .background(Color.gray.opacity(0.12))
+                    .background(Stage.paper)
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .clipShape(RoundedRectangle(cornerRadius: 16))
-        .overlay(RoundedRectangle(cornerRadius: 16)
-            .stroke(Color.primary.opacity(0.12), lineWidth: 1))
+        .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 }

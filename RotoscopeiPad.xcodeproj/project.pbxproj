@@ -39,6 +39,8 @@
 		B10000A1 /* Flipbooks.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000A0 /* Flipbooks.swift */; };
 		D115A3F0D2A184F36A0DC3AC /* RotoscopeiPadSupportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 925FF54F8FD6B11267BD271D /* RotoscopeiPadSupportView.swift */; };
 		E5A1000000000000000000A2 /* FirstRunOnboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000A1 /* FirstRunOnboarding.swift */; };
+		5A6E000000000000000000A2 /* StagePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A1 /* StagePalette.swift */; };
+		5A6E000000000000000000A4 /* PageStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A3 /* PageStrip.swift */; };
 		E5A1000000000000000000B2 /* PalangTips.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000B1 /* PalangTips.swift */; };
 		E5A1000000000000000000C2 /* PalangShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000C1 /* PalangShortcuts.swift */; };
 		E5A1000000000000000000D2 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000D1 /* AppShortcuts.xcstrings */; };
@@ -90,6 +92,8 @@
 		B1000090 /* Stamps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stamps.swift; sourceTree = "<group>"; };
 		B10000A0 /* Flipbooks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flipbooks.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000A1 /* FirstRunOnboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstRunOnboarding.swift; sourceTree = "<group>"; };
+		5A6E000000000000000000A1 /* StagePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StagePalette.swift; sourceTree = "<group>"; };
+		5A6E000000000000000000A3 /* PageStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageStrip.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000B1 /* PalangTips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalangTips.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000C1 /* PalangShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalangShortcuts.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000D1 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
@@ -187,6 +191,8 @@
 				925FF54F8FD6B11267BD271D /* RotoscopeiPadSupportView.swift */,
 				F7EE0A010000000000000003 /* UnlockSheet.swift */,
 				E5A1000000000000000000A1 /* FirstRunOnboarding.swift */,
+				5A6E000000000000000000A1 /* StagePalette.swift */,
+				5A6E000000000000000000A3 /* PageStrip.swift */,
 				E5A1000000000000000000B1 /* PalangTips.swift */,
 			);
 			path = Views;
@@ -373,6 +379,8 @@
 				4BDB97D041044798868D72C9 /* RotoscopeiPadRoadmap.swift in Sources */,
 				D115A3F0D2A184F36A0DC3AC /* RotoscopeiPadSupportView.swift in Sources */,
 				E5A1000000000000000000A2 /* FirstRunOnboarding.swift in Sources */,
+				5A6E000000000000000000A2 /* StagePalette.swift in Sources */,
+				5A6E000000000000000000A4 /* PageStrip.swift in Sources */,
 				E5A1000000000000000000B2 /* PalangTips.swift in Sources */,
 				E5A1000000000000000000C2 /* PalangShortcuts.swift in Sources */,
 			);
@@ -438,6 +446,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = RotoscopeiPad/RotoscopeiPad.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 11;
@@ -461,6 +470,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = RotoscopeiPad/RotoscopeiPad.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 11;
@@ -558,7 +568,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.60.0;
+				minimumVersion = 3.63.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

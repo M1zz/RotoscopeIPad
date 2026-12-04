@@ -145,6 +145,7 @@ struct DrawingInputBridge: UIViewRepresentable {
 /// with the transparent UIKit input view layered on top.
 struct CanvasView: View {
     @EnvironmentObject var project: RotoProject
+    @Environment(\.colorSchemeContrast) private var contrast
 
     var body: some View {
         GeometryReader { geo in
@@ -156,7 +157,7 @@ struct CanvasView: View {
                     // on shows the real video.
                     if !project.isPlaying {
                         Rectangle()
-                            .fill(Color.white)
+                            .fill(Stage.paper)
                             .aspectRatio(img.size.width / max(img.size.height, 1),
                                          contentMode: .fit)
                     }
@@ -168,7 +169,7 @@ struct CanvasView: View {
                     // White flipbook page (blank, preset, or a video playing
                     // with its background hidden).
                     Rectangle()
-                        .fill(Color.white)
+                        .fill(Stage.paper)
                         .aspectRatio(project.canvasSize.width / project.canvasSize.height,
                                      contentMode: .fit)
                     // A grown-up's picture under the sketchbook page.
@@ -193,12 +194,17 @@ struct CanvasView: View {
                     let rect = fittedRect(for: size)
                     if project.showOnionSkin, !project.isPlaying,
                        let prev = project.masks[project.currentFrame - 1] {
-                        // Previous drawing shows through faintly in its real
-                        // colors, like the last page of a flipbook.
+                        // The page before shows through in one soft brown, like
+                        // the line behind the dancer on the icon: never mistaken
+                        // for what is drawn on this page.
                         var ghost = ctx
-                        ghost.opacity = 0.3
-                        drawMask(prev, in: ghost, rect: rect)
+                        ghost.opacity = contrast == .increased ? 0.75 : 0.5
+                        ghost.drawMask(prev, in: rect, tint: Stage.ghost)
                     }
+                    // The paper's edge: one thin line, so warm white paper
+                    // doesn't melt into the pale desk around it.
+                    ctx.stroke(Path(rect.insetBy(dx: -0.5, dy: -0.5)),
+                               with: .color(Stage.onSky.opacity(0.3)), lineWidth: 1)
                     // Paint strokes into one layer so eraser strokes truly
                     // erase on screen (destinationOut) instead of drawing red.
                     ctx.drawLayer { layer in
@@ -206,11 +212,11 @@ struct CanvasView: View {
                         if let live = project.liveStroke { strokes.append(live) }
                         for stroke in strokes {
                             layer.blendMode = stroke.isAdditive ? .normal : .destinationOut
-                            drawStroke(stroke, in: layer, rect: rect)
+                            layer.drawStroke(stroke, in: rect)
                         }
                     }
                     // Hand tool: every shape that can be moved gets an outline
-                    // in the hand's color, so the kid sees what to grab.
+                    // in the "chosen" color, so the kid sees what to grab.
                     if project.tool == .move, !project.isPlaying {
                         drawMovableOutlines(in: ctx, rect: rect)
                     }
@@ -258,7 +264,7 @@ struct CanvasView: View {
         guard !pieces.isEmpty else { return }
         ctx.drawLayer { layer in
             for piece in pieces {
-                layer.stroke(piece, with: .color(.green), style: StrokeStyle(lineWidth: 8, lineJoin: .round))
+                layer.stroke(piece, with: .color(Stage.sky), style: StrokeStyle(lineWidth: 8, lineJoin: .round))
             }
             layer.blendMode = .destinationOut
             for piece in pieces { layer.fill(piece, with: .color(.black)) }
@@ -313,21 +319,21 @@ struct CanvasView: View {
             }
         }
     }
+}
 
+extension GraphicsContext {
     /// Draws every stroke of a mask into its own layer (so erases apply),
-    /// using each stroke's real color.
-    private func drawMask(_ mask: FrameMask, in ctx: GraphicsContext,
-                          rect: CGRect) {
-        ctx.drawLayer { layer in
+    /// in each stroke's real color, or all in `tint`.
+    func drawMask(_ mask: FrameMask, in rect: CGRect, tint: Color? = nil) {
+        drawLayer { layer in
             for stroke in mask.strokes {
                 layer.blendMode = stroke.isAdditive ? .normal : .destinationOut
-                drawStroke(stroke, in: layer, rect: rect)
+                layer.drawStroke(stroke, in: rect, tint: tint)
             }
         }
     }
 
-    private func drawStroke(_ stroke: MaskStroke, in ctx: GraphicsContext,
-                            rect: CGRect, tint: Color? = nil) {
+    func drawStroke(_ stroke: MaskStroke, in rect: CGRect, tint: Color? = nil) {
         guard stroke.points.count > 1 else { return }
         let pts = stroke.points.map {
             CGPoint(x: rect.minX + $0.x * rect.width,
@@ -341,10 +347,10 @@ struct CanvasView: View {
         let lineW = max(stroke.width * min(rect.width, rect.height), 1)
 
         if stroke.closed {
-            ctx.fill(path, with: .color(base.opacity(alpha * 0.85)))
+            fill(path, with: .color(base.opacity(alpha * 0.85)))
         }
-        ctx.stroke(path, with: .color(base.opacity(alpha)),
-                   style: StrokeStyle(lineWidth: lineW, lineCap: .round, lineJoin: .round))
+        self.stroke(path, with: .color(base.opacity(alpha)),
+               style: StrokeStyle(lineWidth: lineW, lineCap: .round, lineJoin: .round))
     }
 }
 

@@ -15,17 +15,17 @@ struct FirstRunOnboardingView: View {
     }
 
     private let steps: [Step] = [
-        Step(symbols: [("video.fill", .green),
-                       ("pencil.and.outline", .gray),
-                       ("pencil.tip.crop.circle.badge.plus", .orange)],
+        Step(symbols: [("video.fill", .accentColor),
+                       ("plus", .accentColor),
+                       ("pencil.tip.crop.circle.badge.plus", .accentColor)],
              caption: "동영상, 빈 종이, 따라 그리기 중에서 골라 시작해요"),
         Step(symbols: [("paintbrush.pointed.fill", .accentColor),
-                       ("pencil.and.outline", .orange),
-                       ("arrow.right", .orange)],
-             caption: "한 장을 그리고 주황 버튼을 누르면 다음 장을 그려요"),
+                       ("pencil.and.outline", .accentColor),
+                       ("arrow.right", .accentColor)],
+             caption: "한 장을 그리고 연필 버튼을 누르면 다음 장을 그려요"),
         Step(symbols: [("play.fill", .accentColor),
-                       ("mic.fill", .purple),
-                       ("square.and.arrow.down.fill", .green)],
+                       ("mic.fill", .accentColor),
+                       ("square.and.arrow.down.fill", .accentColor)],
              caption: "재생하면 그림이 팔랑팔랑 움직여요. 목소리를 넣고 사진 앱에 저장해요")
     ]
 
@@ -62,7 +62,6 @@ struct FirstRunOnboardingView: View {
                     .frame(width: 160, height: 64)
             }
             .buttonStyle(.borderedProminent)
-            .tint(page < steps.count - 1 ? .accentColor : .green)
             .accessibilityLabel(page < steps.count - 1 ? Text("다음") : Text("시작하기"))
         }
         .padding(32)

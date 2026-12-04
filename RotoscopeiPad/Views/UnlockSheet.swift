@@ -72,14 +72,14 @@ struct ParentGateView: View {
             ZStack(alignment: .bottomTrailing) {
                 Image(systemName: icon)
                     .font(.system(size: 72))
-                    .foregroundStyle(.orange)
+                    .foregroundStyle(Color.accentColor)
                     .padding(28)
-                    .background(Circle().fill(Color.orange.opacity(0.12)))
+                    .background(Circle().fill(Color.accentColor.opacity(0.12)))
                 Image(systemName: "lock.fill")
                     .font(.system(size: 34))
                     .foregroundStyle(.white)
                     .padding(12)
-                    .background(Circle().fill(Color.gray))
+                    .background(Circle().fill(Stage.stage))
             }
             .padding(.top, 40)
 
@@ -129,7 +129,7 @@ struct ParentGateView: View {
                             .frame(width: 88, height: 64)
                         }
                         .buttonStyle(.bordered)
-                        .tint(key == "✓" ? .green : .primary)
+                        .tint(key == "✓" ? .accentColor : .primary)
                     }
                 }
             }
@@ -191,7 +191,7 @@ private struct PurchaseView: View {
         } details: {
             fineprint
         }
-        .leeoStyle(LeeoStyle(accent: .orange))
+        .leeoStyle(LeeoStyle(accent: .accentColor))
         .task { await store.loadProducts() }
     }
 
@@ -257,7 +257,7 @@ private struct PurchaseView: View {
                 }
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 18)
-                .background(RoundedRectangle(cornerRadius: 18).fill(Color.orange))
+                .background(RoundedRectangle(cornerRadius: 18).fill(Color.accentColor))
                 .foregroundStyle(.white)
             }
             .disabled(store.purchasingProductID != nil)
@@ -300,6 +300,15 @@ enum Screenshot {
         UserDefaults.standard.string(forKey: "ScreenshotGift")
         #else
         nil
+        #endif
+    }
+
+    /// `-ScreenshotSettings` opens Settings straight away, past the grown-up check.
+    static var settings: Bool {
+        #if DEBUG
+        ProcessInfo.processInfo.arguments.contains("-ScreenshotSettings")
+        #else
+        false
         #endif
     }
 }

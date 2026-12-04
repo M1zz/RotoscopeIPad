@@ -6,7 +6,7 @@ struct RotoscopeiPadSupportView: View {
     @State private var showUnlock = false
     /// Kids can reach the gear, so feedback, reviews and web links wait
     /// behind the same grown-up check as the purchase screen.
-    @State private var parentVerified = false
+    @State private var parentVerified = Screenshot.settings
     @Environment(\.dismiss) private var dismiss
     @State private var workCount = RotoProject.listProjects().count
     @State private var trashCount = RotoProject.listTrash().count
@@ -68,7 +68,7 @@ struct RotoscopeiPadSupportView: View {
         Section {
             if store.hasPro {
                 Label("모든 기능이 열려 있어요", systemImage: "checkmark.seal.fill")
-                    .foregroundStyle(.green)
+                    .foregroundStyle(Color.accentColor)
             } else {
                 Button { showUnlock = true } label: {
                     Label("평생 이용권", systemImage: "star.fill")

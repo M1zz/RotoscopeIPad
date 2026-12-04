@@ -85,8 +85,7 @@ private struct InfinityBadge: View {
             .font(.title2.weight(.bold))
             .foregroundStyle(.white)
             .frame(width: 48, height: 48)
-            .background(Color.orange, in: Circle())
-            .shadow(color: .orange.opacity(0.4), radius: 6, y: 2)
+            .background(Color.accentColor, in: Circle())
             .padding(12)
     }
 }
@@ -145,7 +144,7 @@ private struct VideoArt: View {
                 .shadow(color: .black.opacity(0.1), radius: 4, y: 2)
             Image(systemName: "arrow.forward")
                 .font(.title2.weight(.bold))
-                .foregroundStyle(.orange)
+                .foregroundStyle(Color.accentColor)
             RoundedRectangle(cornerRadius: 12, style: .continuous)
                 .fill(.white)
                 .frame(width: 160, height: 120)
@@ -175,10 +174,10 @@ private struct RecordingArt: View {
                 .font(.system(size: 40))
                 .foregroundStyle(.white)
                 .frame(width: 84, height: 84)
-                .background(Color.orange, in: Circle())
+                .background(Color.accentColor, in: Circle())
             HStack(spacing: 5) {
                 ForEach(levels.indices, id: \.self) { i in
-                    Capsule().fill(Color.orange.opacity(0.75)).frame(width: 7, height: 90 * levels[i])
+                    Capsule().fill(Color.accentColor.opacity(0.75)).frame(width: 7, height: 90 * levels[i])
                 }
             }
         }
@@ -193,12 +192,12 @@ private struct EndCardArt: View {
         HStack(spacing: 8) {
             ForEach(0..<3, id: \.self) { i in Sheet(preset: 2, crayon: crayons[i], width: 100) }
             RoundedRectangle(cornerRadius: 10, style: .continuous)
-                .fill(Color.orange.opacity(0.15))
+                .fill(Color.accentColor.opacity(0.15))
                 .frame(width: 100, height: 75)
                 .overlay {
                     Image(systemName: "book.pages.fill")
                         .font(.title)
-                        .foregroundStyle(.orange.opacity(0.4))
+                        .foregroundStyle(Color.accentColor.opacity(0.4))
                 }
                 .overlay {
                     Image(systemName: "xmark.circle.fill")

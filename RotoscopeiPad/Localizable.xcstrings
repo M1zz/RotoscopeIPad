@@ -3184,7 +3184,7 @@
       }
     },
     "다음 장 그리기": {
-      "comment": "Tip title over the orange next-page button",
+      "comment": "Tip title over the next-page button",
       "localizations": {
         "cs": {
           "stringUnit": {
@@ -22010,300 +22010,300 @@
         }
       }
     },
-    "한 장을 그리고 주황 버튼을 누르면 다음 장을 그려요": {
-      "comment": "First-run guide, step 2: the orange button goes to the next page",
+    "한 장을 그리고 연필 버튼을 누르면 다음 장을 그려요": {
+      "comment": "First-run guide, step 2: the pencil button goes to the next page",
       "localizations": {
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nakresli stránku a klepnutím na oranžové tlačítko přejdi na další."
+            "value": "Nakresli stránku a klepnutím na tlačítko s tužkou přejdi na další."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tegn én side, og tryk så på den orange knap for at tegne den næste."
+            "value": "Tegn én side, og tryk så på knappen med blyanten for at tegne den næste."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Male eine Seite und tippe dann auf den orangen Knopf für die nächste."
+            "value": "Male eine Seite und tippe dann auf den Knopf mit dem Stift für die nächste."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ζωγράφισε μια σελίδα και πάτα το πορτοκαλί κουμπί για να ζωγραφίσεις την επόμενη."
+            "value": "Ζωγράφισε μια σελίδα και πάτα το κουμπί με το μολύβι για να ζωγραφίσεις την επόμενη."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draw one page, then tap the orange button to draw the next."
+            "value": "Draw one page, then tap the pencil button to draw the next."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draw one page, then tap the orange button to draw the next."
+            "value": "Draw one page, then tap the pencil button to draw the next."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dibuja una página y toca el botón naranja para dibujar la siguiente."
+            "value": "Dibuja una página y toca el botón del lápiz para dibujar la siguiente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Piirrä yksi sivu ja napauta sitten oranssia painiketta piirtääksesi seuraavan."
+            "value": "Piirrä yksi sivu ja napauta sitten kynäpainiketta piirtääksesi seuraavan."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dessine une page, puis touche le bouton orange pour passer à la suivante."
+            "value": "Dessine une page, puis touche le bouton crayon pour passer à la suivante."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar satu halaman, lalu ketuk tombol oranye untuk menggambar halaman berikutnya."
+            "value": "Gambar satu halaman, lalu ketuk tombol pensil untuk menggambar halaman berikutnya."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disegna una pagina, poi tocca il pulsante arancione per passare alla prossima."
+            "value": "Disegna una pagina, poi tocca il pulsante con la matita per passare alla prossima."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "1枚かいたら、オレンジのボタンで次のページへ。"
+            "value": "1枚かいたら、えんぴつのボタンで次のページへ。"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tegn én side, og trykk så på den oransje knappen for å tegne neste."
+            "value": "Tegn én side, og trykk så på knappen med blyanten for å tegne neste."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Teken een pagina en tik dan op de oranje knop om de volgende te tekenen."
+            "value": "Teken een pagina en tik dan op de knop met het potlood om de volgende te tekenen."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Narysuj stronę, a potem dotknij pomarańczowego przycisku, aby rysować następną."
+            "value": "Narysuj stronę, a potem dotknij przycisku z ołówkiem, aby rysować następną."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desenhe uma página e toque no botão laranja para desenhar a próxima."
+            "value": "Desenhe uma página e toque no botão do lápis para desenhar a próxima."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нарисуйте страницу и нажмите оранжевую кнопку, чтобы рисовать следующую."
+            "value": "Нарисуйте страницу и нажмите кнопку с карандашом, чтобы рисовать следующую."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rita en sida och tryck sedan på den orange knappen för att rita nästa."
+            "value": "Rita en sida och tryck sedan på knappen med pennan för att rita nästa."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "วาดหนึ่งหน้า แล้วแตะปุ่มสีส้มเพื่อวาดหน้าถัดไป"
+            "value": "วาดหนึ่งหน้า แล้วแตะปุ่มรูปดินสอเพื่อวาดหน้าถัดไป"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bir sayfa çiz, sonra sıradakini çizmek için turuncu düğmeye dokun."
+            "value": "Bir sayfa çiz, sonra sıradakini çizmek için kalemli düğmeye dokun."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vẽ xong một trang, rồi chạm nút màu cam để vẽ trang tiếp theo."
+            "value": "Vẽ xong một trang, rồi chạm nút hình bút chì để vẽ trang tiếp theo."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "画完一页，点橙色按钮就能画下一页。"
+            "value": "画完一页，点铅笔按钮就能画下一页。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "畫完一頁，點橘色按鈕就能畫下一頁。"
+            "value": "畫完一頁，點鉛筆按鈕就能畫下一頁。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "ارسم صفحة، ثم اضغط الزر البرتقالي لرسم التالية"
+            "value": "ارسم صفحة، ثم اضغط زر القلم لرسم التالية"
           }
         }
       }
     },
-    "한 장을 다 그렸으면 주황 버튼을 눌러 다음 그림을 그려요.": {
-      "comment": "Tip message over the orange next-page button",
+    "한 장을 다 그렸으면 연필 버튼을 눌러 다음 그림을 그려요.": {
+      "comment": "Tip message over the next-page button (pencil and arrow)",
       "localizations": {
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Máš tuhle stránku hotovou? Klepni na oranžové tlačítko a kresli další obrázek."
+            "value": "Máš tuhle stránku hotovou? Klepni na tlačítko s tužkou a kresli další obrázek."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Færdig med siden? Tryk på den orange knap for at tegne næste billede."
+            "value": "Færdig med siden? Tryk på knappen med blyanten for at tegne næste billede."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seite fertig? Tippe auf den orangen Knopf und male das nächste Bild."
+            "value": "Seite fertig? Tippe auf den Knopf mit dem Stift und male das nächste Bild."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Τελείωσες τη σελίδα; Πάτα το πορτοκαλί κουμπί για να ζωγραφίσεις την επόμενη εικόνα."
+            "value": "Τελείωσες τη σελίδα; Πάτα το κουμπί με το μολύβι για να ζωγραφίσεις την επόμενη εικόνα."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished this page? Tap the orange button to draw the next picture."
+            "value": "Finished this page? Tap the pencil button to draw the next picture."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished this page? Tap the orange button to draw the next picture."
+            "value": "Finished this page? Tap the pencil button to draw the next picture."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Terminaste esta página? Toca el botón naranja para dibujar la siguiente."
+            "value": "¿Terminaste esta página? Toca el botón del lápiz para dibujar la siguiente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onko sivu valmis? Napauta oranssia painiketta piirtääksesi seuraavan kuvan."
+            "value": "Onko sivu valmis? Napauta kynäpainiketta piirtääksesi seuraavan kuvan."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Page terminée ? Touche le bouton orange pour dessiner l'image suivante."
+            "value": "Page terminée ? Touche le bouton crayon pour dessiner l'image suivante."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Halaman ini sudah selesai? Ketuk tombol oranye untuk menggambar gambar berikutnya."
+            "value": "Halaman ini sudah selesai? Ketuk tombol pensil untuk menggambar gambar berikutnya."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pagina finita? Tocca il pulsante arancione per disegnare la prossima."
+            "value": "Pagina finita? Tocca il pulsante con la matita per disegnare la prossima."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "この1枚がかけたら、オレンジのボタンで次の絵へ。"
+            "value": "この1枚がかけたら、えんぴつのボタンで次の絵へ。"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ferdig med siden? Trykk på den oransje knappen for å tegne neste bilde."
+            "value": "Ferdig med siden? Trykk på knappen med blyanten for å tegne neste bilde."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klaar met deze pagina? Tik op de oranje knop om het volgende plaatje te tekenen."
+            "value": "Klaar met deze pagina? Tik op de knop met het potlood om het volgende plaatje te tekenen."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gotowa strona? Dotknij pomarańczowego przycisku, aby narysować następny obrazek."
+            "value": "Gotowa strona? Dotknij przycisku z ołówkiem, aby narysować następny obrazek."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminou esta página? Toque no botão laranja para desenhar a próxima."
+            "value": "Terminou esta página? Toque no botão do lápis para desenhar a próxima."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Закончили страницу? Нажмите оранжевую кнопку и рисуйте следующую картинку."
+            "value": "Закончили страницу? Нажмите кнопку с карандашом и рисуйте следующую картинку."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klar med sidan? Tryck på den orange knappen för att rita nästa bild."
+            "value": "Klar med sidan? Tryck på knappen med pennan för att rita nästa bild."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "วาดหน้านี้เสร็จแล้วใช่ไหม แตะปุ่มสีส้มเพื่อวาดภาพถัดไป"
+            "value": "วาดหน้านี้เสร็จแล้วใช่ไหม แตะปุ่มรูปดินสอเพื่อวาดภาพถัดไป"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bu sayfayı bitirdin mi? Sonraki resmi çizmek için turuncu düğmeye dokun."
+            "value": "Bu sayfayı bitirdin mi? Sonraki resmi çizmek için kalemli düğmeye dokun."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vẽ xong trang này rồi? Chạm nút màu cam để vẽ tranh tiếp theo."
+            "value": "Vẽ xong trang này rồi? Chạm nút hình bút chì để vẽ tranh tiếp theo."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "这一页画好了？点橙色按钮接着画下一张。"
+            "value": "这一页画好了？点铅笔按钮接着画下一张。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "這一頁畫好了？點橘色按鈕接著畫下一張。"
+            "value": "這一頁畫好了？點鉛筆按鈕接著畫下一張。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "أنهيت هذه الصفحة؟ اضغط الزر البرتقالي لرسم الصورة التالية."
+            "value": "أنهيت هذه الصفحة؟ اضغط زر القلم لرسم الصورة التالية."
           }
         }
       }

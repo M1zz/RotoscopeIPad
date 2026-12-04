@@ -3,7 +3,8 @@ import LeeoKit
 import TipKit
 
 /// Icon-only UI for pre-readers: no text anywhere.
-/// One row of tools on top, the canvas, and play controls at the bottom.
+/// Each thing has its own place: tools on top, paints down the side,
+/// the paper in the middle, and the pages along the bottom.
 struct ContentView: View {
     @EnvironmentObject var project: RotoProject
     @EnvironmentObject var store: LeeoStore
@@ -24,9 +25,11 @@ struct ContentView: View {
     @State private var showOnboarding = false
     @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
+    @Environment(\.colorScheme) private var colorScheme
+    /// The stamps to choose from, opened by the stamp tool.
+    @State private var showStamps = false
     @Environment(\.horizontalSizeClass) private var sizeClass
-    /// iPhone (and a narrow iPad window): rows split up, stamps go under the canvas.
+    /// iPhone (and a narrow iPad window): smaller buttons, tools in two rows.
     private var isCompact: Bool { sizeClass == .compact }
     private let nextPageTip = NextPageTip()
     @ObservedObject private var shortcuts = ShortcutRouter.shared
@@ -82,17 +85,21 @@ struct ContentView: View {
         VStack(spacing: 0) {
             if project.isOpen {
                 toolbar
-                Divider()
-                canvasArea
+                HStack(spacing: 0) {
+                    canvasArea
+                    colorRail
+                }
                 // A sketchbook is one page: nothing to turn or play.
                 if showsTransport {
-                    Divider()
-                    transport
+                    PageStrip(compact: isCompact, nextTip: nextPageTip, onNext: nextPage) {
+                        withAnimation { showTransport = false }
+                    }
                 }
             } else {
                 HomeView()
             }
         }
+        .background(project.isOpen ? AnyView(Stage.bar.ignoresSafeArea()) : AnyView(Stage.backdrop))
     }
 
     private var showsTransport: Bool { showTransport && !project.isSketchbook }
@@ -101,11 +108,11 @@ struct ContentView: View {
     private var settingsGear: some View {
         if !project.isOpen {
             Button { showSupport = true } label: {
-                Image(systemName: "gearshape")
-                    .font(.system(size: 26))
-                    .frame(width: 48, height: 48)
+                Image(systemName: "gearshape.fill")
+                    .font(.system(size: 24))
+                    .frame(width: 52, height: 52)
             }
-            .buttonStyle(.bordered)
+            .buttonStyle(StripButtonStyle(fill: Stage.stageLight, ink: Stage.stageInk))
             .accessibilityLabel(Text("설정"))
             .padding(.trailing, 16)
             .padding(.top, 8)
@@ -132,7 +139,16 @@ struct ContentView: View {
             project.createBlank()
             // `-ScreenshotTool 지우개` starts on that tool (store shots of each tool's color).
             if let name = UserDefaults.standard.string(forKey: "ScreenshotTool"),
-               let tool = ToolMode(rawValue: name) { project.tool = tool }
+               let tool = ToolMode(rawValue: name) {
+                project.tool = tool
+                // The stamp tool's shapes, open (`-ScreenshotTool 도장`).
+                showStamps = tool == .stamp
+            }
+            return
+        }
+        // Settings, past the grown-up check (`-ScreenshotSettings`).
+        if Screenshot.settings {
+            showSupport = true
             return
         }
         #endif
@@ -162,9 +178,9 @@ struct ContentView: View {
 
     private var canvasArea: some View {
         ZStack(alignment: .bottomTrailing) {
-            // Around a page that isn't the screen's shape: a soft desk, not black.
+            // Around a page that isn't the screen's shape: the desk, in the tool row's color.
             CanvasView()
-                .background(Color(uiColor: .systemGray6))
+                .background(Stage.bar)
                 // With no play bar below, the page runs to the bottom edge.
                 .ignoresSafeArea(.container, edges: showsTransport ? [] : .bottom)
 
@@ -177,8 +193,7 @@ struct ContentView: View {
                         .font(.system(size: 24, weight: .bold))
                         .frame(width: 64, height: 44)
                 }
-                .buttonStyle(.borderedProminent)
-                .tint(.gray)
+                .buttonStyle(StripButtonStyle(fill: Stage.stage, ink: Stage.stageInk))
                 .accessibilityLabel(Text("재생 막대 보이기"))
                 .padding(14)
             }
@@ -213,138 +228,73 @@ struct ContentView: View {
     }
 
     // MARK: - Toolbar
-    // Grouped by what the kid means to do, each group in its own tray:
-    // leave (home) · draw and wipe · make it move (flipbooks only) · keep (save),
-    // then what the line looks like — color and size.
+    // Left to right, by what the kid means to do: leave (home) · draw, move,
+    // wipe, stamp · how thick · then, on the far side, voice · keep · play.
+    // The paints are down the side (colorRail), the pages along the bottom.
 
     private var toolbar: some View {
-        VStack(spacing: 8) {
-            if isCompact {
-                compactRows
-            } else {
-                // One row whenever it fits (most iPads), so the page gets the most room.
-                ViewThatFits(in: .horizontal) {
-                    oneRow
-                    VStack(spacing: 8) {
-                        toolRow
-                        HStack(spacing: 6) {
-                            looksTray
-                            if !project.isSketchbook { moveTools.toolTray() }
-                        }
-                    }
+        // One row whenever it fits (every iPad); a phone gets two.
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: Bar.gap) {
+                homeButton
+                Spacer().frame(width: Bar.gap)
+                drawTools
+                Spacer(minLength: Bar.gap)
+                moveTools
+            }
+            VStack(spacing: Bar.gap) {
+                HStack(spacing: Bar.gap) {
+                    homeButton
+                    Spacer(minLength: Bar.gap)
+                    moveTools
                 }
+                HStack(spacing: Bar.gap) { drawTools }
             }
         }
         .frame(maxWidth: .infinity)
         .padding(.horizontal, 12)
-        .padding(.vertical, isCompact ? 8 : 10)
+        .padding(.vertical, 8)
+        .background(Stage.bar.ignoresSafeArea(edges: .top))
     }
 
-    /// Everything in one line: home · draw · stamps · looks · move · save.
-    private var oneRow: some View {
-        HStack(spacing: 6) {
-            iconButton("house.fill", label: "홈으로") { project.goHome() }
-            Spacer(minLength: 0)
-            drawTools.toolTray()
-            if !stamps.isEmpty { stampGrid.toolTray() }
-            looksTray
-            if !project.isSketchbook { moveTools.toolTray() }
-            Spacer(minLength: 0)
-            exportButton
-        }
+    private var homeButton: some View {
+        iconButton("house.fill", label: "홈으로") { project.goHome() }
     }
 
-    /// Too narrow for one line: home · draw · stamps · save, then looks and move.
-    private var toolRow: some View {
-        HStack(spacing: 6) {
-            iconButton("house.fill", label: "홈으로") { project.goHome() }
-            Spacer(minLength: 0)
-            drawTools.toolTray()
-            if !stamps.isEmpty { stampGrid.toolTray() }
-            Spacer(minLength: 0)
-            exportButton
-        }
-    }
-
-    /// The colors: a paint box on iPad, one rainbow line on a phone.
-    @ViewBuilder
-    private var looksTray: some View {
-        if isCompact {
-            HStack(spacing: 0) {
-                ForEach(RotoProject.palette, id: \.self) { colorDot($0).frame(maxWidth: .infinity) }
-            }
-            .toolTray()
-        } else {
-            colorPalette.toolTray()
-        }
-    }
-
-    /// The colors stacked like a paint box, five over five, so one row holds everything.
-    private var colorPalette: some View {
-        let palette = RotoProject.palette
-        let half = (palette.count + 1) / 2
-        return Grid(horizontalSpacing: Bar.gap, verticalSpacing: Bar.gap) {
-            GridRow { ForEach(palette.prefix(half), id: \.self) { colorDot($0) } }
-            GridRow { ForEach(palette.dropFirst(half), id: \.self) { colorDot($0) } }
-        }
-    }
-
-    /// A phone: home · draw tray (with sizes) · save, then stamps, colors, and sound and play.
-    @ViewBuilder
-    private var compactRows: some View {
-        HStack(spacing: 0) {
-            iconButton("house.fill", label: "홈으로") { project.goHome() }
-            Spacer(minLength: 4)
-            drawTools.toolTray()
-            Spacer(minLength: 4)
-            exportButton
-        }
-        if !stamps.isEmpty {
-            HStack(spacing: Bar.gap) {
-                ForEach(stamps) { stampButton($0) }
-            }
-            .toolTray()
-        }
-        looksTray
-        if !project.isSketchbook {
-            moveTools.toolTray()
-        }
-    }
-
-    /// Each tool has its own color; its size dot lights up in the same color,
-    /// so a kid sees which size belongs to which tool.
-    private func tint(_ tool: ToolMode) -> Color {
-        switch tool {
-        case .erase: return .orange
-        case .stamp: return .purple
-        case .move: return .green
-        case .brush, .polygon: return .blue
-        }
-    }
-
-    /// Draw and wipe: pen and eraser with their sizes right beside them,
-    /// then the whole-page trash.
+    /// Draw, move and wipe, the stamp, then the size of the line.
+    /// Wiping the whole page hides behind a long press on the eraser,
+    /// so a stray tap never clears a drawing.
     @ViewBuilder
     private var drawTools: some View {
-        toolButton("paintbrush.pointed.fill", selected: project.tool == .brush, tint: tint(.brush), label: "붓") {
+        toolButton("paintbrush.pointed.fill", selected: project.tool == .brush, label: "붓") {
             project.tool = .brush
         }
-        toolButton("hand.point.up.left.fill", selected: project.tool == .move, tint: tint(.move), label: "옮기기") {
+        toolButton("hand.point.up.left.fill", selected: project.tool == .move, label: "옮기기") {
             project.tool = .move
         }
-        toolButton("eraser.fill", selected: project.tool == .erase, tint: tint(.erase), label: "지우개") {
+        toolButton("eraser.fill", selected: project.tool == .erase, label: "지우개") {
             project.tool = .erase
         }
+        .simultaneousGesture(LongPressGesture(minimumDuration: 0.6).onEnded { _ in
+            withAnimation(.snappy) { askClear = true }
+        })
+        .accessibilityAction(named: Text("이 장 모두 지우기")) {
+            withAnimation(.snappy) { askClear = true }
+        }
+        if !stamps.isEmpty { stampTool }
+        Spacer().frame(width: Bar.gap)
         sizeDots
-        clearPageButton
     }
 
-    /// Make it move: voice, play, and the video behind the drawing.
+    /// Voice, the video behind the drawing, keep, and play: the one sky button.
     @ViewBuilder
     private var moveTools: some View {
-        dubButton
-        playButton
-        backgroundButton
+        if !project.isSketchbook {
+            backgroundButton
+            dubButton
+        }
+        exportButton
+        if !project.isSketchbook { playButton }
     }
 
     /// The size of what the kid is drawing: stamp sizes while stamping.
@@ -357,9 +307,54 @@ struct ContentView: View {
         }
     }
 
-    // MARK: - Stamps: every shape right on the toolbar — one tap picks it
+    // MARK: - Paints: ten colors down the side
 
-    /// Two rows, like the colors.
+    private var colorRail: some View {
+        let palette = RotoProject.palette
+        let half = (palette.count + 1) / 2
+        let gap: CGFloat = isCompact ? 10 : 12
+        // One column; two when the screen is too short for ten (a phone on its side).
+        return ViewThatFits(in: .vertical) {
+            VStack(spacing: gap) { ForEach(palette, id: \.self) { colorDot($0) } }
+            HStack(alignment: .top, spacing: gap) {
+                VStack(spacing: gap) { ForEach(palette.prefix(half), id: \.self) { colorDot($0) } }
+                VStack(spacing: gap) { ForEach(palette.dropFirst(half), id: \.self) { colorDot($0) } }
+            }
+        }
+        .padding(.horizontal, 10)
+        .padding(.vertical, 10)
+        .frame(maxHeight: .infinity)
+        .background(Stage.bar)
+    }
+
+    // MARK: - Stamps: the stamp tool shows the shapes, one tap picks one
+
+    /// Shows the stamp in hand. A tap takes up the stamp and opens the shapes.
+    private var stampTool: some View {
+        let selected = project.tool == .stamp
+        // The glyph is drawn in ink (not the paint), so a white stamp still shows.
+        let ink = selected || colorScheme == .light ? "14122E" : "E6E4FA"
+        return Button {
+            project.tool = .stamp
+            showStamps = true
+        } label: {
+            StampGlyph(shape: stamps.contains(project.stampShape) ? project.stampShape : stamps[0],
+                       colorHex: ink)
+                .frame(width: Bar.button(isCompact) * 0.5, height: Bar.button(isCompact) * 0.5)
+                .frame(width: Bar.button(isCompact), height: Bar.button(isCompact))
+        }
+        .buttonStyle(selected ? ToolStyle.chosen : ToolStyle())
+        .accessibilityLabel(Text("도장 고르기"))
+        .accessibilityAddTraits(selected ? .isSelected : [])
+        .popover(isPresented: $showStamps) {
+            stampGrid
+                .padding(14)
+                .presentationCompactAdaptation(.popover)
+                .presentationBackground(Stage.bar)
+        }
+    }
+
+    /// Two rows, like a box of stamps.
     private var stampGrid: some View {
         let half = (stamps.count + 1) / 2
         return Grid(horizontalSpacing: Bar.gap, verticalSpacing: Bar.gap) {
@@ -370,25 +365,17 @@ struct ContentView: View {
 
     private func stampButton(_ shape: StampShape) -> some View {
         let selected = project.tool == .stamp && project.stampShape == shape
+        let side = Bar.button(isCompact)
         return Button {
             project.stampShape = shape
             project.tool = .stamp
+            showStamps = false
         } label: {
             StampGlyph(shape: shape, colorHex: project.brushColorHex)
-                .frame(width: Bar.cell(isCompact) * 0.62, height: Bar.cell(isCompact) * 0.62)
-                // A phone shares its row among the stamps; an iPad's are square cells.
-                .frame(maxWidth: isCompact ? .infinity : Bar.cell(false))
-                .frame(height: Bar.cell(isCompact))
-                .background(
-                    RoundedRectangle(cornerRadius: 10)
-                        .fill(selected ? tint(.stamp).opacity(0.22) : Color.primary.opacity(0.06))
-                )
-                .overlay(
-                    RoundedRectangle(cornerRadius: 10)
-                        .stroke(tint(.stamp), lineWidth: selected ? 3 : 0)
-                )
+                .frame(width: side * 0.6, height: side * 0.6)
+                .frame(width: side, height: side)
         }
-        .buttonStyle(.plain)
+        .buttonStyle(selected ? ToolStyle.chosen : ToolStyle())
         .accessibilityLabel(shape.accessibilityName)
         .accessibilityAddTraits(selected ? .isSelected : [])
     }
@@ -396,25 +383,8 @@ struct ContentView: View {
     /// A stamp size among the size dots.
     private func stampSizeDot(_ value: Double) -> some View {
         let selected = abs(project.stampSize - value) < 0.001
-        return Button { project.stampSize = value } label: {
-            Circle()
-                .fill(Color.primary)
-                .frame(width: 6 + value * 60, height: 6 + value * 60)
-                .frame(width: Bar.cell(isCompact), height: Bar.cell(isCompact))
-        }
-        .background(Circle().fill(selected ? tint(project.tool).opacity(0.25) : .clear))
-        .accessibilityLabel(Self.stampSizeLabel(value))
-        .accessibilityAddTraits(selected ? .isSelected : [])
-    }
-
-    private var clearPageButton: some View {
-        // Wipe the whole page — after the O / X question (no undo).
-        Button { withAnimation(.snappy) { askClear = true } } label: {
-            Image(systemName: "trash.fill")
-                .modifier(ToolIcon())
-        }
-        .buttonStyle(ToolStyle(fill: .red))
-        .accessibilityLabel(Text("이 장 모두 지우기"))
+        return sizeButton(diameter: 6 + value * 60, selected: selected) { project.stampSize = value }
+            .accessibilityLabel(Self.stampSizeLabel(value))
     }
 
     /// "Wipe this page?" without words: the trash, then O (yes) and X (no).
@@ -422,7 +392,7 @@ struct ContentView: View {
     private var clearAskOverlay: some View {
         if askClear {
             ZStack {
-                Color.black.opacity(0.5)
+                Color.black.opacity(0.6)
                     .ignoresSafeArea()
                     .onTapGesture { withAnimation(.snappy) { askClear = false } }
                 VStack(spacing: 32) {
@@ -431,10 +401,10 @@ struct ContentView: View {
                         .foregroundStyle(.white)
                         .accessibilityHidden(true)
                     HStack(spacing: 40) {
-                        answerButton("circle", tint: .blue, label: "지우기") {
+                        answerButton("circle", fill: Stage.sky, ink: Stage.onSky, label: "지우기") {
                             project.clearCurrentMask()
                         }
-                        answerButton("xmark", tint: .red, label: "닫기") {}
+                        answerButton("xmark", fill: Stage.stageLight, ink: .white, label: "닫기") {}
                     }
                 }
             }
@@ -442,7 +412,7 @@ struct ContentView: View {
         }
     }
 
-    private func answerButton(_ symbol: String, tint: Color, label: LocalizedStringKey,
+    private func answerButton(_ symbol: String, fill: Color, ink: Color, label: LocalizedStringKey,
                               action: @escaping () -> Void) -> some View {
         Button {
             action()
@@ -450,10 +420,9 @@ struct ContentView: View {
         } label: {
             Image(systemName: symbol)
                 .font(.system(size: 64, weight: .black))
-                .foregroundStyle(.white)
+                .foregroundStyle(ink)
                 .frame(width: 130, height: 130)
-                .background(Circle().fill(tint))
-                .shadow(radius: 6)
+                .background(Circle().fill(fill))
         }
         .buttonStyle(.plain)
         .accessibilityLabel(Text(label))
@@ -471,16 +440,17 @@ struct ContentView: View {
         } label: {
             Image(systemName: project.isRecording ? "stop.fill" : "mic.fill")
                 .modifier(ToolIcon())
-                // 보라색만으로 '녹음 있음'을 말하지 않는다.
+                // A voice is already there: a check, not a color.
                 .overlay(alignment: .topTrailing) {
-                    if differentiateWithoutColor && project.hasAudio && !project.isRecording {
+                    if project.hasAudio && !project.isRecording {
                         Image(systemName: "checkmark.circle.fill")
-                            .font(.system(size: 14, weight: .bold))
-                            .offset(x: 6, y: -4)
+                            .font(.system(size: 16, weight: .bold))
+                            .padding(4)
                     }
                 }
         }
-        .buttonStyle(ToolStyle(fill: project.isRecording ? .red : (project.hasAudio ? .purple : .gray)))
+        // Red means only one thing here: the mic is listening.
+        .buttonStyle(project.isRecording ? ToolStyle(fill: Color("PalangRecording"), ink: .white) : ToolStyle())
         .accessibilityLabel(project.isRecording ? Text("녹음 멈추기") : Text("목소리 녹음"))
         .accessibilityValue(project.hasAudio && !project.isRecording ? Text("녹음 있음") : Text(verbatim: ""))
         .accessibilityShowsLargeContentViewer()
@@ -490,9 +460,9 @@ struct ContentView: View {
     private var playButton: some View {
         Button { project.togglePlayback() } label: {
             Image(systemName: project.isPlaying ? "pause.fill" : "play.fill")
-                .modifier(ToolIcon())
+                .modifier(ToolIcon(wide: true))
         }
-        .buttonStyle(ToolStyle(fill: .accentColor))
+        .buttonStyle(ToolStyle(fill: Stage.sky, ink: Stage.onSky, capsule: true))
         .keyboardShortcut(.space, modifiers: [])
         .accessibilityLabel(project.isPlaying ? Text("일시정지") : Text("재생"))
         .accessibilityShowsLargeContentViewer()
@@ -507,7 +477,7 @@ struct ContentView: View {
                       ? "video.slash.fill" : "video.fill")
                     .modifier(ToolIcon())
             }
-            .buttonStyle(ToolStyle(fill: project.hideBackground ? .pink : .gray))
+            .buttonStyle(ToolStyle())
             .accessibilityLabel(project.hideBackground
                                 ? Text("동영상 배경 보이기") : Text("동영상 배경 숨기기"))
         }
@@ -518,7 +488,7 @@ struct ContentView: View {
             Image(systemName: "square.and.arrow.down.fill")
                 .modifier(ToolIcon())
         }
-        .buttonStyle(ToolStyle(fill: .green))
+        .buttonStyle(ToolStyle())
         .disabled(project.isExporting)
         .accessibilityLabel(Text("사진 앱에 저장"))
         .accessibilityInputLabels([Text("저장"), Text("사진 앱에 저장")])
@@ -531,19 +501,18 @@ struct ContentView: View {
             Image(systemName: symbol)
                 .modifier(ToolIcon())
         }
-        .buttonStyle(ToolStyle(fill: Color.primary.opacity(0.08), ink: .accentColor))
+        .buttonStyle(ToolStyle())
         .accessibilityLabel(Text(label))
         .accessibilityShowsLargeContentViewer()
     }
 
-    private func toolButton(_ symbol: String, selected: Bool, tint: Color, label: LocalizedStringKey,
+    private func toolButton(_ symbol: String, selected: Bool, label: LocalizedStringKey,
                             action: @escaping () -> Void) -> some View {
         Button(action: action) {
             Image(systemName: symbol)
                 .modifier(ToolIcon())
         }
-        .buttonStyle(selected ? ToolStyle(fill: tint.opacity(0.22), ink: tint)
-                              : ToolStyle(fill: Color.primary.opacity(0.08), ink: .secondary))
+        .buttonStyle(selected ? ToolStyle.chosen : ToolStyle())
         .accessibilityLabel(Text(label))
         .accessibilityAddTraits(selected ? .isSelected : [])
         .accessibilityShowsLargeContentViewer()
@@ -552,15 +521,17 @@ struct ContentView: View {
     private func colorDot(_ hex: String) -> some View {
         let selected = project.brushColorHex == hex
             && (project.tool == .brush || project.tool == .stamp)
+        let side = Bar.paint(isCompact)
         return Circle()
             .fill(Color(rgbHex: hex))
-            // On a phone ten colors share one line, so each is a little smaller.
-            .frame(width: isCompact ? 28 : Bar.cell(false), height: isCompact ? 28 : Bar.cell(false))
-            .overlay(Circle().stroke(Color.primary.opacity(0.2), lineWidth: 1))
+            .frame(width: side, height: side)
+            .overlay(Circle().stroke(Stage.barInk.opacity(0.45), lineWidth: 1.5))
+            // The chosen paint wears a ring.
             .overlay(
-                Circle().stroke(Color.accentColor, lineWidth: selected ? 4 : 0)
-                    .padding(-4)
+                Circle().stroke(Stage.barInk, lineWidth: selected ? 3 : 0)
+                    .padding(-5)
             )
+            .contentShape(Rectangle().inset(by: -6))
             .onTapGesture {
                 project.brushColorHex = hex
                 // Picking a color means "draw" — always back to the pen.
@@ -575,16 +546,22 @@ struct ContentView: View {
     private func sizeDot(_ value: Double) -> some View {
         // The hand has no size: no dot is lit while moving shapes.
         let selected = nearlyEqual(project.brushWidth, value) && project.tool != .move
-        return Button { project.brushWidth = value } label: {
+        return sizeButton(diameter: 8 + value * 500, selected: selected) { project.brushWidth = value }
+            .accessibilityLabel(Self.brushSizeLabel(value))
+    }
+
+    /// A dot as big as the line it draws; the chosen one sits on sky.
+    private func sizeButton(diameter: Double, selected: Bool, action: @escaping () -> Void) -> some View {
+        let cell = Bar.cell(isCompact)
+        return Button(action: action) {
             Circle()
-                .fill(Color.primary)
-                .frame(width: 8 + value * 500, height: 8 + value * 500)
-                .frame(width: Bar.cell(isCompact), height: Bar.cell(isCompact))
+                .fill(selected ? Stage.onSky : Stage.barInk)
+                .frame(width: diameter, height: diameter)
+                .frame(width: cell, height: cell)
+                .background(Circle().fill(selected ? Stage.sky : .clear))
+                .contentShape(Rectangle())
         }
-        .background(
-            Circle().fill(selected ? tint(project.tool).opacity(0.25) : .clear)
-        )
-        .accessibilityLabel(Self.brushSizeLabel(value))
+        .buttonStyle(.plain)
         .accessibilityAddTraits(selected ? .isSelected : [])
     }
 
@@ -627,67 +604,7 @@ struct ContentView: View {
 
     private func nearlyEqual(_ a: Double, _ b: Double) -> Bool { abs(a - b) < 0.0005 }
 
-    // MARK: - Transport (frame navigation + play)
-
-    private var transport: some View {
-        HStack(spacing: isCompact ? 10 : 18) {
-            // "이전 그림" — mirrors the next button, quieter color.
-            Button { project.step(by: -1) } label: {
-                HStack(spacing: 6) {
-                    Image(systemName: "arrow.left")
-                    Image(systemName: "photo")
-                }
-                .font(.system(size: isCompact ? 20 : 24))
-                .frame(width: isCompact ? 60 : 88, height: isCompact ? 44 : 52)
-            }
-            .buttonStyle(.bordered)
-            .disabled(project.currentFrame == 0)
-            .accessibilityLabel(Text("이전 그림"))
-            .accessibilityInputLabels([Text("이전"), Text("이전 그림")])
-            .accessibilityShowsLargeContentViewer()
-
-            // "다음 그림 그리기" — the main action, so it's big and colored:
-            // a pencil with an arrow, meaning "now draw the next picture".
-            Button { nextPage() } label: {
-                HStack(spacing: 6) {
-                    Image(systemName: "pencil.and.outline")
-                    Image(systemName: "arrow.right")
-                }
-                .font(.system(size: isCompact ? 22 : 26))
-                .frame(width: isCompact ? 72 : 96, height: isCompact ? 44 : 52)
-            }
-            .buttonStyle(.borderedProminent)
-            .tint(.orange)
-            .disabled(project.currentFrame >= project.frameCount - 1)
-            .accessibilityLabel(Text("다음 그림 그리기"))
-            .accessibilityInputLabels([Text("다음"), Text("다음 그림 그리기")])
-            .accessibilityShowsLargeContentViewer()
-            .popoverTip(nextPageTip, arrowEdge: .bottom)
-
-            Slider(value: Binding(
-                get: { Double(project.currentFrame) },
-                set: { project.goToFrame(Int($0)) }
-            ), in: 0...Double(max(project.frameCount - 1, 1)))
-            .accessibilityLabel(Text("장 넘기기"))
-            .accessibilityValue(Text(verbatim: "\(project.currentFrame + 1) / \(project.frameCount)"))
-
-            // Tuck the play bar away for a bigger canvas.
-            Button {
-                withAnimation { showTransport = false }
-            } label: {
-                Image(systemName: "chevron.down")
-                    .font(.system(size: isCompact ? 20 : 24, weight: .bold))
-                    .frame(width: isCompact ? 36 : 56, height: isCompact ? 44 : 52)
-            }
-            .buttonStyle(.bordered)
-            .accessibilityLabel(Text("재생 막대 숨기기"))
-        }
-        .padding(.horizontal, isCompact ? 12 : 16)
-        .padding(.vertical, isCompact ? 8 : 12)
-        // Pages are frames on a time axis, like a video scrubber: earlier on
-        // the left, later on the right, in every language (Arabic too).
-        .environment(\.layoutDirection, .leftToRight)
-    }
+    // MARK: - Pages (PageStrip.swift)
 
     private func nextPage() {
         nextPageTip.invalidate(reason: .actionPerformed)
@@ -732,13 +649,13 @@ struct ContentView: View {
                     ProgressView(value: project.exportProgress)
                         .frame(width: 280)
                         .scaleEffect(y: 2)
-                        .tint(.green)
+                        .tint(Stage.sky)
                 }
             }
         } else if showDone {
             Image(systemName: "checkmark.circle.fill")
                 .font(.system(size: 140))
-                .foregroundStyle(.green)
+                .foregroundStyle(Stage.onSky, Stage.sky)
                 .shadow(radius: 8)
                 .transition(reduceMotion ? .opacity : .scale.combined(with: .opacity))
                 .accessibilityHidden(true)
@@ -787,52 +704,51 @@ struct ContentView: View {
     }
 }
 
-private extension View {
-    /// One group of tools sits in its own soft tray.
-    func toolTray() -> some View {
-        HStack(spacing: Bar.gap) { self }
-            .padding(Bar.gap)
-            .background(RoundedRectangle(cornerRadius: 16).fill(Color.primary.opacity(0.06)))
-    }
-}
-
-/// One measure for the whole toolbar, so every tray and button lines up:
-/// colors, stamps and size dots are one cell; a tool button on iPad is as
-/// tall as two rows of cells, so every tray is the same height.
+/// One measure for the whole tool row, so every button lines up.
 private enum Bar {
     static let gap: CGFloat = 6
-    static func cell(_ compact: Bool) -> CGFloat { compact ? 34 : 36 }
-    static func button(_ compact: Bool) -> CGFloat { compact ? cell(true) : cell(false) * 2 + gap }
+    /// A tool button: a square, big enough for a small finger.
+    static func button(_ compact: Bool) -> CGFloat { compact ? 44 : 56 }
+    /// A size dot's cell.
+    static func cell(_ compact: Bool) -> CGFloat { compact ? 40 : 48 }
+    /// A paint on the rail.
+    static func paint(_ compact: Bool) -> CGFloat { compact ? 30 : 40 }
 }
 
-/// A toolbar icon: one fixed size per device, so every button matches.
+/// A tool row icon: one fixed size per device, so every button matches.
+/// `wide` is for the one button that matters most (play).
 private struct ToolIcon: ViewModifier {
+    var wide = false
     @Environment(\.horizontalSizeClass) private var sizeClass
 
     func body(content: Content) -> some View {
-        if sizeClass == .compact {
-            content
-                .font(.system(size: 20))
-                .frame(width: 40, height: Bar.button(true))
-        } else {
-            content
-                .font(.system(size: 28))
-                .frame(width: 56, height: Bar.button(false))
-        }
+        let compact = sizeClass == .compact
+        let side = Bar.button(compact)
+        content
+            .font(.system(size: compact ? (wide ? 24 : 20) : (wide ? 32 : 26)))
+            .frame(width: wide ? side * 1.6 : side, height: side)
     }
 }
 
-/// Every toolbar button: a rounded block exactly its icon's size — no
-/// system padding, so all buttons share one height.
+/// Every tool row button: a rounded block exactly its icon's size.
+/// The chosen tool (and play) is sky; with Increase Contrast on, the chosen
+/// one also wears a dark ring, so it doesn't lean on color alone.
 private struct ToolStyle: ButtonStyle {
-    var fill: Color
-    var ink: Color = .white
+    var fill: Color = Stage.barButton
+    var ink: Color = Stage.barInk
+    var chosen = false
+    var capsule = false
     @Environment(\.isEnabled) private var isEnabled
+    @Environment(\.colorSchemeContrast) private var contrast
+
+    static let chosen = ToolStyle(fill: Stage.sky, ink: Stage.onSky, chosen: true)
 
     func makeBody(configuration: Configuration) -> some View {
+        let shape = RoundedRectangle(cornerRadius: capsule ? 100 : 14, style: .continuous)
         configuration.label
             .foregroundStyle(ink)
-            .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(fill))
+            .background(shape.fill(fill))
+            .overlay(shape.strokeBorder(Stage.barInk, lineWidth: chosen && contrast == .increased ? 3 : 0))
             .opacity(isEnabled ? (configuration.isPressed ? 0.7 : 1) : 0.4)
     }
 }
