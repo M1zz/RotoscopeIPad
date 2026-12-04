@@ -41,10 +41,10 @@ for scene in $SCENES; do
   name=${scene%%:*}; work=${scene##*:}
   xcrun simctl terminate $U $APP 2>/dev/null || true
   if [[ $work == home ]]; then
-    xcrun simctl launch $U $APP -ScreenshotHome >/dev/null
+    xcrun simctl launch $U $APP -LeeoSaleOff YES -ScreenshotHome >/dev/null
   else
     touch $DOCS/$(project_dir $work)/project.json
-    xcrun simctl launch $U $APP >/dev/null
+    xcrun simctl launch $U $APP -LeeoSaleOff YES >/dev/null
   fi
   wait_s 6
   rm -f $OUT/$name.png   # simctl 은 있는 파일을 덮어쓰지 않고 실패한다

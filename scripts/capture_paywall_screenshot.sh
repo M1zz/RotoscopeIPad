@@ -38,7 +38,7 @@ for shot in $SHOTS; do
     --wifiMode active --wifiBars 3 --cellularMode notSupported
   # 앱별 언어 설정이 남아 있으면 시스템 언어를 무시하므로 인자로 못 박는다
   xcrun simctl launch $U $APP -AppleLanguages "(${LANG_OF[$loc]})" -AppleLocale ${LOCALE_OF[$loc]} \
-    -Screenshot$SCREEN "$price" >/dev/null
+    -LeeoSaleOff YES -Screenshot$SCREEN "$price" >/dev/null
   sleep 10   # 시트가 다 올라온 뒤에 찍는다
   rm -f $OUT/$PREFIX$loc.png   # simctl 은 있는 파일을 덮어쓰지 않고 실패한다
   xcrun simctl io $U screenshot --type=png $OUT/$PREFIX$loc.png >/dev/null

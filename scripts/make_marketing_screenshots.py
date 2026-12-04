@@ -288,12 +288,12 @@ SHOTS["ar"] = [
 CSS = """
 * { margin:0; padding:0; box-sizing:border-box; }
 html,body { width:%(W)dpx; height:%(H)dpx; overflow:hidden; }
-body { background:#FFF9F1; position:relative;
+body { background:#FFFDF7; position:relative;
   font-family:-apple-system, "SF Pro Rounded", "SF Pro Display", "Apple SD Gothic Neo", sans-serif; }
 .glow { position:absolute; border-radius:50%%; filter:blur(170px); }
 .text { position:absolute; left:140px; right:140px; top:200px; text-align:center; }
 .eyebrow { font-size:76px; font-weight:800; color:#F28A00; letter-spacing:-0.01em; }
-.headline { white-space:nowrap; font-size:150px; font-weight:800; color:#22252B; letter-spacing:-0.03em; line-height:1.16; margin-top:26px; }
+.headline { white-space:nowrap; font-size:150px; font-weight:800; color:#2A2660; letter-spacing:-0.03em; line-height:1.16; margin-top:26px; }
 .sub { white-space:nowrap; font-size:66px; font-weight:500; color:#7A7570; letter-spacing:-0.01em; margin-top:40px; }
 :lang(ko) .headline, :lang(ko) .sub { word-break:keep-all; }
 /* 아랍어는 글자가 이어져 있어 자간을 좁히면 낱말이 붙는다. */

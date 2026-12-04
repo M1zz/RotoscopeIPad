@@ -46,10 +46,10 @@ for loc in $LOCALES; do
     name=${scene%%:*}; work=${scene##*:}
     xcrun simctl terminate $U $APP 2>/dev/null || true
     if [[ $work == home ]]; then
-      xcrun simctl launch $U $APP -ScreenshotHome >/dev/null
+      xcrun simctl launch $U $APP -LeeoSaleOff YES -ScreenshotHome >/dev/null
     else
       touch $DOCS/$(project_dir $work)/project.json
-      xcrun simctl launch $U $APP >/dev/null
+      xcrun simctl launch $U $APP -LeeoSaleOff YES >/dev/null
     fi
     wait_s 5
     # Mac 이 바쁘면 앱이 아직 그리기 전(흰 화면)에 찍힌다 — 흰 화면은 파일이 작으니 크기로 보고 다시 찍는다.

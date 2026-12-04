@@ -98,12 +98,12 @@ RTL = {"ar"}
 BASE_CSS = """
 * { margin:0; padding:0; box-sizing:border-box; }
 html,body { width:%(W)dpx; height:%(H)dpx; overflow:hidden; }
-body { background:#FFF9F1; position:relative;
+body { background:#FFFDF7; position:relative;
   font-family:-apple-system, "SF Pro Rounded", "SF Pro Display", "Apple SD Gothic Neo", sans-serif; }
 .glow { position:absolute; border-radius:50%%; filter:blur(170px); pointer-events:none; }
 .text { position:absolute; display:flex; flex-direction:column; justify-content:center; }
 .eyebrow { font-weight:800; color:#F28A00; letter-spacing:-0.01em; line-height:1.15; }
-.headline { font-weight:800; color:#22252B; letter-spacing:-0.03em; line-height:1.14; text-wrap:balance; }
+.headline { font-weight:800; color:#2A2660; letter-spacing:-0.03em; line-height:1.14; text-wrap:balance; }
 .sub { font-weight:500; color:#7A7570; letter-spacing:-0.01em; line-height:1.35; text-wrap:balance; }
 :lang(ko) .headline, :lang(ko) .sub, :lang(ko) .eyebrow { word-break:keep-all; }
 /* 아랍어는 글자가 이어져 있어 자간을 좁히면 낱말이 붙는다. */
