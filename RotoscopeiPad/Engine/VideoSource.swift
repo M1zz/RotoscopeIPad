@@ -24,7 +24,9 @@ final class VideoSource {
         guard let track = try? await asset.loadTracks(withMediaType: .video).first,
               let (rate, size, transform) = try? await track.load(.nominalFrameRate, .naturalSize,
                                                                   .preferredTransform),
-              let duration = try? await asset.load(.duration) else { return nil }
+              let duration = try? await asset.load(.duration),
+              // 길이를 모르는 파일(무한 · NaN)은 프레임 수를 셀 수 없다 — Int(NaN) 은 앱을 멈춘다.
+              CMTimeGetSeconds(duration).isFinite, CMTimeGetSeconds(duration) > 0 else { return nil }
         let turned = size.applying(transform)
         return VideoSource(asset: asset, track: track, frameRate: rate > 0 ? rate : 30, duration: duration,
                            naturalSize: CGSize(width: abs(turned.width), height: abs(turned.height)))

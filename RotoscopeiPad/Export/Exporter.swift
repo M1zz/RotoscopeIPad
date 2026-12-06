@@ -34,7 +34,8 @@ final class Exporter {
         guard project.isOpen else { throw ExportError.noSource }
         let src = project.source   // nil for blank flipbook projects
         let size = project.canvasSize
-        let fps = Int32(src?.frameRate.rounded() ?? Float(RotoProject.blankFPS))
+        // 초당 0.5장 아래 영상은 반올림하면 0 — 시간 눈금이 0 이면 프레임을 붙일 때 예외가 난다.
+        let fps = max(1, Int32(src?.frameRate.rounded() ?? Float(RotoProject.blankFPS)))
 
         let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
         let stamp = ISO8601DateFormatter().string(from: Date())
@@ -69,8 +70,10 @@ final class Exporter {
             ]
             let adp = AVAssetWriterInputPixelBufferAdaptor(assetWriterInput: inp,
                                                            sourcePixelBufferAttributes: attrs)
+            // 이 기기가 못 쓰는 형식이면 add · startSession 이 ObjC 예외로 앱을 멈춘다. 오류로 돌려준다.
+            guard w.canAdd(inp) else { throw ExportError.encodeFailed }
             w.add(inp)
-            w.startWriting()
+            guard w.startWriting() else { throw w.error ?? ExportError.encodeFailed }
             w.startSession(atSourceTime: .zero)
             return (w, inp, adp)
         }
@@ -111,8 +114,10 @@ final class Exporter {
 
         /// Writes one picture into every open movie at time `t`.
         func append(_ image: CGImage, at t: CMTime) async throws {
-            if let adaptor, let input {
+            if let adaptor, let input, let writer {
                 while !input.isReadyForMoreMediaData {
+                    // 쓰다가 실패한 writer 는 다시 준비되지 않는다 — 기다리면 영영 돈다.
+                    if writer.status == .failed { throw writer.error ?? ExportError.encodeFailed }
                     try await Task.sleep(nanoseconds: 5_000_000)
                 }
                 if let buffer = pixelBuffer(from: image, size: size,
@@ -121,8 +126,9 @@ final class Exporter {
                     adaptor.append(buffer, withPresentationTime: t)
                 }
             }
-            if let mp4Adaptor, let mp4Input {
+            if let mp4Adaptor, let mp4Input, let mp4Writer {
                 while !mp4Input.isReadyForMoreMediaData {
+                    if mp4Writer.status == .failed { throw mp4Writer.error ?? ExportError.encodeFailed }
                     try await Task.sleep(nanoseconds: 5_000_000)
                 }
                 if let buffer = pixelBuffer(from: image, size: size,
