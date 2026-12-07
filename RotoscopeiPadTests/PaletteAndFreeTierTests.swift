@@ -86,3 +86,12 @@ final class PaletteAndFreeTierTests: XCTestCase {
         }
     }
 }
+
+/// Siri "팔랑북에서 토끼 따라 그리기" 의 이름 목록 — 모든 이름이 들어 있는 세트를 가리키고, 세트를 빠뜨리지 않는다.
+@MainActor
+final class TraceSetShortcutTests: XCTestCase {
+    func testEveryNameMatchesABundledSet() {
+        let bundled = Set(PresetLibrary.all.map(\.id))
+        XCTAssertEqual(Set(TraceSet.allCases.map(\.rawValue)), bundled)
+    }
+}

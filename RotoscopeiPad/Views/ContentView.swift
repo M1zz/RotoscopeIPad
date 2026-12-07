@@ -655,6 +655,20 @@ struct ContentView: View {
                 return
             }
             project.createBlank()
+        case .trace(let id):
+            showSupport = false
+            if project.isOpen { project.goHome() }
+            guard flipbooksOpen, let preset = PresetLibrary.preset(id: id) else { return }
+            guard FreeTier.isFree(preset) || store.gate.allows(FreeTier.premiumPresetKey) else {
+                lock = .presets
+                return
+            }
+            let saved = RotoProject.listProjects().count
+            guard store.gate.evaluate(FreeTier.projectKey, current: saved).isAllowed else {
+                lock = .projects
+                return
+            }
+            project.createFromPreset(preset)
         }
     }
 
