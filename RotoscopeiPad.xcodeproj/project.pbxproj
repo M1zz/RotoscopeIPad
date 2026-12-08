@@ -7,10 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		C2000011 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C2000001 /* Localizable.xcstrings */; };
-		C2000012 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C2000002 /* InfoPlist.xcstrings */; };
 		27635556B9AD3A223B0C6677 /* RotoscopeiPadSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69D32DC4106D7910C7BA5794 /* RotoscopeiPadSpec.swift */; };
 		4BDB97D041044798868D72C9 /* RotoscopeiPadRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69B2C6F87C2497F86586385 /* RotoscopeiPadRoadmap.swift */; };
+		5A6E000000000000000000A2 /* StagePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A1 /* StagePalette.swift */; };
+		5A6E000000000000000000A4 /* PageStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A3 /* PageStrip.swift */; };
+		5A6E000000000000000000A6 /* LegacyHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A5 /* LegacyHomeView.swift */; };
+		5A6E000000000000000000A8 /* LegacyEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A7 /* LegacyEditorView.swift */; };
+		9654DF2616D73B51227F27D2 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 71B648ACA53B0BD6FBED7A12 /* PrivacyInfo.xcprivacy */; };
 		A26FB1D7F28CDA647FD9F6C6 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 79808A022338D6B875EF30F3 /* LeeoKit */; };
 		B1000011 /* RotoscopeiPadApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000001 /* RotoscopeiPadApp.swift */; };
 		B1000012 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000002 /* ContentView.swift */; };
@@ -23,32 +26,30 @@
 		B1000019 /* Pickers.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000D /* Pickers.swift */; };
 		B100001A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1000009 /* Assets.xcassets */; };
 		B1000021 /* StrokeGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000022 /* StrokeGeometry.swift */; };
-		F7EE0A010000000000000022 /* WorksManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000021 /* WorksManagerView.swift */; };
-		F7EE0A010000000000000042 /* StampPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000041 /* StampPicker.swift */; };
-		F7EE0A010000000000000052 /* Pictures.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000051 /* Pictures.swift */; };
-		F7EE0A010000000000000032 /* PaywallShowcases.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000031 /* PaywallShowcases.swift */; };
 		B1000024 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000023 /* HomeView.swift */; };
 		B1000026 /* PresetLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000025 /* PresetLibrary.swift */; };
-		F7EE0A010000000000000012 /* ProLatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000011 /* ProLatch.swift */; };
-		F7EE0A010000000000000002 /* FreeTier.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000001 /* FreeTier.swift */; };
-		F7EE0A010000000000000004 /* UnlockSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000003 /* UnlockSheet.swift */; };
 		B1000028 /* Presets in Resources */ = {isa = PBXBuildFile; fileRef = B1000027 /* Presets */; };
 		B1000029 /* YouTubeImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100002B /* YouTubeImport.swift */; };
 		B1000082 /* YouTubeKit in Frameworks */ = {isa = PBXBuildFile; productRef = B1000081 /* YouTubeKit */; };
 		B1000091 /* Stamps.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000090 /* Stamps.swift */; };
 		B10000A1 /* Flipbooks.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000A0 /* Flipbooks.swift */; };
+		C2000011 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C2000001 /* Localizable.xcstrings */; };
+		C2000012 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C2000002 /* InfoPlist.xcstrings */; };
 		D115A3F0D2A184F36A0DC3AC /* RotoscopeiPadSupportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 925FF54F8FD6B11267BD271D /* RotoscopeiPadSupportView.swift */; };
 		E5A1000000000000000000A2 /* FirstRunOnboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000A1 /* FirstRunOnboarding.swift */; };
-		5A6E000000000000000000A2 /* StagePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A1 /* StagePalette.swift */; };
-		5A6E000000000000000000A6 /* LegacyHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A5 /* LegacyHomeView.swift */; };
-		5A6E000000000000000000A4 /* PageStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A3 /* PageStrip.swift */; };
-		5A6E000000000000000000A8 /* LegacyEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A7 /* LegacyEditorView.swift */; };
 		E5A1000000000000000000B2 /* PalangTips.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000B1 /* PalangTips.swift */; };
 		E5A1000000000000000000C2 /* PalangShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000C1 /* PalangShortcuts.swift */; };
 		E5A1000000000000000000D2 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000D1 /* AppShortcuts.xcstrings */; };
 		E5A100000000000000000E02 /* DrawingModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000E01 /* DrawingModelTests.swift */; };
-		E5A100000000000000000E14 /* MonetizationRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000E13 /* MonetizationRulesTests.swift */; };
 		E5A100000000000000000E04 /* PaletteAndFreeTierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000E03 /* PaletteAndFreeTierTests.swift */; };
+		E5A100000000000000000E14 /* MonetizationRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000E13 /* MonetizationRulesTests.swift */; };
+		F7EE0A010000000000000002 /* FreeTier.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000001 /* FreeTier.swift */; };
+		F7EE0A010000000000000004 /* UnlockSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000003 /* UnlockSheet.swift */; };
+		F7EE0A010000000000000012 /* ProLatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000011 /* ProLatch.swift */; };
+		F7EE0A010000000000000022 /* WorksManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000021 /* WorksManagerView.swift */; };
+		F7EE0A010000000000000032 /* PaywallShowcases.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000031 /* PaywallShowcases.swift */; };
+		F7EE0A010000000000000042 /* StampPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000041 /* StampPicker.swift */; };
+		F7EE0A010000000000000052 /* Pictures.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000051 /* Pictures.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -62,10 +63,12 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		C2000001 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
-		C2000002 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		5A6E000000000000000000A1 /* StagePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StagePalette.swift; sourceTree = "<group>"; };
+		5A6E000000000000000000A3 /* PageStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageStrip.swift; sourceTree = "<group>"; };
+		5A6E000000000000000000A5 /* LegacyHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyHomeView.swift; sourceTree = "<group>"; };
+		5A6E000000000000000000A7 /* LegacyEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyEditorView.swift; sourceTree = "<group>"; };
 		69D32DC4106D7910C7BA5794 /* RotoscopeiPadSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RotoscopeiPadSpec.swift; sourceTree = "<group>"; };
-		F69B2C6F87C2497F86586385 /* RotoscopeiPadRoadmap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RotoscopeiPadRoadmap.swift; sourceTree = "<group>"; };
+		71B648ACA53B0BD6FBED7A12 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		925FF54F8FD6B11267BD271D /* RotoscopeiPadSupportView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RotoscopeiPadSupportView.swift; sourceTree = "<group>"; };
 		B1000001 /* RotoscopeiPadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotoscopeiPadApp.swift; sourceTree = "<group>"; };
 		B1000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -80,31 +83,30 @@
 		B100000C /* RotoscopeiPad.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RotoscopeiPad.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B100000D /* Pickers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pickers.swift; sourceTree = "<group>"; };
 		B1000022 /* StrokeGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeGeometry.swift; sourceTree = "<group>"; };
-		F7EE0A010000000000000021 /* WorksManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorksManagerView.swift; sourceTree = "<group>"; };
-		F7EE0A010000000000000041 /* StampPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StampPicker.swift; sourceTree = "<group>"; };
-		F7EE0A010000000000000051 /* Pictures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pictures.swift; sourceTree = "<group>"; };
-		F7EE0A010000000000000031 /* PaywallShowcases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallShowcases.swift; sourceTree = "<group>"; };
 		B1000023 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		B1000025 /* PresetLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetLibrary.swift; sourceTree = "<group>"; };
-		F7EE0A010000000000000011 /* ProLatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProLatch.swift; sourceTree = "<group>"; };
-		F7EE0A010000000000000001 /* FreeTier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeTier.swift; sourceTree = "<group>"; };
-		F7EE0A010000000000000003 /* UnlockSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockSheet.swift; sourceTree = "<group>"; };
 		B1000027 /* Presets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Presets; sourceTree = "<group>"; };
 		B100002B /* YouTubeImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubeImport.swift; sourceTree = "<group>"; };
 		B1000090 /* Stamps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stamps.swift; sourceTree = "<group>"; };
 		B10000A0 /* Flipbooks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flipbooks.swift; sourceTree = "<group>"; };
+		C2000001 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		C2000002 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		E5A1000000000000000000A1 /* FirstRunOnboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstRunOnboarding.swift; sourceTree = "<group>"; };
-		5A6E000000000000000000A1 /* StagePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StagePalette.swift; sourceTree = "<group>"; };
-		5A6E000000000000000000A5 /* LegacyHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyHomeView.swift; sourceTree = "<group>"; };
-		5A6E000000000000000000A3 /* PageStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageStrip.swift; sourceTree = "<group>"; };
-		5A6E000000000000000000A7 /* LegacyEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyEditorView.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000B1 /* PalangTips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalangTips.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000C1 /* PalangShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalangShortcuts.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000D1 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		E5A100000000000000000E01 /* DrawingModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingModelTests.swift; sourceTree = "<group>"; };
-		E5A100000000000000000E13 /* MonetizationRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonetizationRulesTests.swift; sourceTree = "<group>"; };
 		E5A100000000000000000E03 /* PaletteAndFreeTierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteAndFreeTierTests.swift; sourceTree = "<group>"; };
 		E5A100000000000000000E05 /* RotoscopeiPadTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RotoscopeiPadTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5A100000000000000000E13 /* MonetizationRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonetizationRulesTests.swift; sourceTree = "<group>"; };
+		F69B2C6F87C2497F86586385 /* RotoscopeiPadRoadmap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RotoscopeiPadRoadmap.swift; sourceTree = "<group>"; };
+		F7EE0A010000000000000001 /* FreeTier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeTier.swift; sourceTree = "<group>"; };
+		F7EE0A010000000000000003 /* UnlockSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockSheet.swift; sourceTree = "<group>"; };
+		F7EE0A010000000000000011 /* ProLatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProLatch.swift; sourceTree = "<group>"; };
+		F7EE0A010000000000000021 /* WorksManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorksManagerView.swift; sourceTree = "<group>"; };
+		F7EE0A010000000000000031 /* PaywallShowcases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallShowcases.swift; sourceTree = "<group>"; };
+		F7EE0A010000000000000041 /* StampPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StampPicker.swift; sourceTree = "<group>"; };
+		F7EE0A010000000000000051 /* Pictures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pictures.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -153,6 +155,7 @@
 				F69B2C6F87C2497F86586385 /* RotoscopeiPadRoadmap.swift */,
 				E5A1000000000000000000C1 /* PalangShortcuts.swift */,
 				E5A1000000000000000000D1 /* AppShortcuts.xcstrings */,
+				71B648ACA53B0BD6FBED7A12 /* PrivacyInfo.xcprivacy */,
 			);
 			path = RotoscopeiPad;
 			sourceTree = "<group>";
@@ -349,6 +352,7 @@
 				C2000011 /* Localizable.xcstrings in Resources */,
 				C2000012 /* InfoPlist.xcstrings in Resources */,
 				E5A1000000000000000000D2 /* AppShortcuts.xcstrings in Resources */,
+				9654DF2616D73B51227F27D2 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
