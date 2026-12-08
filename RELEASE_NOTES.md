@@ -1,5 +1,182 @@
 # 팔랑북 릴리즈 노트
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+Siri에게 말하면 따라 그리기가 바로 열려요
+색과 아이콘이 새로워졌어요
+새 화면을 설정에서 미리 써 볼 수 있어요
+동영상 저장이 더 안정적이에요
+
+### App Store (English)
+
+Ask Siri to open a tracing page by name
+Fresh new colors and app icon
+Preview the new design from Settings
+Saving videos is more reliable
+
+### App Store (Japanese, ja)
+
+Siriに頼んでなぞり絵をすぐ開けます
+色とアイコンが新しくなりました
+新しいデザインを設定から先に試せます
+動画の保存がより安定しました
+
+### App Store (Chinese Simplified, zh-Hans)
+
+对 Siri 说一声，就能打开描画底图
+配色和图标焕然一新
+可在设置中抢先体验新设计
+视频保存更稳定
+
+### App Store (Chinese Traditional, zh-Hant)
+
+對 Siri 說一聲，就能打開描圖底稿
+配色與圖示煥然一新
+可在設定中搶先體驗新設計
+影片儲存更穩定
+
+### App Store (Spanish, es-MX)
+
+Pide a Siri un dibujo para calcar
+Nuevos colores y nuevo ícono
+Prueba el nuevo diseño en Configuración
+Guardar videos es más confiable
+
+### App Store (German, de-DE)
+
+Siri öffnet Vorlagen zum Nachzeichnen
+Neue Farben und neues App-Symbol
+Neues Design in den Einstellungen testen
+Videos speichern läuft zuverlässiger
+
+### App Store (French, fr-FR)
+
+Demandez à Siri d’ouvrir un modèle
+Nouvelles couleurs et nouvelle icône
+Essayez le nouveau design dans Réglages
+Enregistrement des vidéos plus fiable
+
+### App Store (Portuguese, pt-BR)
+
+Peça à Siri para abrir um desenho
+Novas cores e novo ícone
+Teste o novo visual nos Ajustes
+Salvar vídeos ficou mais confiável
+
+### App Store (Italian, it)
+
+Chiedi a Siri di aprire un disegno
+Nuovi colori e nuova icona
+Prova il nuovo design dalle Impostazioni
+Salvataggio dei video più affidabile
+
+### App Store (en-GB)
+
+Ask Siri to open a tracing page by name
+Fresh new colours and app icon
+Preview the new design from Settings
+Saving videos is more reliable
+
+### App Store (Russian, ru)
+
+Siri откроет рисунок для обводки
+Новые цвета и значок приложения
+Новый дизайн можно включить в настройках
+Видео сохраняются надёжнее
+
+### App Store (Thai, th)
+
+บอก Siri ให้เปิดภาพวาดตามได้ทันที
+สีและไอคอนใหม่
+ลองดีไซน์ใหม่ก่อนได้ในการตั้งค่า
+บันทึกวิดีโอได้เสถียรขึ้น
+
+### App Store (Vietnamese, vi)
+
+Nhờ Siri mở ngay hình để vẽ theo
+Màu sắc và biểu tượng mới
+Dùng thử thiết kế mới trong Cài đặt
+Lưu video ổn định hơn
+
+### App Store (Czech, cs)
+
+Požádejte Siri o otevření předlohy
+Nové barvy a nová ikona
+Vyzkoušejte nový vzhled v Nastavení
+Ukládání videí je spolehlivější
+
+### App Store (Danish, da)
+
+Bed Siri om at åbne en tegning
+Nye farver og nyt ikon
+Prøv det nye design i Indstillinger
+Videoer gemmes mere stabilt
+
+### App Store (Greek, el)
+
+Πείτε στο Siri να ανοίξει ένα σχέδιο
+Νέα χρώματα και νέο εικονίδιο
+Δοκιμάστε το νέο στιλ στις Ρυθμίσεις
+Πιο αξιόπιστη αποθήκευση βίντεο
+
+### App Store (Finnish, fi)
+
+Pyydä Siriä avaamaan piirrosmalli
+Uudet värit ja uusi kuvake
+Kokeile uutta ulkoasua asetuksista
+Videoiden tallennus toimii varmemmin
+
+### App Store (Indonesian, id)
+
+Minta Siri membuka gambar untuk dijiplak
+Warna dan ikon baru
+Coba desain baru lewat Pengaturan
+Menyimpan video kini lebih stabil
+
+### App Store (Norwegian, nb)
+
+Be Siri åpne en tegning du kan kalkere
+Nye farger og nytt ikon
+Prøv det nye designet i Innstillinger
+Videolagring er mer stabil
+
+### App Store (Dutch, nl-NL)
+
+Vraag Siri om een voorbeeld te openen
+Nieuwe kleuren en een nieuw icoon
+Test het nieuwe ontwerp in Instellingen
+Video's bewaren gaat betrouwbaarder
+
+### App Store (Polish, pl)
+
+Poproś Siri o rysunek do odrysowania
+Nowe kolory i nowa ikona
+Wypróbuj nowy wygląd w Ustawieniach
+Zapisywanie filmów działa stabilniej
+
+### App Store (Swedish, sv)
+
+Be Siri öppna en bild att rita av
+Nya färger och ny ikon
+Testa den nya designen i Inställningar
+Videor sparas mer stabilt
+
+### App Store (Turkish, tr)
+
+Siri'den çizim şablonu açmasını isteyin
+Yeni renkler ve yeni simge
+Yeni tasarımı Ayarlar'dan deneyin
+Video kaydetme artık daha kararlı
+
+### App Store (Arabic, ar-SA)
+
+اطلب من Siri فتح رسمة لتتبّعها
+ألوان وأيقونة جديدة
+جرّب التصميم الجديد من الإعدادات
+حفظ الفيديو أصبح أكثر ثباتًا
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
