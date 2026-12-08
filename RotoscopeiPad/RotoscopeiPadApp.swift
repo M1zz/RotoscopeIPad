@@ -30,6 +30,8 @@ struct RotoscopeiPadApp: App {
             ContentView()
                 // 개발자가 보낸 의견에 답장하면, 앱이 앞으로 올 때 답장을 시트로 보여 준다 (LeeoKit).
                 .leeoFeedbackReplyNotice(RotoscopeiPadSpec.self)
+                // 감사 · 축하, 그리고 두 번째 실행부터 Siri 에게 할 말을 한 번 알린다 (LeeoKit).
+                .leeoCelebrations(appName: RotoscopeiPadSpec.displayName)
                 .environmentObject(project)
                 .environmentObject(store)
                 // Re-read the pass when it changes (purchase, offer code) and on every return.
