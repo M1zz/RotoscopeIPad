@@ -25,6 +25,10 @@ extension RotoscopeiPadSpec {
               title: NSLocalizedString("평생 이용권 선물하기", comment: "Roadmap item: gift the lifetime pass"),
               detail: NSLocalizedString("내가 결제하면, 고른 사람이 모든 기능을 평생 쓸 수 있어요.", comment: "Roadmap item detail: gift the lifetime pass")),
 
+        .init(id: "together.nearby", status: .building,
+              title: NSLocalizedString("근처 기기와 같이 그리기", comment: "Roadmap item: draw together with a nearby device"),
+              detail: NSLocalizedString("가까이 있는 아이패드나 아이폰을 이어 한 그림을 함께 그려요.", comment: "Roadmap item detail: draw together with a nearby device")),
+
         // MARK: 다음에 만들어요
         .init(id: "a11y.voiceover", status: .building,
               title: NSLocalizedString("VoiceOver로 더 편하게", comment: "Roadmap item: better VoiceOver support"),

@@ -146,6 +146,15 @@ struct HomeView: View {
     @ViewBuilder
     private var mineCards: some View {
         blankCell
+        TogetherJoinCard(canJoin: canAddProject) {
+            Image(systemName: "person.2.wave.2.fill")
+                .font(.system(size: 44, weight: .bold))
+                .foregroundStyle(Stage.sky)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
+                    .strokeBorder(Stage.sky, style: StrokeStyle(lineWidth: 3, dash: [8, 6])))
+                .contentShape(Rectangle())
+        }
         ForEach(pictures, id: \.path) { url in
             Button {
                 if canAddProject() { project.createFromPicture(url, faded: picturesFaded) }

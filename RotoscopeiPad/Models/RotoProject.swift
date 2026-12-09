@@ -24,10 +24,21 @@ final class RotoProject: ObservableObject {
     @Published var currentFrame: Int = 0
     @Published var displayImage: UIImage?
 
-    @Published var masks: [Int: FrameMask] = [:]
+    @Published var masks: [Int: FrameMask] = [:] {
+        didSet { shareChanges(from: oldValue) }
+    }
     @Published var tool: ToolMode = .brush {
         didSet { if oldValue != tool { previousTool = oldValue } }
     }
+    /// 같이 그리기: 근처 기기와 이어지는 길. 이 작품의 장이 바뀌면 이리로 나간다.
+    let together = DrawTogether()
+    /// Lines friends on other devices are drawing right now, by device name.
+    @Published var friendLines: [String: FriendLine] = [:]
+    /// True while a friend's change is being put on the page, so it isn't sent back.
+    private var applyingRemote = false
+
+    init() { connectTogether() }
+
     /// 바로 전에 쓰던 도구 — Apple Pencil 두 번 탭으로 오간다.
     private(set) var previousTool: ToolMode = .brush
 
@@ -192,7 +203,9 @@ final class RotoProject: ObservableObject {
     /// the finger pans/zooms). Off by default so finger drawing works too.
     @Published var pencilOnly: Bool = false
 
-    @Published var liveStroke: MaskStroke?
+    @Published var liveStroke: MaskStroke? {
+        didSet { if oldValue != nil || liveStroke != nil { shareLiveStroke() } }
+    }
 
     // MARK: - Playback
 
@@ -337,7 +350,8 @@ final class RotoProject: ObservableObject {
     /// Shapes a sketchbook's page to the drawing area (long side 1600) while
     /// it's still empty — once drawn on, its shape never changes.
     func fitPage(to area: CGSize) {
-        guard isSketchbook, picture == nil, area.width > 1, area.height > 1,
+        // Drawing together: the page keeps the shape every device agreed on.
+        guard isSketchbook, picture == nil, area.width > 1, area.height > 1, !together.isConnected,
               masks.values.allSatisfy(\.strokes.isEmpty) else { return }
         let scale = Self.blankCanvasSize.width / max(area.width, area.height)
         let size = CGSize(width: (area.width * scale).rounded(), height: (area.height * scale).rounded())
@@ -699,6 +713,7 @@ final class RotoProject: ObservableObject {
 
     /// Saves and returns to the home grid.
     func goHome() {
+        together.end()
         stopPlayback()
         saveNow()
         writeThumbnail()
@@ -933,5 +948,100 @@ final class RotoProject: ObservableObject {
         guard currentFrame > 0, let prev = masks[currentFrame - 1] else { return }
         masks[currentFrame] = prev
         scheduleSave()
+    }
+}
+
+// MARK: - 같이 그리기 (DrawTogether)
+// 바뀐 장만 오간다: 획이 더해지면 그 획만, 지우거나 옮기면 그 장 통째로.
+// 받은 것은 내 것처럼 저장되고, 내가 고친 것만 다시 보낸다 (받은 걸 되돌려 보내지 않는다).
+
+/// A line a friend on another device is drawing right now.
+struct FriendLine: Equatable {
+    var page: Int
+    var stroke: MaskStroke
+}
+
+extension RotoProject {
+    /// Wires the nearby link to this work. Called once, from `init`.
+    func connectTogether() {
+        together.onMessage = { [weak self] message, _ in self?.receive(message) }
+        together.onFriendJoined = { [weak self] peer in
+            guard let self else { return }
+            together.send(.work(sharedWork), to: [peer])
+        }
+        together.onEnded = { [weak self] in self?.friendLines = [:] }
+    }
+
+    /// Drawing together needs pages both devices can open: not a video.
+    var canDrawTogether: Bool { isOpen && !hasVideo }
+
+    /// The whole work, for a device that just joined.
+    private var sharedWork: TogetherWork {
+        let pictureData = picture == nil ? nil : projectDirectory.flatMap {
+            try? Data(contentsOf: $0.appendingPathComponent(Self.pictureFileName))
+        }
+        return TogetherWork(presetId: presetId, pageCount: frameCount, pageSize: canvasSize,
+                            masks: masks, picture: pictureData,
+                            pictureFaded: picture == nil ? nil : pictureFaded)
+    }
+
+    fileprivate func shareChanges(from old: [Int: FrameMask]) {
+        guard together.isConnected, !applyingRemote else { return }
+        for message in TogetherMessage.changes(from: old, to: masks) { together.send(message) }
+    }
+
+    fileprivate func shareLiveStroke() {
+        guard together.isConnected else { return }
+        // Every third point, and the moment the finger lifts: enough for the
+        // friend to watch the line grow.
+        if let s = liveStroke, s.points.count % 3 != 1 { return }
+        together.send(.live(from: together.me.displayName, page: currentFrame, stroke: liveStroke))
+    }
+
+    private func receive(_ message: TogetherMessage) {
+        switch message {
+        case .work(let work):
+            guard !isOpen else { return }   // a guest joins from the home grid
+            join(work)
+        case .add(let page, let strokes):
+            guard isOpen else { return }
+            applyRemote(page, (masks[page] ?? FrameMask()).adding(strokes))
+        case .page(let page, let mask):
+            guard isOpen else { return }
+            applyRemote(page, mask)
+        case .live(let from, let page, let stroke):
+            friendLines[from] = stroke.map { FriendLine(page: page, stroke: $0) }
+        }
+    }
+
+    private func applyRemote(_ page: Int, _ mask: FrameMask) {
+        applyingRemote = true
+        masks[page] = mask
+        applyingRemote = false
+        scheduleSave()
+        if page == currentFrame { writeThumbnail() }
+    }
+
+    /// A guest's copy of the host's work: a new work on this device's shelf,
+    /// the same pages, guide set or picture, and every drawing so far.
+    private func join(_ work: TogetherWork) {
+        applyingRemote = true
+        defer { applyingRemote = false }
+        if let id = work.presetId, let preset = PresetLibrary.preset(id: id) {
+            createFromPreset(preset)
+        } else {
+            // A blank work, or a guide set this device doesn't have: plain pages.
+            createBlank()
+            blankPageCount = max(1, work.pageCount)
+            pageSize = work.pageSize
+            if let data = work.picture, let image = UIImage(data: data), let dir = projectDirectory {
+                try? data.write(to: dir.appendingPathComponent(Self.pictureFileName))
+                picture = image
+                pictureFaded = work.pictureFaded ?? false
+            }
+        }
+        masks = work.masks
+        saveNow()
+        writeThumbnail()
     }
 }

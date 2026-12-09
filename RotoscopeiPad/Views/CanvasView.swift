@@ -209,6 +209,9 @@ struct CanvasView: View {
                     // erase on screen (destinationOut) instead of drawing red.
                     ctx.drawLayer { layer in
                         var strokes = project.currentMask.strokes
+                        // Drawing together: a friend's line grows on this page as they draw it.
+                        strokes += project.friendLines.values
+                            .filter { $0.page == project.currentFrame }.map(\.stroke)
                         if let live = project.liveStroke { strokes.append(live) }
                         for stroke in strokes {
                             layer.blendMode = stroke.isAdditive ? .normal : .destinationOut

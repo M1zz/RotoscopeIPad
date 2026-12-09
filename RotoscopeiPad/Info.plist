@@ -26,6 +26,13 @@
 	<true/>
 	<key>NSCameraUsageDescription</key>
 	<string>동영상을 찍어서 그림을 그리기 위해 필요해요.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_palang-draw._tcp</string>
+		<string>_palang-draw._udp</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>근처 기기와 같이 그림을 그리기 위해 필요해요.</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>애니메이션에 목소리를 녹음하기 위해 필요해요.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>

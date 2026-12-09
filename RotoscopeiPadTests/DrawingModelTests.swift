@@ -179,3 +179,44 @@ final class DrawingModelTests: XCTestCase {
         project.goHome()
     }
 }
+
+// MARK: - 같이 그리기: what travels between devices
+
+extension DrawingModelTests {
+    private func line(_ x: CGFloat) -> MaskStroke {
+        MaskStroke(points: [CGPoint(x: x, y: 0), CGPoint(x: x, y: 1)], closed: false)
+    }
+
+    func testANewLineTravelsAsJustThatLine() {
+        let first = line(0.1), second = line(0.2)
+        let changes = TogetherMessage.changes(from: [0: FrameMask(strokes: [first])],
+                                              to: [0: FrameMask(strokes: [first, second])])
+        XCTAssertEqual(changes.count, 1)
+        guard case .add(let page, let strokes) = changes.first else { return XCTFail("expected .add") }
+        XCTAssertEqual(page, 0)
+        XCTAssertEqual(strokes, [second])
+    }
+
+    func testAWipedPageTravelsWhole() {
+        let changes = TogetherMessage.changes(from: [2: FrameMask(strokes: [line(0.1)])],
+                                              to: [2: FrameMask()])
+        guard case .page(let page, let mask) = changes.first else { return XCTFail("expected .page") }
+        XCTAssertEqual(page, 2)
+        XCTAssertTrue(mask.strokes.isEmpty)
+    }
+
+    func testUntouchedPagesStayQuiet() {
+        let pages = [0: FrameMask(strokes: [line(0.1)]), 1: FrameMask(strokes: [line(0.2)])]
+        XCTAssertTrue(TogetherMessage.changes(from: pages, to: pages).isEmpty)
+    }
+
+    func testAFriendsLineSurvivesTheTripAndLandsOnce() throws {
+        let stroke = line(0.3)
+        let data = try JSONEncoder().encode(TogetherMessage.add(page: 1, strokes: [stroke]))
+        guard case .add(_, let strokes) = try JSONDecoder().decode(TogetherMessage.self, from: data) else {
+            return XCTFail("expected .add")
+        }
+        let page = FrameMask().adding(strokes).adding(strokes)
+        XCTAssertEqual(page.strokes, [stroke])
+    }
+}

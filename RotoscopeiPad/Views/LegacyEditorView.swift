@@ -104,6 +104,7 @@ struct LegacyEditorView: View {
             looksTray
             if !project.isSketchbook { moveTools.legacyToolTray() }
             Spacer(minLength: 0)
+            togetherButton
             exportButton
         }
     }
@@ -116,6 +117,7 @@ struct LegacyEditorView: View {
             drawTools.legacyToolTray()
             if !stamps.isEmpty { stampGrid.legacyToolTray() }
             Spacer(minLength: 0)
+            togetherButton
             exportButton
         }
     }
@@ -151,6 +153,7 @@ struct LegacyEditorView: View {
             Spacer(minLength: 4)
             drawTools.legacyToolTray()
             Spacer(minLength: 4)
+            togetherButton
             exportButton
         }
         if !stamps.isEmpty {
@@ -324,6 +327,17 @@ struct LegacyEditorView: View {
             .accessibilityLabel(project.hideBackground
                                 ? Text("동영상 배경 보이기") : Text("동영상 배경 숨기기"))
         }
+    }
+
+    /// 같이 그리기: lights up green while another device is drawing along.
+    private var togetherButton: some View {
+        TogetherHostButton { connected in
+            Image(systemName: connected ? "person.2.fill" : "person.2")
+                .modifier(LegacyToolIcon())
+                .foregroundStyle(connected ? Color.green : Color.accentColor)
+        }
+        .buttonStyle(LegacyToolStyle(fill: Color.primary.opacity(0.08), ink: .accentColor))
+        .accessibilityShowsLargeContentViewer()
     }
 
     private var exportButton: some View {

@@ -24,6 +24,8 @@ enum FreeTier {
     static let videoImportKey = "videoImport"    // videos ever brought in
     static let recordSecondsKey = "recordSeconds"
     static let premiumPresetKey = "premiumPreset"
+    /// Opening a room to draw together (joining one is free).
+    static let togetherKey = "together"
 
     /// Guide sets anyone can trace. The rest show a lock.
     static let freePresetIDs: Set<String> = ["01_ball", "02_bunny", "05_flower"]
@@ -101,7 +103,7 @@ enum FreeTier {
 
 /// Why the unlock sheet came up — picks the icon and the line the parent reads.
 enum LockReason: String, Identifiable {
-    case projects, presets, video, recording, general
+    case projects, presets, video, recording, together, general
 
     var id: String { rawValue }
 
@@ -112,6 +114,7 @@ enum LockReason: String, Identifiable {
         case .presets:   return "pencil.tip.crop.circle.badge.plus"
         case .video:     return "video.fill"
         case .recording: return "mic.fill"
+        case .together:  return "person.2.fill"
         case .general:   return "star.fill"
         }
     }
@@ -128,6 +131,8 @@ enum LockReason: String, Identifiable {
             return String(localized: "무료로는 동영상을 \(limits[FreeTier.videoImportKey] ?? 0)번 불러올 수 있어요.", locale: .app)
         case .recording:
             return String(localized: "무료로는 목소리를 \(limits[FreeTier.recordSecondsKey] ?? 0)초까지 녹음할 수 있어요.", locale: .app)
+        case .together:
+            return String(localized: "근처 기기와 같이 그리기는 이용권으로 열려요.")
         case .general:
             return String(localized: "한 번 결제로 팔랑북의 모든 기능을 계속 쓸 수 있어요.")
         }

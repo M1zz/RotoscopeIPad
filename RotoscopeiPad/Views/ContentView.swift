@@ -264,12 +264,14 @@ struct ContentView: View {
                 drawTools
                 Spacer(minLength: Bar.gap)
                 moveTools
+                togetherButton
             }
             VStack(spacing: Bar.gap) {
                 HStack(spacing: Bar.gap) {
                     homeButton
                     Spacer(minLength: Bar.gap)
                     moveTools
+                    togetherButton
                 }
                 HStack(spacing: Bar.gap) { drawTools }
             }
@@ -278,6 +280,17 @@ struct ContentView: View {
         .padding(.horizontal, 12)
         .padding(.vertical, 8)
         .background(Stage.bar.ignoresSafeArea(edges: .top))
+    }
+
+    /// 같이 그리기: lights up green while another device is drawing along.
+    private var togetherButton: some View {
+        TogetherHostButton { connected in
+            Image(systemName: connected ? "person.2.fill" : "person.2")
+                .modifier(ToolIcon())
+                .foregroundStyle(connected ? Color.green : Stage.barInk)
+        }
+        .buttonStyle(ToolStyle())
+        .accessibilityShowsLargeContentViewer()
     }
 
     private var homeButton: some View {

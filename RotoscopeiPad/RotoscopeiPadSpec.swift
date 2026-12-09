@@ -43,7 +43,7 @@ enum RotoscopeiPadSpec: LeeoAppSpec {
                     FreeTier.videoImportKey: 1,
                     FreeTier.recordSecondsKey: 15
                 ],
-                proOnly: [FreeTier.premiumPresetKey]),
+                proOnly: [FreeTier.premiumPresetKey, FreeTier.togetherKey]),
             // Gift the lifetime pass: the sender buys a consumable gift and gets
             // an App Store offer code for `lifetimeProductID` (pool "LeeoKit Gift",
             // filled from FeedbackHub). The App Store unlocks it — never a code

@@ -25,6 +25,7 @@ struct LegacyHomeView: View {
         case video             // pick a video from Photos
         case link              // paste a video URL (parent enters it)
         case blank             // 빈 화면: empty white flipbook, no video
+        case together          // 같이 그리기: join a work open on a nearby device
         case picture(URL)      // a grown-up's picture to draw over
         case preset(GuidePreset)
         case project(URL)
@@ -35,6 +36,7 @@ struct LegacyHomeView: View {
             case .video: return "video"
             case .link: return "link"
             case .blank: return "blank"
+            case .together: return "together"
             case .picture(let url): return "picture-\(url.path)"
             case .preset(let p): return "preset-\(p.id)"
             case .project(let url): return url.path
@@ -43,7 +45,7 @@ struct LegacyHomeView: View {
     }
 
     private var items: [Item] {
-        var list: [Item] = [.blank] + pictures.map { .picture($0) }
+        var list: [Item] = [.blank, .together] + pictures.map { .picture($0) }
         if flipbooksOpen {
             if CameraVideoPicker.isAvailable { list.append(.camera) }
             list.append(.video)
@@ -169,6 +171,18 @@ struct LegacyHomeView: View {
             }
         case .blank:
             blankCell
+        case .together:
+            TogetherJoinCard(canJoin: canAddProject) {
+                VStack(spacing: 10) {
+                    Image(systemName: "person.2.wave.2.fill")
+                        .font(.system(size: 44))
+                    Image(systemName: "plus")
+                        .font(.system(size: 28, weight: .bold))
+                }
+                .foregroundStyle(.white)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(RoundedRectangle(cornerRadius: 16).fill(Color.orange))
+            }
         case .picture(let url):
             Button {
                 if canAddProject() { project.createFromPicture(url, faded: picturesFaded) }

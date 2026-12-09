@@ -50,6 +50,8 @@
 		F7EE0A010000000000000032 /* PaywallShowcases.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000031 /* PaywallShowcases.swift */; };
 		F7EE0A010000000000000042 /* StampPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000041 /* StampPicker.swift */; };
 		F7EE0A010000000000000052 /* Pictures.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000051 /* Pictures.swift */; };
+		B10000C1 /* DrawTogether.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000C0 /* DrawTogether.swift */; };
+		B10000C3 /* TogetherViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000C2 /* TogetherViews.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -107,6 +109,8 @@
 		F7EE0A010000000000000031 /* PaywallShowcases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallShowcases.swift; sourceTree = "<group>"; };
 		F7EE0A010000000000000041 /* StampPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StampPicker.swift; sourceTree = "<group>"; };
 		F7EE0A010000000000000051 /* Pictures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pictures.swift; sourceTree = "<group>"; };
+		B10000C0 /* DrawTogether.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawTogether.swift; sourceTree = "<group>"; };
+		B10000C2 /* TogetherViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TogetherViews.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -179,6 +183,7 @@
 				F7EE0A010000000000000001 /* FreeTier.swift */,
 				B1000090 /* Stamps.swift */,
 				B10000A0 /* Flipbooks.swift */,
+				B10000C0 /* DrawTogether.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -203,6 +208,7 @@
 				5A6E000000000000000000A3 /* PageStrip.swift */,
 				5A6E000000000000000000A7 /* LegacyEditorView.swift */,
 				E5A1000000000000000000B1 /* PalangTips.swift */,
+				B10000C2 /* TogetherViews.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -385,6 +391,7 @@
 				B1000029 /* YouTubeImport.swift in Sources */,
 				B1000091 /* Stamps.swift in Sources */,
 				B10000A1 /* Flipbooks.swift in Sources */,
+				B10000C1 /* DrawTogether.swift in Sources */,
 				27635556B9AD3A223B0C6677 /* RotoscopeiPadSpec.swift in Sources */,
 				4BDB97D041044798868D72C9 /* RotoscopeiPadRoadmap.swift in Sources */,
 				D115A3F0D2A184F36A0DC3AC /* RotoscopeiPadSupportView.swift in Sources */,
@@ -394,6 +401,7 @@
 				5A6E000000000000000000A4 /* PageStrip.swift in Sources */,
 				5A6E000000000000000000A8 /* LegacyEditorView.swift in Sources */,
 				E5A1000000000000000000B2 /* PalangTips.swift in Sources */,
+				B10000C3 /* TogetherViews.swift in Sources */,
 				E5A1000000000000000000C2 /* PalangShortcuts.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -580,7 +588,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.69.0;
+				minimumVersion = 3.71.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

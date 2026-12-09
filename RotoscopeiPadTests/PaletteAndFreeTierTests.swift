@@ -63,6 +63,12 @@ final class PaletteAndFreeTierTests: XCTestCase {
         XCTAssertTrue(paid.evaluate(FreeTier.projectKey, current: 500).isAllowed)
     }
 
+    func testOpeningARoomToDrawTogetherNeedsThePass() {
+        XCTAssertFalse(freeGate.allows(FreeTier.togetherKey))
+        let paid = LeeoGate(policy: RotoscopeiPadSpec.gate, hasPro: true, isTrialActive: false)
+        XCTAssertTrue(paid.allows(FreeTier.togetherKey))
+    }
+
     func testRecordingLimitOnlyForFreeInstalls() {
         XCTAssertEqual(FreeTier.recordingLimit(hasPro: false), 15)
         XCTAssertNil(FreeTier.recordingLimit(hasPro: true))
