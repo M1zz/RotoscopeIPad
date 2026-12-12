@@ -445,7 +445,10 @@ final class RotoProject: ObservableObject {
         guard let dirs = try? FileManager.default.contentsOfDirectory(at: root,
                                                                       includingPropertiesForKeys: nil) else { return [] }
         // Read each date once, not on every comparison — the shelf can hold dozens of works.
+        // Rebuild each address from `root`: on a real device the folder listing answers with
+        // /private/var/… while the root says /var/…, and the same work would not equal itself.
         let dated: [(dir: URL, at: Date)] = dirs.filter(\.hasDirectoryPath)
+            .map { root.appendingPathComponent($0.lastPathComponent, isDirectory: true) }
             .map { ($0, editedAt($0) ?? .distantPast) }
         return dated.sorted { $0.at > $1.at }.map(\.dir)
     }
