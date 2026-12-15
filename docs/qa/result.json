@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-15",
+  "commit": "0ea4425",
+  "verdict": "fail",
+  "passed": 15,
+  "failed": 2,
+  "device": "iPhone 16 Plus (실기기, 00008140-001143310113001C)",
+  "locales": ["ko", "en-US"],
+  "bugs": [
+    {"id": "B1", "title": "처음 깐 홈에 따라 그리기 · 동영상 불러오기 · 움직이는 그림이 없다(설정 스위치가 꺼진 채 시작)", "severity": "high", "locale": "all", "test": "RotoscopeiPadUITests/QACoreTests/test09_FreshInstallShowsPromisedFeatures"},
+    {"id": "B2", "title": "그림판에 스토어가 약속한 되돌리기가 없다", "severity": "medium", "locale": "all", "test": "RotoscopeiPadUITests/QACoreTests/test10_UndoExists"},
+    {"id": "B3", "title": "사진 저장 · 녹음 권한을 거절하면 아무 안내가 없다", "severity": "medium", "locale": "ko", "test": "RotoscopeiPadUITests/QAProbeTests/testSaveMicVideoButtonsRespond"},
+    {"id": "B4", "title": "Siri 안내 카드가 그림판과 쪽 넘기기 막대를 가린다", "severity": "low", "locale": "ko", "test": "RotoscopeiPadUITests/QACoreTests/test02_TracingFlipbookPlaysAndSurvives"},
+    {"id": "B5", "title": "아이폰 그림판 도구 막대 양 끝(홈 · 사진 저장 · 자동차 도장)이 화면 밖으로 잘린다", "severity": "low", "locale": "all", "test": "RotoscopeiPadUITests/QALocaleTests/test_ko"}
+  ],
+  "suspects": [
+    {"id": "S1", "title": "재생하면 그리지 않은 장도 빈 화면으로 같이 돌아 아이 그림이 잠깐만 보인다", "severity": "medium", "locale": "all", "test": "RotoscopeiPadUITests/QACoreTests/test02_TracingFlipbookPlaysAndSurvives"},
+    {"id": "S2", "title": "다시 연 작품이 1장이 아니라 재생을 멈춘 장에서 열린다", "severity": "low", "locale": "all", "test": "RotoscopeiPadUITests/QACoreTests/test02_TracingFlipbookPlaysAndSurvives"},
+    {"id": "S3", "title": "도장은 한 번 찍으면 붓으로 돌아간다", "severity": "low", "locale": "all", "test": "RotoscopeiPadUITests/QACoreTests/test06_StampThenClearPage"},
+    {"id": "S4", "title": "상품은 평생 이용권인데 설정에 'Pro 선물하기'가 있다", "severity": "low", "locale": "all", "test": "RotoscopeiPadUITests/QAButtonTests/test02_SettingsRows"},
+    {"id": "S5", "title": "스토어는 '새 도장'이라 했는데 그림판엔 고양이 도장이 있고 새 도장이 없다", "severity": "low", "locale": "all", "test": "RotoscopeiPadUITests/QAButtonTests/test01_CanvasButtons"}
+  ],
+  "notChecked": [
+    "사진 앱에 실제 저장(권한 거절함) · 저장 영상 끝 카드",
+    "목소리 녹음 실제 녹음 · 무료 15초 제한",
+    "카메라 촬영 · 사진의 동영상 불러오기 · 실제 동영상 링크 · 배경 가리기",
+    "같이 그리기(두 번째 기기 필요)",
+    "결제 · 구매 복원 · 선물 · 가족 공유",
+    "Siri 음성 명령",
+    "백업 및 복원 실제 동작 · 휴지통에서 되살리기",
+    "무료 제한: 빈 플립북 10장 · 동영상 1회",
+    "ko · en-US 외 23개 언어(ar 오른쪽에서 왼쪽 배치 포함)",
+    "iPad"
+  ],
+  "failures": [
+    {"feature": "처음 쓰는 사람의 따라 그리기 · 동영상으로 그리기", "what": "앱을 새로 깔고 켰더니 홈에 따라 그리기와 동영상 불러오기가 없고 설정 안쪽 스위치를 켜야 나온다", "test": "RotoscopeiPadUITests/QACoreTests/test09_FreshInstallShowsPromisedFeatures", "locale": "ko"},
+    {"feature": "그림 되돌리기", "what": "선을 그은 뒤 되돌리려 했는데 그림판에 되돌리기 버튼이 없다", "test": "RotoscopeiPadUITests/QACoreTests/test10_UndoExists", "locale": "ko"}
+  ]
+}
