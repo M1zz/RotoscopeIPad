@@ -156,6 +156,7 @@ struct RotoscopeiPadSupportView: View {
     private var supportSection: some View {
         Section {
             LeeoSupportSection<RotoscopeiPadSpec>()
+            LeeoShareAppLink<RotoscopeiPadSpec>()
             NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
         } header: { Text("지원") }
     }
