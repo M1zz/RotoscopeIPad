@@ -85,7 +85,7 @@ struct RotoscopeiPadSupportView: View {
             if !store.hasPro {
                 restoreButton
             }
-        } header: { Text("요금제와 응원") }
+        } header: { Text(LeeoTipText.planSection) }
     }
 
     private var restoreButton: some View {
