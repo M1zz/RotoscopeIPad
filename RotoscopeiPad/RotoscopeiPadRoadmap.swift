@@ -48,7 +48,7 @@ extension RotoscopeiPadSpec {
         .init(id: "whatsnew", status: .planned,
               title: NSLocalizedString("업데이트 소식", comment: "Roadmap item: what's new"),
               detail: NSLocalizedString("업데이트 뒤 처음 열 때 무엇이 새로 생겼는지 알려 줘요.", comment: "Roadmap item detail: what's new")),
-        .init(id: "widgets", status: .planned,
+        .init(id: "widgets", status: .building,
               title: NSLocalizedString("홈 화면 위젯", comment: "Roadmap item: home screen widgets"),
               detail: NSLocalizedString("앱을 열지 않고 홈 화면에서 아이 작품을 바로 봐요.", comment: "Roadmap item detail: home screen widgets")),
         .init(id: "sync.icloud", status: .planned,

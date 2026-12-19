@@ -43,6 +43,8 @@ struct RotoscopeiPadApp: App {
 
     private func onReturn(_: ScenePhase, to phase: ScenePhase) {
         if phase == .active { Task { await syncLatch() } }
+        // Leaving the app with a work open: the widget shows what was just drawn.
+        if phase == .background { project.hangOnWidget() }
     }
 
     private func syncLatch() async {
