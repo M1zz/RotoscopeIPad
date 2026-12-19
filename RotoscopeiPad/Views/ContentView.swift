@@ -24,6 +24,7 @@ struct ContentView: View {
     @State private var showSupport = false
     @State private var showOnboarding = false
     @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
+    @Environment(\.openURL) private var openURL
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.colorScheme) private var colorScheme
     /// The stamps to choose from, opened by the stamp tool.
@@ -67,6 +68,18 @@ struct ContentView: View {
             guard reached else { return }
             project.recordingLimitReached = false
             lock = .recording
+        }
+        // Saving or recording didn't work: say so, and show the way to Settings.
+        .alert(Text("어른에게 보여 주세요"),
+               isPresented: Binding(get: { project.trouble != nil },
+                                    set: { if !$0 { project.trouble = nil } }),
+               presenting: project.trouble) { trouble in
+            if trouble.isPermission, let url = URL(string: UIApplication.openSettingsURLString) {
+                Button("설정 열기") { openURL(url) }
+            }
+            Button("닫기", role: .cancel) {}
+        } message: { trouble in
+            Text(verbatim: trouble.message)
         }
         .overlay { pageFlashOverlay }
         .overlay { exportOverlay }
@@ -747,7 +760,7 @@ struct ContentView: View {
                 try? await Task.sleep(nanoseconds: 2_000_000_000)
                 withAnimation { showDone = false }
             } catch {
-                project.statusMessage = error.localizedDescription
+                project.trouble = .init(savingFailed: error)
             }
             project.isExporting = false
         }

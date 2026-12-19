@@ -236,7 +236,8 @@ final class RotoProject: ObservableObject {
         guard isOpen, frameCount > 1, !isRecording, let audioURL else { return }
         AVAudioApplication.requestRecordPermission { [weak self] granted in
             DispatchQueue.main.async {
-                guard granted, let self else { return }
+                guard let self else { return }
+                guard granted else { return self.trouble = .microphoneDenied }
                 self.beginDubbing(to: audioURL, limit: limit)
             }
         }
@@ -288,6 +289,39 @@ final class RotoProject: ObservableObject {
     @Published var isExporting = false
     @Published var exportProgress: Double = 0
     @Published var statusMessage: String = String(localized: "동영상을 가져오면 시작할 수 있어요!")
+
+    /// Something a grown-up has to see: shown as an alert over the page.
+    @Published var trouble: Trouble?
+
+    enum Trouble: Equatable {
+        case microphoneDenied
+        case photosDenied
+        case saveFailed(String)
+
+        var message: String {
+            switch self {
+            case .microphoneDenied:
+                return String(localized: "목소리를 녹음하려면 설정에서 마이크를 허용해 주세요.")
+            case .photosDenied:
+                return Exporter.ExportError.photosAccessDenied.localizedDescription
+            case .saveFailed(let reason):
+                return reason
+            }
+        }
+
+        /// Turned off in the system's Settings, so that's where the way out is.
+        var isPermission: Bool {
+            self == .microphoneDenied || self == .photosDenied
+        }
+
+        init(savingFailed error: Error) {
+            if case Exporter.ExportError.photosAccessDenied = error {
+                self = .photosDenied
+            } else {
+                self = .saveFailed(error.localizedDescription)
+            }
+        }
+    }
 
     // Sheet / picker triggers for the UI.
     @Published var showVideoPicker = false

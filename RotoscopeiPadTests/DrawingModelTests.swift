@@ -219,4 +219,16 @@ extension DrawingModelTests {
         let page = FrameMask().adding(strokes).adding(strokes)
         XCTAssertEqual(page.strokes, [stroke])
     }
+
+    // MARK: - When saving or recording doesn't work
+
+    func testOnlyDeniedAccessPointsToSettings() {
+        XCTAssertEqual(RotoProject.Trouble(savingFailed: Exporter.ExportError.photosAccessDenied), .photosDenied)
+        XCTAssertTrue(RotoProject.Trouble.photosDenied.isPermission)
+        XCTAssertTrue(RotoProject.Trouble.microphoneDenied.isPermission)
+
+        let other = RotoProject.Trouble(savingFailed: Exporter.ExportError.encodeFailed)
+        XCTAssertFalse(other.isPermission)
+        XCTAssertEqual(other.message, Exporter.ExportError.encodeFailed.localizedDescription)
+    }
 }

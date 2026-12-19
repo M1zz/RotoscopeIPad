@@ -82,6 +82,7 @@ struct LegacyEditorView: View {
                     VStack(spacing: 8) {
                         toolRow
                         HStack(spacing: 6) {
+                            if !stamps.isEmpty { stampGrid.legacyToolTray() }
                             looksTray
                             if !project.isSketchbook { moveTools.legacyToolTray() }
                         }
@@ -109,13 +110,12 @@ struct LegacyEditorView: View {
         }
     }
 
-    /// Too narrow for one line: home · draw · stamps · save, then looks and move.
+    /// Too narrow for one line: home · draw · save, then stamps, looks and move.
     private var toolRow: some View {
         HStack(spacing: 6) {
             iconButton("house.fill", label: "홈으로") { project.goHome() }
             Spacer(minLength: 0)
             drawTools.legacyToolTray()
-            if !stamps.isEmpty { stampGrid.legacyToolTray() }
             Spacer(minLength: 0)
             togetherButton
             exportButton
@@ -145,17 +145,21 @@ struct LegacyEditorView: View {
         }
     }
 
-    /// A phone: home · draw tray (with sizes) · save, then stamps, colors, and sound and play.
+    /// A phone: home · sound and play · save, then the draw tray (with sizes), stamps and colors.
+    /// The draw tray alone is 310pt wide, so it gets a line of its own.
     @ViewBuilder
     private var compactRows: some View {
         HStack(spacing: 0) {
             iconButton("house.fill", label: "홈으로") { project.goHome() }
             Spacer(minLength: 4)
-            drawTools.legacyToolTray()
-            Spacer(minLength: 4)
-            togetherButton
+            if !project.isSketchbook {
+                moveTools.legacyToolTray()
+                Spacer(minLength: 4)
+            }
+            togetherButton.padding(.trailing, LegacyBar.gap)
             exportButton
         }
+        drawTools.legacyToolTray()
         if !stamps.isEmpty {
             HStack(spacing: LegacyBar.gap) {
                 ForEach(stamps) { stampButton($0) }
@@ -163,9 +167,6 @@ struct LegacyEditorView: View {
             .legacyToolTray()
         }
         looksTray
-        if !project.isSketchbook {
-            moveTools.legacyToolTray()
-        }
     }
 
     /// Each tool has its own color; its size dot lights up in the same color,
