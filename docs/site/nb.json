@@ -33,7 +33,7 @@
     },
     {
       "title": "Stempler og ti farger",
-      "text": "Trykk ut hjerter, sirkler, firkanter, trekanter, stjerner, blomster, biler og fugler. Stempler og pensler finnes i tre størrelser, og det er ti farger å velge mellom.\nMed viskelær og angre er feil lette å rette. Tegn med fingeren eller Apple Pencil.",
+      "text": "Trykk ut hjerter, sirkler, firkanter, trekanter, stjerner, blomster, biler og fugler. Stempler og pensler finnes i tre størrelser, og det er ti farger å velge mellom.\nMed viskelæret er feil lette å rette. Tegn med fingeren eller Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Indigo lenke", "Lim inn en lenke til en videofil"],
       ["Oransje pil", "Neste side"],
       ["Blå spill av", "Spill av animasjonen, trykk igjen for å stoppe"],
-      ["Buet pil", "Angre siste strek"],
-      ["Rød søppelkasse", "Tøm hele siden (angre henter den tilbake)"],
+      ["Rød søppelkasse", "Tøm hele siden"],
       ["Mikrofon", "Ta opp stemme mens animasjonen går i løkke"],
       ["Videoikon", "Skjul videobakgrunnen (rosa med strek betyr bare tegninger)"],
       ["Grønn lagring", "Lagre som video i Bilder"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Håndflaten lager stadig merker.",
-        "a": "Den buede pilen fjerner siste strek, og den røde søppelkassen tømmer hele siden (angre henter den tilbake). Skjer det ofte, send oss en e-post, så hjelper vi deg."
+        "a": "Visk ut merkene med viskelæret, eller trykk på den røde søppelkassen for å tømme hele siden. Skjer det ofte, send oss en e-post, så hjelper vi deg."
       },
       {
         "q": "Hvorfor kommer det et regnestykke før kjøpsskjermen?",

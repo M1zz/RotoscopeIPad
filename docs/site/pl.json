@@ -33,7 +33,7 @@
     },
     {
       "title": "Pieczątki i dziesięć kolorów",
-      "text": "Odbijaj serduszka, kółka, kwadraty, trójkąty, gwiazdki, kwiatki, auta i ptaszki. Pieczątki i pędzle mają po trzy rozmiary, a do wyboru jest dziesięć kolorów.\nGumka i cofanie pozwalają łatwo poprawić pomyłki. Rysuj palcem lub Apple Pencil.",
+      "text": "Odbijaj serduszka, kółka, kwadraty, trójkąty, gwiazdki, kwiatki, auta i ptaszki. Pieczątki i pędzle mają po trzy rozmiary, a do wyboru jest dziesięć kolorów.\nGumka pozwala łatwo poprawić pomyłki. Rysuj palcem lub Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Granatowy link", "Wklej link do pliku wideo"],
       ["Pomarańczowa strzałka", "Następna strona"],
       ["Niebieskie odtwarzanie", "Odtwórz animację, dotknij ponownie, by zatrzymać"],
-      ["Zakrzywiona strzałka", "Cofnij ostatnią linię"],
-      ["Czerwony kosz", "Wyczyść całą stronę (cofanie ją przywraca)"],
+      ["Czerwony kosz", "Wyczyść całą stronę"],
       ["Mikrofon", "Nagraj głos, gdy animacja się zapętla"],
       ["Ikona filmu", "Ukryj tło filmu (różowa z kreską: same rysunki)"],
       ["Zielony zapis", "Zapisz jako film w Zdjęciach"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Dłoń ciągle zostawia ślady.",
-        "a": "Zakrzywiona strzałka usuwa ostatnią linię, a czerwony kosz czyści całą stronę (cofanie ją przywraca). Jeśli zdarza się to często, napisz do nas, a pomożemy."
+        "a": "Zetrzyj ślady gumką albo dotknij czerwonego kosza, aby wyczyścić całą stronę. Jeśli zdarza się to często, napisz do nas, a pomożemy."
       },
       {
         "q": "Dlaczego przed ekranem zakupu jest działanie do rozwiązania?",

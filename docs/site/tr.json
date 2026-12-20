@@ -33,7 +33,7 @@
     },
     {
       "title": "Damgalar ve on renk",
-      "text": "Kalp, daire, kare, üçgen, yıldız, çiçek, araba ve kuş damgalarını dokunarak basın. Damgalar ve fırçalar üçer boyutta, renkler ise tam on tane.\nSilgi ve geri alma sayesinde hatalar kolayca düzelir. Parmakla ya da Apple Pencil ile çizin.",
+      "text": "Kalp, daire, kare, üçgen, yıldız, çiçek, araba ve kuş damgalarını dokunarak basın. Damgalar ve fırçalar üçer boyutta, renkler ise tam on tane.\nSilgi sayesinde hatalar kolayca düzelir. Parmakla ya da Apple Pencil ile çizin.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Çivit mavisi bağlantı", "Bir video dosyasının bağlantısını yapıştır"],
       ["Turuncu ok", "Sonraki sayfa"],
       ["Mavi Oynat", "Animasyonu oynat, durdurmak için tekrar dokun"],
-      ["Kıvrık ok", "Son çizgiyi geri al"],
-      ["Kırmızı çöp kutusu", "Tüm sayfayı temizle (geri al ile geri gelir)"],
+      ["Kırmızı çöp kutusu", "Tüm sayfayı temizle"],
       ["Mikrofon", "Animasyon tekrar ederken ses kaydet"],
       ["Video simgesi", "Video arka planını gizle (pembe ve çizgiliyse yalnızca çizimler)"],
       ["Yeşil kaydet", "Fotoğraflar'a video olarak kaydet"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Avucum sürekli iz bırakıyor.",
-        "a": "Kıvrık ok son çizgiyi siler, kırmızı çöp kutusu tüm sayfayı temizler (geri al ile geri gelir). Sık oluyorsa bize e-posta gönderin, yardımcı olalım."
+        "a": "İzleri silgiyle silin ya da tüm sayfayı temizlemek için kırmızı çöp kutusuna dokunun. Sık oluyorsa bize e-posta gönderin, yardımcı olalım."
       },
       {
         "q": "Satın alma ekranından önce neden bir matematik sorusu var?",

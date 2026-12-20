@@ -33,7 +33,7 @@
     },
     {
       "title": "Con dấu và mười màu",
-      "text": "Chạm là đóng được trái tim, hình tròn, hình vuông, hình tam giác, ngôi sao, bông hoa, ô tô và chú chim. Con dấu và cọ đều có ba cỡ, cùng mười màu để chọn.\nCó cục tẩy và hoàn tác nên vẽ sai cũng sửa được ngay. Vẽ bằng ngón tay hoặc Apple Pencil.",
+      "text": "Chạm là đóng được trái tim, hình tròn, hình vuông, hình tam giác, ngôi sao, bông hoa, ô tô và chú chim. Con dấu và cọ đều có ba cỡ, cùng mười màu để chọn.\nCó cục tẩy nên vẽ sai cũng sửa được ngay. Vẽ bằng ngón tay hoặc Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Liên kết màu chàm", "Dán liên kết tới tệp video"],
       ["Mũi tên cam", "Trang sau"],
       ["Nút phát xanh dương", "Phát hoạt hình, chạm lần nữa để dừng"],
-      ["Mũi tên cong", "Hoàn tác nét vừa vẽ"],
-      ["Thùng rác đỏ", "Xóa cả trang (hoàn tác để lấy lại)"],
+      ["Thùng rác đỏ", "Xóa cả trang"],
       ["Micrô", "Ghi giọng nói trong lúc hoạt hình chạy lặp lại"],
       ["Biểu tượng video", "Ẩn nền video (sọc hồng nghĩa là chỉ hiện tranh vẽ)"],
       ["Nút lưu xanh lá", "Lưu thành video vào Ảnh"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Lòng bàn tay cứ để lại vết.",
-        "a": "Mũi tên cong xóa nét vừa vẽ, còn thùng rác đỏ xóa cả trang (hoàn tác để lấy lại). Nếu xảy ra thường xuyên, hãy gửi email để chúng tôi hỗ trợ."
+        "a": "Dùng cục tẩy để xóa vết, hoặc chạm thùng rác đỏ để xóa cả trang. Nếu xảy ra thường xuyên, hãy gửi email để chúng tôi hỗ trợ."
       },
       {
         "q": "Sao lại có phép tính trước màn hình mua?",

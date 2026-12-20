@@ -33,7 +33,7 @@
     },
     {
       "title": "Des tampons et dix couleurs",
-      "text": "Cœur, rond, carré, triangle, étoile, fleur, voiture et oiseau : il suffit de toucher pour tamponner. Tampons et pinceaux existent chacun en trois tailles, avec dix couleurs au choix.\nLa gomme et l’annulation rattrapent les erreurs en un instant. On dessine au doigt ou avec l’Apple Pencil.",
+      "text": "Cœur, rond, carré, triangle, étoile, fleur, voiture et oiseau : il suffit de toucher pour tamponner. Tampons et pinceaux existent chacun en trois tailles, avec dix couleurs au choix.\nLa gomme rattrape les erreurs en un instant. On dessine au doigt ou avec l’Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -91,12 +91,8 @@
         "Lire l’animation, toucher à nouveau pour arrêter"
       ],
       [
-        "Flèche courbe",
-        "Annuler le dernier trait"
-      ],
-      [
         "Corbeille rouge",
-        "Effacer toute la page (Annuler la récupère)"
+        "Effacer toute la page"
       ],
       [
         "Micro",
@@ -162,7 +158,7 @@
       },
       {
         "q": "La paume de la main laisse des traits.",
-        "a": "La flèche courbe supprime le dernier trait, et la corbeille rouge efface toute la page (Annuler la récupère). Si cela arrive souvent, écrivez-nous, nous vous aiderons."
+        "a": "Effacez les marques avec la gomme, ou touchez la corbeille rouge pour effacer toute la page. Si cela arrive souvent, écrivez-nous, nous vous aiderons."
       },
       {
         "q": "Pourquoi un calcul avant l’écran d’achat ?",

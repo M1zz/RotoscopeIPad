@@ -33,7 +33,7 @@
     },
     {
       "title": "Sellos y diez colores",
-      "text": "Decora con sellos de corazón, círculo, cuadrado, triángulo, estrella, flor, carro y pájaro. Hay tres tamaños de sello y tres grosores de pincel, con diez colores para elegir.\nCon el borrador y deshacer, los errores se corrigen en un momento. Se dibuja con el dedo o con Apple Pencil.",
+      "text": "Decora con sellos de corazón, círculo, cuadrado, triángulo, estrella, flor, carro y pájaro. Hay tres tamaños de sello y tres grosores de pincel, con diez colores para elegir.\nCon el borrador, los errores se corrigen en un momento. Se dibuja con el dedo o con Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Enlace índigo", "Pegar el enlace de un archivo de video"],
       ["Flecha naranja", "Hoja siguiente"],
       ["Reproducir azul", "Reproducir la animación, tocar otra vez para detener"],
-      ["Flecha curva", "Deshacer la última línea"],
-      ["Bote de basura rojo", "Borrar toda la hoja (deshacer la recupera)"],
+      ["Bote de basura rojo", "Borrar toda la hoja"],
       ["Micrófono", "Grabar la voz mientras la animación se repite"],
       ["Ícono de video", "Ocultar el fondo del video (con rayas rosas, solo se ven los dibujos)"],
       ["Guardar verde", "Guardar en Fotos como video"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "La palma de la mano deja rayas sin querer.",
-        "a": "La flecha curva borra la última línea, y el bote de basura rojo borra toda la hoja (deshacer la recupera). Si te pasa seguido, escríbenos y te ayudamos."
+        "a": "Quita las marcas con el borrador, o toca el bote de basura rojo para borrar toda la hoja. Si te pasa seguido, escríbenos y te ayudamos."
       },
       {
         "q": "¿Por qué aparece una pregunta de matemáticas antes de la compra?",

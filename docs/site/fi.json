@@ -33,7 +33,7 @@
     },
     {
       "title": "Leimat ja kymmenen väriä",
-      "text": "Napauta paperille sydämiä, ympyröitä, neliöitä, kolmioita, tähtiä, kukkia, autoja ja lintuja. Leimoja ja siveltimiä on kolmea kokoa, ja värejä on kymmenen.\nPyyhekumilla ja kumoa-painikkeella virheet korjaantuvat helposti. Piirtää voi sormella tai Apple Pencilillä.",
+      "text": "Napauta paperille sydämiä, ympyröitä, neliöitä, kolmioita, tähtiä, kukkia, autoja ja lintuja. Leimoja ja siveltimiä on kolmea kokoa, ja värejä on kymmenen.\nPyyhekumilla virheet korjaantuvat helposti. Piirtää voi sormella tai Apple Pencilillä.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Indigonsininen linkki", "Liitä linkki videotiedostoon"],
       ["Oranssi nuoli", "Seuraava sivu"],
       ["Sininen toisto", "Toista animaatio, uusi napautus pysäyttää"],
-      ["Kaareva nuoli", "Kumoa viimeinen viiva"],
-      ["Punainen roskakori", "Tyhjennä koko sivu (kumoa tuo sen takaisin)"],
+      ["Punainen roskakori", "Tyhjennä koko sivu"],
       ["Mikrofoni", "Äänitä, kun animaatio pyörii silmukassa"],
       ["Videokuvake", "Piilota videotausta (vaaleanpunainen ja yliviivattu: vain piirrokset)"],
       ["Vihreä tallennus", "Tallenna videona Kuviin"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Kämmen jättää jatkuvasti jälkiä.",
-        "a": "Kaareva nuoli poistaa viimeisen viivan, ja punainen roskakori tyhjentää koko sivun (kumoa tuo sen takaisin). Jos tätä tapahtuu usein, lähetä meille sähköpostia, niin autamme."
+        "a": "Pyyhi jäljet pyyhekumilla tai tyhjennä koko sivu punaisella roskakorilla. Jos tätä tapahtuu usein, lähetä meille sähköpostia, niin autamme."
       },
       {
         "q": "Miksi ennen ostonäkymää tulee laskutehtävä?",

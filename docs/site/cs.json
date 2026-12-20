@@ -33,7 +33,7 @@
     },
     {
       "title": "Razítka a deset barev",
-      "text": "Jedním klepnutím se razí srdíčka, kruhy, čtverce, trojúhelníky, hvězdy, kytičky, autíčka a ptáčci. Razítka i štětce mají po třech velikostech a barev je deset.\nGuma a krok zpět chyby hned spraví. Kreslí se prstem nebo Apple Pencilem.",
+      "text": "Jedním klepnutím se razí srdíčka, kruhy, čtverce, trojúhelníky, hvězdy, kytičky, autíčka a ptáčci. Razítka i štětce mají po třech velikostech a barev je deset.\nGuma chyby hned spraví. Kreslí se prstem nebo Apple Pencilem.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Indigový odkaz", "Vložit odkaz na videosoubor"],
       ["Oranžová šipka", "Další stránka"],
       ["Modré přehrát", "Přehrát animaci, dalším klepnutím zastavit"],
-      ["Zakřivená šipka", "Vrátit poslední čáru"],
-      ["Červený koš", "Vymazat celou stránku (krok zpět ji vrátí)"],
+      ["Červený koš", "Vymazat celou stránku"],
       ["Mikrofon", "Nahrát hlas, zatímco se animace opakuje"],
       ["Ikona videa", "Skrýt pozadí videa (růžové proužky znamenají jen kresby)"],
       ["Zelené uložit", "Uložit do Fotek jako video"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Dlaň pořád nechává stopy.",
-        "a": "Zakřivená šipka odstraní poslední čáru a červený koš vymaže celou stránku (krok zpět ji vrátí). Pokud se to stává často, napište nám a pomůžeme."
+        "a": "Stopy smažete gumou, červený koš vymaže celou stránku. Pokud se to stává často, napište nám a pomůžeme."
       },
       {
         "q": "Proč je před obrazovkou nákupu příklad na násobení?",

@@ -33,7 +33,7 @@
     },
     {
       "title": "Stamps and ten colors",
-      "text": "Tap down hearts, circles, squares, triangles, stars, flowers, cars and birds. Stamps and brushes each come in three sizes, with ten colors to pick from.\nAn eraser and undo make mistakes easy to fix. Draw with a finger or Apple Pencil.",
+      "text": "Tap down hearts, circles, squares, triangles, stars, flowers, cars and birds. Stamps and brushes each come in three sizes, with ten colors to pick from.\nAn eraser makes mistakes easy to fix. Draw with a finger or Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -91,12 +91,8 @@
         "Play the animation, tap again to stop"
       ],
       [
-        "Curved arrow",
-        "Undo the last line"
-      ],
-      [
         "Red trash can",
-        "Clear the whole page (undo brings it back)"
+        "Clear the whole page"
       ],
       [
         "Mic",
@@ -162,7 +158,7 @@
       },
       {
         "q": "My palm keeps leaving marks.",
-        "a": "The curved arrow removes the last line, and the red trash can clears the whole page (undo brings it back). If it happens a lot, email us and we'll help."
+        "a": "Rub out the marks with the eraser, or tap the red trash can to clear the whole page. If it happens a lot, email us and we'll help."
       },
       {
         "q": "Why is there a math question before the purchase screen?",

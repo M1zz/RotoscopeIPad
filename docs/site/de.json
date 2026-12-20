@@ -33,7 +33,7 @@
     },
     {
       "title": "Stempel und zehn Farben",
-      "text": "Herz, Kreis, Quadrat, Dreieck, Stern, Blume, Auto und Vogel lassen sich einfach aufstempeln. Stempel und Pinsel gibt es in je drei Größen, dazu zehn Farben.\nMit Radiergummi und Widerrufen sind Fehler schnell behoben. Gemalt wird mit dem Finger oder dem Apple Pencil.",
+      "text": "Herz, Kreis, Quadrat, Dreieck, Stern, Blume, Auto und Vogel lassen sich einfach aufstempeln. Stempel und Pinsel gibt es in je drei Größen, dazu zehn Farben.\nMit dem Radiergummi sind Fehler schnell behoben. Gemalt wird mit dem Finger oder dem Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Indigoblauer Link", "Link zu einer Videodatei einfügen"],
       ["Orangefarbener Pfeil", "Nächste Seite"],
       ["Blaue Abspieltaste", "Animation abspielen, erneut tippen zum Anhalten"],
-      ["Gebogener Pfeil", "Letzten Strich widerrufen"],
-      ["Roter Papierkorb", "Ganze Seite löschen (mit Widerrufen zurückholen)"],
+      ["Roter Papierkorb", "Ganze Seite löschen"],
       ["Mikrofon", "Stimme aufnehmen, während die Animation in Schleife läuft"],
       ["Video-Symbol", "Videohintergrund ausblenden (rosa Streifen heißt: nur die Zeichnung)"],
       ["Grünes Sichern", "Als Video in Fotos sichern"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Der Handballen malt ständig mit.",
-        "a": "Der gebogene Pfeil entfernt den letzten Strich, der rote Papierkorb löscht die ganze Seite (Widerrufen holt sie zurück). Passiert das oft, schreiben Sie uns, wir helfen gern."
+        "a": "Mit dem Radiergummi entfernen Sie die Spuren, der rote Papierkorb löscht die ganze Seite. Passiert das oft, schreiben Sie uns, wir helfen gern."
       },
       {
         "q": "Warum kommt vor dem Kaufbildschirm eine Rechenaufgabe?",

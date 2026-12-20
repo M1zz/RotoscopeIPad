@@ -33,7 +33,7 @@
     },
     {
       "title": "Stempel dan sepuluh warna",
-      "text": "Ketuk untuk menempelkan stempel hati, lingkaran, persegi, segitiga, bintang, bunga, mobil, dan burung. Stempel dan kuas masing-masing punya tiga ukuran, dengan sepuluh warna untuk dipilih.\nAda penghapus dan urungkan, jadi kesalahan mudah diperbaiki. Menggambar bisa dengan jari atau Apple Pencil.",
+      "text": "Ketuk untuk menempelkan stempel hati, lingkaran, persegi, segitiga, bintang, bunga, mobil, dan burung. Stempel dan kuas masing-masing punya tiga ukuran, dengan sepuluh warna untuk dipilih.\nAda penghapus, jadi kesalahan mudah diperbaiki. Menggambar bisa dengan jari atau Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Tautan indigo", "Tempel tautan ke file video"],
       ["Panah oranye", "Halaman berikutnya"],
       ["Putar biru", "Putar animasi, ketuk lagi untuk berhenti"],
-      ["Panah melengkung", "Urungkan garis terakhir"],
-      ["Tempat sampah merah", "Bersihkan seluruh halaman (urungkan mengembalikannya)"],
+      ["Tempat sampah merah", "Bersihkan seluruh halaman"],
       ["Mikrofon", "Rekam suara selagi animasi berulang"],
       ["Ikon video", "Sembunyikan latar video (merah muda bergaris berarti hanya gambar)"],
       ["Simpan hijau", "Simpan ke Foto sebagai video"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Telapak tangan terus meninggalkan bekas.",
-        "a": "Panah melengkung menghapus garis terakhir, dan tempat sampah merah membersihkan seluruh halaman (urungkan mengembalikannya). Jika sering terjadi, kirim email kepada kami dan kami akan membantu."
+        "a": "Hapus bekasnya dengan penghapus, atau ketuk tempat sampah merah untuk membersihkan seluruh halaman. Jika sering terjadi, kirim email kepada kami dan kami akan membantu."
       },
       {
         "q": "Mengapa ada soal hitungan sebelum layar pembelian?",

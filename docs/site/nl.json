@@ -33,7 +33,7 @@
     },
     {
       "title": "Stempels en tien kleuren",
-      "text": "Stempel hartjes, cirkels, vierkanten, driehoeken, sterren, bloemen, auto’s en vogels. Stempels en kwasten zijn er in drie formaten, en er zijn tien kleuren om uit te kiezen.\nMet de gum en ongedaan maken is een foutje zo hersteld. Teken met je vinger of Apple Pencil.",
+      "text": "Stempel hartjes, cirkels, vierkanten, driehoeken, sterren, bloemen, auto’s en vogels. Stempels en kwasten zijn er in drie formaten, en er zijn tien kleuren om uit te kiezen.\nMet de gum is een foutje zo hersteld. Teken met je vinger of Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Indigo link", "Plak een link naar een videobestand"],
       ["Oranje pijl", "Volgende pagina"],
       ["Blauwe afspeelknop", "Speel de animatie af, tik nog eens om te stoppen"],
-      ["Gebogen pijl", "Laatste lijn ongedaan maken"],
-      ["Rode prullenbak", "Hele pagina wissen (ongedaan maken haalt hem terug)"],
+      ["Rode prullenbak", "Hele pagina wissen"],
       ["Microfoon", "Stem opnemen terwijl de animatie herhaalt"],
       ["Video-icoon", "Videoachtergrond verbergen (roze met streep: alleen tekeningen)"],
       ["Groene bewaarknop", "Als video bewaren in Foto’s"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Mijn handpalm laat steeds vegen achter.",
-        "a": "De gebogen pijl haalt de laatste lijn weg en de rode prullenbak wist de hele pagina (ongedaan maken haalt hem terug). Gebeurt het vaak, mail ons dan en we helpen je."
+        "a": "Gum de vegen weg, of tik op de rode prullenbak om de hele pagina te wissen. Gebeurt het vaak, mail ons dan en we helpen je."
       },
       {
         "q": "Waarom komt er een rekensom vóór het aankoopscherm?",

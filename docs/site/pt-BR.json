@@ -33,7 +33,7 @@
     },
     {
       "title": "Carimbos e dez cores",
-      "text": "Coração, círculo, quadrado, triângulo, estrela, flor, carro e passarinho: é só tocar para carimbar. Carimbos e pincéis têm três tamanhos cada, com dez cores para escolher.\nCom a borracha e o desfazer, errar não é problema. Dá para desenhar com o dedo ou com o Apple Pencil.",
+      "text": "Coração, círculo, quadrado, triângulo, estrela, flor, carro e passarinho: é só tocar para carimbar. Carimbos e pincéis têm três tamanhos cada, com dez cores para escolher.\nCom a borracha, errar não é problema. Dá para desenhar com o dedo ou com o Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Link anil", "Colar o link de um arquivo de vídeo"],
       ["Seta laranja", "Próxima página"],
       ["Reproduzir azul", "Reproduzir a animação, tocar de novo para parar"],
-      ["Seta curva", "Desfazer o último traço"],
-      ["Lixeira vermelha", "Apagar a página inteira (o desfazer traz de volta)"],
+      ["Lixeira vermelha", "Apagar a página inteira"],
       ["Microfone", "Gravar a voz enquanto a animação se repete"],
       ["Ícone de vídeo", "Esconder o fundo do vídeo (com listras rosa, só os desenhos)"],
       ["Salvar verde", "Salvar como vídeo no Fotos"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "A palma da mão encosta e faz riscos.",
-        "a": "A seta curva apaga o último traço, e a lixeira vermelha apaga a página inteira (o desfazer traz de volta). Se acontecer muito, mande um e-mail que a gente ajuda."
+        "a": "Apague as marcas com a borracha, ou toque na lixeira vermelha para apagar a página inteira. Se acontecer muito, mande um e-mail que a gente ajuda."
       },
       {
         "q": "Por que aparece uma conta antes da tela de compra?",

@@ -33,7 +33,7 @@
     },
     {
       "title": "Timbri e dieci colori",
-      "text": "Con un tocco si timbrano cuori, cerchi, quadrati, triangoli, stelle, fiori, macchinine e uccellini. Timbri e pennelli hanno tre misure ciascuno, e i colori sono dieci.\nCon la gomma e il pulsante annulla gli errori si sistemano subito. Si disegna con il dito o con Apple Pencil.",
+      "text": "Con un tocco si timbrano cuori, cerchi, quadrati, triangoli, stelle, fiori, macchinine e uccellini. Timbri e pennelli hanno tre misure ciascuno, e i colori sono dieci.\nCon la gomma gli errori si sistemano subito. Si disegna con il dito o con Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Link indaco", "Incolla il link a un file video"],
       ["Freccia arancione", "Pagina successiva"],
       ["Play blu", "Riproduce l'animazione, toccalo di nuovo per fermarla"],
-      ["Freccia curva", "Annulla l'ultimo tratto"],
-      ["Cestino rosso", "Cancella tutta la pagina (con annulla la recuperi)"],
+      ["Cestino rosso", "Cancella tutta la pagina"],
       ["Microfono", "Registra la voce mentre l'animazione si ripete"],
       ["Icona video", "Nasconde lo sfondo video (rosa a righe significa solo disegni)"],
       ["Salva verde", "Salva in Foto come video"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Il palmo della mano lascia dei segni.",
-        "a": "La freccia curva toglie l'ultimo tratto e il cestino rosso cancella tutta la pagina (con annulla la recuperi). Se succede spesso, scrivici e ti aiutiamo."
+        "a": "Togli i segni con la gomma, oppure tocca il cestino rosso per cancellare tutta la pagina. Se succede spesso, scrivici e ti aiutiamo."
       },
       {
         "q": "Perché c'è una moltiplicazione prima della schermata di acquisto?",

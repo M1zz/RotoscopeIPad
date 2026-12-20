@@ -33,7 +33,7 @@
     },
     {
       "title": "Stempler og ti farver",
-      "text": "Tryk hjerter, cirkler, firkanter, trekanter, stjerner, blomster, biler og fugle på siden. Stempler og pensler findes i tre størrelser hver, og der er ti farver at vælge imellem.\nMed viskelæder og fortryd er fejl hurtigt rettet. Tegn med fingeren eller Apple Pencil.",
+      "text": "Tryk hjerter, cirkler, firkanter, trekanter, stjerner, blomster, biler og fugle på siden. Stempler og pensler findes i tre størrelser hver, og der er ti farver at vælge imellem.\nMed viskelæderet er fejl hurtigt rettet. Tegn med fingeren eller Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Indigo link", "Indsæt et link til en videofil"],
       ["Orange pil", "Næste side"],
       ["Blå afspil", "Afspil animationen, tryk igen for at stoppe"],
-      ["Buet pil", "Fortryd den sidste streg"],
-      ["Rød skraldespand", "Ryd hele siden (fortryd henter den tilbage)"],
+      ["Rød skraldespand", "Ryd hele siden"],
       ["Mikrofon", "Optag en stemme, mens animationen kører i ring"],
       ["Videoikon", "Skjul videobaggrunden (lyserøde striber betyder kun tegninger)"],
       ["Grøn gem", "Gem som video i Fotos"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Min håndflade bliver ved med at sætte mærker.",
-        "a": "Den buede pil fjerner den sidste streg, og den røde skraldespand rydder hele siden (fortryd henter den tilbage). Sker det tit, så skriv til os, så hjælper vi."
+        "a": "Visk mærkerne ud med viskelæderet, eller ryd hele siden med den røde skraldespand. Sker det tit, så skriv til os, så hjælper vi."
       },
       {
         "q": "Hvorfor kommer der et regnestykke før købsskærmen?",

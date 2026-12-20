@@ -33,7 +33,7 @@
     },
     {
       "title": "Stämplar och tio färger",
-      "text": "Stämpla hjärtan, cirklar, fyrkanter, trianglar, stjärnor, blommor, bilar och fåglar. Stämplar och penslar finns i tre storlekar, och det finns tio färger att välja bland.\nMed suddgummi och ångra är misstag lätta att rätta till. Rita med fingret eller Apple Pencil.",
+      "text": "Stämpla hjärtan, cirklar, fyrkanter, trianglar, stjärnor, blommor, bilar och fåglar. Stämplar och penslar finns i tre storlekar, och det finns tio färger att välja bland.\nMed suddgummit är misstag lätta att rätta till. Rita med fingret eller Apple Pencil.",
       "shot": "03-stamps-fish"
     },
     {
@@ -69,8 +69,7 @@
       ["Indigo länk", "Klistra in en länk till en videofil"],
       ["Orange pil", "Nästa sida"],
       ["Blå uppspelning", "Spela upp animationen, tryck igen för att stoppa"],
-      ["Böjd pil", "Ångra den senaste linjen"],
-      ["Röd papperskorg", "Rensa hela sidan (ångra tar tillbaka den)"],
+      ["Röd papperskorg", "Rensa hela sidan"],
       ["Mikrofon", "Spela in röst medan animationen loopar"],
       ["Videoikon", "Dölj videobakgrunden (rosa med streck: bara teckningar)"],
       ["Grön spara", "Spara som video i Bilder"]
@@ -126,7 +125,7 @@
       },
       {
         "q": "Handflatan lämnar hela tiden märken.",
-        "a": "Den böjda pilen tar bort den senaste linjen och den röda papperskorgen rensar hela sidan (ångra tar tillbaka den). Händer det ofta, mejla oss så hjälper vi dig."
+        "a": "Sudda bort märkena med suddgummit, eller tryck på den röda papperskorgen för att rensa hela sidan. Händer det ofta, mejla oss så hjälper vi dig."
       },
       {
         "q": "Varför kommer det ett räkneexempel före köpskärmen?",
