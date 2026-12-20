@@ -47,7 +47,7 @@ https://m1zz.github.io/RotoscopeIPad/
 밑그림 없이 하얀 종이에 마음대로 그리고, 다음 장으로 넘기며 나만의 플립북을 만들어요.
 
 도장과 색
-하트, 동그라미, 네모, 세모, 별, 꽃, 자동차, 새 도장을 콕 찍어 꾸며요. 도장 크기는 세 가지, 색은 열 가지, 붓 굵기도 세 가지예요. 지우개와 되돌리기, 한 번에 지우기도 있어요.
+하트, 동그라미, 네모, 세모, 별, 꽃, 자동차, 새 도장을 콕 찍어 꾸며요. 도장 크기는 세 가지, 색은 열 가지, 붓 굵기도 세 가지예요. 지우개와 한 번에 지우기도 있어요.
 
 목소리 녹음
 마이크를 누르면 애니메이션이 반복 재생되는 동안 아이 목소리를 녹음해 함께 담을 수 있어요.
@@ -107,7 +107,7 @@ Blank flipbooks
 Skip the outlines and draw freely on white paper, turning page after page to make a flipbook of their own.
 
 Stamps and colors
-Decorate with heart, circle, square, triangle, star, flower, car and bird stamps. Pick from three stamp sizes, ten colors and three brush sizes. There's an eraser, undo, and a button that clears the whole page at once.
+Decorate with heart, circle, square, triangle, star, flower, car and bird stamps. Pick from three stamp sizes, ten colors and three brush sizes. There's an eraser and a button that clears the whole page at once.
 
 Record a voice
 Tap the microphone and the animation keeps looping while your child records their voice to go with it.
@@ -167,7 +167,7 @@ Palang Book: パラパラ漫画お絵かき
 下絵なしで白い紙に自由に描き、ページをめくりながら自分だけのパラパラ漫画を作れます。
 
 スタンプと色
-ハート、まる、しかく、さんかく、星、花、車、鳥のスタンプをポンと押して飾れます。スタンプの大きさは3種類、色は10色、筆の太さも3種類。消しゴム、取り消し、ページをまとめて消す機能もあります。
+ハート、まる、しかく、さんかく、星、花、車、鳥のスタンプをポンと押して飾れます。スタンプの大きさは3種類、色は10色、筆の太さも3種類。消しゴムと、ページをまとめて消す機能もあります。
 
 声の録音
 マイクを押すと、アニメをくり返し再生しながら子どもの声を録音して、いっしょに残せます。
@@ -227,7 +227,7 @@ Palang Book: 儿童翻页动画绘画
 不用底稿，在白纸上随意画，一页页往后翻，做出属于自己的翻页书。
 
 印章和颜色
-爱心、圆形、方形、三角形、星星、花朵、汽车、小鸟印章，轻轻一点就能盖上。印章有三种大小，颜色有十种，画笔粗细也有三种。还有橡皮擦、撤销和一键清空整页。
+爱心、圆形、方形、三角形、星星、花朵、汽车、小鸟印章，轻轻一点就能盖上。印章有三种大小，颜色有十种，画笔粗细也有三种。还有橡皮擦和一键清空整页。
 
 录下声音
 点一下麦克风，动画会循环播放，同时录下孩子的声音，和画一起保存。
@@ -287,7 +287,7 @@ Palang Book: 小朋友的翻頁動畫
 不用底圖，在白紙上自由地畫，一頁一頁往後翻，做出自己專屬的翻頁書。
 
 印章和顏色
-愛心、圓形、方形、三角形、星星、花朵、車子、小鳥印章，輕輕一點就能蓋上去。印章有三種大小、十種顏色，筆刷粗細也有三種。另外還有橡皮擦、復原，以及一鍵清除整頁。
+愛心、圓形、方形、三角形、星星、花朵、車子、小鳥印章，輕輕一點就能蓋上去。印章有三種大小、十種顏色，筆刷粗細也有三種。另外還有橡皮擦和一鍵清除整頁。
 
 錄下聲音
 按下麥克風，動畫會重複播放，同時把孩子的聲音錄下來，和圖畫一起保存。
@@ -347,7 +347,7 @@ Hojas en blanco
 Sin guía, dibuja libremente en papel blanco y pasa de hoja en hoja para crear un flipbook propio.
 
 Sellos y colores
-Decora con sellos de corazón, círculo, cuadrado, triángulo, estrella, flor, carro y pájaro. Hay tres tamaños de sello, diez colores y tres grosores de pincel. También tiene borrador, deshacer y un botón para borrar toda la hoja de una vez.
+Decora con sellos de corazón, círculo, cuadrado, triángulo, estrella, flor, carro y pájaro. Hay tres tamaños de sello, diez colores y tres grosores de pincel. También tiene borrador y un botón para borrar toda la hoja de una vez.
 
 Graba su voz
 Toca el micrófono y la animación se repite mientras tu peque graba su voz para acompañarla.
@@ -407,7 +407,7 @@ Leere Seiten
 Ganz ohne Vorlage frei auf weißes Papier malen und Seite um Seite ein eigenes Daumenkino gestalten.
 
 Stempel und Farben
-Herz, Kreis, Quadrat, Dreieck, Stern, Blume, Auto und Vogel lassen sich einfach aufstempeln. Es gibt drei Stempelgrößen, zehn Farben und drei Pinselstärken, dazu Radiergummi, Rückgängig und eine Taste, die die ganze Seite auf einmal löscht.
+Herz, Kreis, Quadrat, Dreieck, Stern, Blume, Auto und Vogel lassen sich einfach aufstempeln. Es gibt drei Stempelgrößen, zehn Farben und drei Pinselstärken, dazu einen Radiergummi und eine Taste, die die ganze Seite auf einmal löscht.
 
 Stimme aufnehmen
 Ein Tipp aufs Mikrofon, und während die Animation in Schleife läuft, nimmt Ihr Kind seine Stimme dazu auf.
@@ -467,7 +467,7 @@ Pages blanches
 Sans modèle, votre enfant dessine librement sur une feuille blanche et tourne les pages pour créer son propre folioscope.
 
 Tampons et couleurs
-Cœur, rond, carré, triangle, étoile, fleur, voiture et oiseau : il suffit de toucher pour tamponner. Trois tailles de tampon, dix couleurs et trois épaisseurs de pinceau, avec une gomme, l'annulation et un bouton pour effacer toute la page d'un coup.
+Cœur, rond, carré, triangle, étoile, fleur, voiture et oiseau : il suffit de toucher pour tamponner. Trois tailles de tampon, dix couleurs et trois épaisseurs de pinceau, avec une gomme et un bouton pour effacer toute la page d'un coup.
 
 Enregistrer sa voix
 Touchez le micro : l'animation tourne en boucle pendant que votre enfant enregistre sa voix par-dessus.
@@ -527,7 +527,7 @@ Páginas em branco
 Sem guia, a criança desenha livremente no papel branco e vai virando as páginas para criar o próprio flipbook.
 
 Carimbos e cores
-Coração, círculo, quadrado, triângulo, estrela, flor, carro e passarinho: é só tocar para carimbar. São três tamanhos de carimbo, dez cores e três espessuras de pincel, além de borracha, desfazer e um botão que apaga a página inteira de uma vez.
+Coração, círculo, quadrado, triângulo, estrela, flor, carro e passarinho: é só tocar para carimbar. São três tamanhos de carimbo, dez cores e três espessuras de pincel, além de borracha e um botão que apaga a página inteira de uma vez.
 
 Grave a voz
 Toque no microfone e a animação fica repetindo enquanto a criança grava a própria voz junto.
@@ -587,7 +587,7 @@ Fogli bianchi
 Senza guida, si disegna liberamente su un foglio bianco e si gira pagina dopo pagina per creare un flipbook tutto suo.
 
 Timbri e colori
-Cuore, cerchio, quadrato, triangolo, stella, fiore, auto e uccellino: basta un tocco per timbrare. Tre misure di timbro, dieci colori e tre spessori di pennello, con gomma, annulla e un pulsante per cancellare tutta la pagina in un colpo.
+Cuore, cerchio, quadrato, triangolo, stella, fiore, auto e uccellino: basta un tocco per timbrare. Tre misure di timbro, dieci colori e tre spessori di pennello, con gomma e un pulsante per cancellare tutta la pagina in un colpo.
 
 Registra la voce
 Tocca il microfono e l'animazione si ripete mentre tuo figlio registra la sua voce per accompagnarla.
@@ -647,7 +647,7 @@ Blank flipbooks
 Skip the outlines and draw freely on white paper, turning page after page to make a flipbook of their own.
 
 Stamps and colours
-Decorate with heart, circle, square, triangle, star, flower, car and bird stamps. Pick from three stamp sizes, ten colours and three brush sizes. There's an eraser, undo, and a button that clears the whole page at once.
+Decorate with heart, circle, square, triangle, star, flower, car and bird stamps. Pick from three stamp sizes, ten colours and three brush sizes. There's an eraser and a button that clears the whole page at once.
 
 Record a voice
 Tap the microphone and the animation keeps looping while your child records their voice to go with it.
@@ -702,7 +702,7 @@ Palang Book: рисуем мультики
 Чистые флипбуки
 Без контуров, на белой бумаге: рисуйте как хочется и переворачивайте страницу за страницей, чтобы получился свой флипбук.
 Штампы и цвета
-Украшайте штампами: сердце, круг, квадрат, треугольник, звезда, цветок, машинка и птичка. Три размера штампов, десять цветов и три толщины кисти. Есть ластик, отмена действия и кнопка, которая стирает всю страницу сразу.
+Украшайте штампами: сердце, круг, квадрат, треугольник, звезда, цветок, машинка и птичка. Три размера штампов, десять цветов и три толщины кисти. Есть ластик и кнопка, которая стирает всю страницу сразу.
 Запись голоса
 Нажмите на микрофон — анимация будет повторяться, пока ребёнок записывает свой голос.
 Сохранение в «Фото»
@@ -753,7 +753,7 @@ Palang Book: วาดการ์ตูนเด็ก
 ฟลิปบุ๊กเปล่า
 ไม่ต้องมีเส้นนำ วาดอิสระบนกระดาษขาว แล้วพลิกไปทีละหน้าเพื่อสร้างฟลิปบุ๊กของตัวเอง
 ตราประทับและสี
-ตกแต่งด้วยตราประทับรูปหัวใจ วงกลม สี่เหลี่ยม สามเหลี่ยม ดาว ดอกไม้ รถ และนก เลือกขนาดตราประทับได้ 3 ขนาด สี 10 สี และขนาดพู่กัน 3 ขนาด มียางลบ เลิกทำ และปุ่มล้างทั้งหน้าในครั้งเดียว
+ตกแต่งด้วยตราประทับรูปหัวใจ วงกลม สี่เหลี่ยม สามเหลี่ยม ดาว ดอกไม้ รถ และนก เลือกขนาดตราประทับได้ 3 ขนาด สี 10 สี และขนาดพู่กัน 3 ขนาด มียางลบและปุ่มล้างทั้งหน้าในครั้งเดียว
 บันทึกเสียง
 แตะไมโครโฟน แล้วภาพเคลื่อนไหวจะเล่นวนไปเรื่อยๆ ระหว่างที่ลูกบันทึกเสียงใส่ลงไป
 บันทึกลงรูปภาพ
@@ -804,7 +804,7 @@ Thêm video bạn tự quay, video trong ứng dụng Ảnh hoặc liên kết t
 Flipbook trắng
 Không cần nét mẫu, bé tự do vẽ trên giấy trắng rồi lật từng trang để làm flipbook của riêng mình.
 Con dấu và màu sắc
-Trang trí bằng con dấu hình trái tim, hình tròn, hình vuông, hình tam giác, ngôi sao, bông hoa, ô tô và chú chim. Có ba cỡ con dấu, mười màu và ba cỡ cọ. Có cả cục tẩy, hoàn tác và nút xóa sạch cả trang cùng lúc.
+Trang trí bằng con dấu hình trái tim, hình tròn, hình vuông, hình tam giác, ngôi sao, bông hoa, ô tô và chú chim. Có ba cỡ con dấu, mười màu và ba cỡ cọ. Có cả cục tẩy và nút xóa sạch cả trang cùng lúc.
 Ghi giọng nói
 Chạm vào micrô, hoạt hình sẽ chạy lặp lại trong lúc bé ghi giọng nói của mình vào.
 Lưu vào Ảnh
@@ -855,7 +855,7 @@ Přidejte video, které jste natočili, video z aplikace Fotky nebo odkaz na vid
 Prázdné flipbooky
 Bez obrysů, volně na bílý papír – otáčejte stránku za stránkou a vytvořte si vlastní flipbook.
 Razítka a barvy
-Ozdobte kresby razítky srdce, kruh, čtverec, trojúhelník, hvězda, květina, auto a ptáček. K dispozici jsou tři velikosti razítek, deset barev a tři tloušťky štětce. Najdete tu také gumu, krok zpět a tlačítko, které vymaže celou stránku najednou.
+Ozdobte kresby razítky srdce, kruh, čtverec, trojúhelník, hvězda, květina, auto a ptáček. K dispozici jsou tři velikosti razítek, deset barev a tři tloušťky štětce. Najdete tu také gumu a tlačítko, které vymaže celou stránku najednou.
 Nahrávání hlasu
 Klepněte na mikrofon a animace se opakuje, zatímco dítě nahrává svůj hlas.
 Uložení do Fotek
@@ -906,7 +906,7 @@ Hent en video, du selv har optaget, en fra appen Fotos eller et link til en vide
 Tomme flipbøger
 Uden skabeloner kan barnet tegne frit på hvidt papir og bladre side for side for at lave sin helt egen flipbog.
 Stempler og farver
-Pynt med stempler som hjerte, cirkel, firkant, trekant, stjerne, blomst, bil og fugl. Der er tre stempelstørrelser, ti farver og tre penselstørrelser. Der er også et viskelæder, fortryd og en knap, der rydder hele siden på én gang.
+Pynt med stempler som hjerte, cirkel, firkant, trekant, stjerne, blomst, bil og fugl. Der er tre stempelstørrelser, ti farver og tre penselstørrelser. Der er også et viskelæder og en knap, der rydder hele siden på én gang.
 Optag en stemme
 Tryk på mikrofonen, så kører animationen i ring, mens barnet optager sin stemme til den.
 Gem i Fotos
@@ -957,7 +957,7 @@ Palang Book: Παιδική ζωγραφική
 Λευκά flipbook
 Χωρίς περιγράμματα, ζωγραφίζει ελεύθερα σε λευκό χαρτί και γυρίζει σελίδα σελίδα για να φτιάξει το δικό του flipbook.
 Σφραγίδες και χρώματα
-Στολίστε με σφραγίδες καρδιάς, κύκλου, τετραγώνου, τριγώνου, αστεριού, λουλουδιού, αυτοκινήτου και πουλιού. Υπάρχουν τρία μεγέθη σφραγίδας, δέκα χρώματα και τρία πάχη πινέλου. Υπάρχουν ακόμη γόμα, αναίρεση και ένα κουμπί που καθαρίζει όλη τη σελίδα με μία κίνηση.
+Στολίστε με σφραγίδες καρδιάς, κύκλου, τετραγώνου, τριγώνου, αστεριού, λουλουδιού, αυτοκινήτου και πουλιού. Υπάρχουν τρία μεγέθη σφραγίδας, δέκα χρώματα και τρία πάχη πινέλου. Υπάρχουν ακόμη γόμα και ένα κουμπί που καθαρίζει όλη τη σελίδα με μία κίνηση.
 Εγγραφή φωνής
 Πατήστε το μικρόφωνο και η κινούμενη εικόνα παίζει σε επανάληψη, ενώ το παιδί ηχογραφεί τη φωνή του.
 Αποθήκευση στις Φωτογραφίες
@@ -1008,7 +1008,7 @@ Tuo itse kuvattu video, video Kuvat-apista tai linkki videotiedostoon ja jäljen
 Tyhjät peukalokinot
 Ilman ääriviivoja voi piirtää vapaasti valkoiselle paperille ja kääntää sivu sivulta oman peukalokinon.
 Leimat ja värit
-Koristele leimoilla: sydän, ympyrä, neliö, kolmio, tähti, kukka, auto ja lintu. Leimoja on kolmea kokoa, värejä kymmenen ja siveltimiä kolmea paksuutta. Mukana ovat myös pyyhekumi, kumoa ja painike, joka tyhjentää koko sivun kerralla.
+Koristele leimoilla: sydän, ympyrä, neliö, kolmio, tähti, kukka, auto ja lintu. Leimoja on kolmea kokoa, värejä kymmenen ja siveltimiä kolmea paksuutta. Mukana ovat myös pyyhekumi ja painike, joka tyhjentää koko sivun kerralla.
 Äänen tallennus
 Napauta mikrofonia, niin animaatio toistuu silmukassa samalla, kun lapsi tallentaa äänensä sen mukaan.
 Tallennus Kuviin
@@ -1059,7 +1059,7 @@ Masukkan video yang Anda rekam sendiri, video dari app Foto, atau tautan ke file
 Flipbook kosong
 Tanpa garis panduan, anak bebas menggambar di kertas putih lalu membalik halaman demi halaman untuk membuat flipbook buatannya sendiri.
 Stempel dan warna
-Hias dengan stempel hati, lingkaran, persegi, segitiga, bintang, bunga, mobil, dan burung. Ada tiga ukuran stempel, sepuluh warna, dan tiga ukuran kuas. Tersedia juga penghapus, urungkan, dan tombol untuk membersihkan seluruh halaman sekaligus.
+Hias dengan stempel hati, lingkaran, persegi, segitiga, bintang, bunga, mobil, dan burung. Ada tiga ukuran stempel, sepuluh warna, dan tiga ukuran kuas. Tersedia juga penghapus dan tombol untuk membersihkan seluruh halaman sekaligus.
 Rekam suara
 Ketuk mikrofon dan animasi akan terus berulang selagi anak merekam suaranya.
 Simpan ke Foto
@@ -1110,7 +1110,7 @@ Hent inn en video du har tatt opp selv, en fra Bilder-appen eller en lenke til e
 Tomme flipbooker
 Uten skisser kan barnet tegne fritt på hvitt papir og bla side for side for å lage sin helt egen flipbook.
 Stempler og farger
-Pynt med stempler som hjerte, sirkel, firkant, trekant, stjerne, blomst, bil og fugl. Det er tre stempelstørrelser, ti farger og tre penselstørrelser. Det finnes også viskelær, angre og en knapp som tømmer hele siden på én gang.
+Pynt med stempler som hjerte, sirkel, firkant, trekant, stjerne, blomst, bil og fugl. Det er tre stempelstørrelser, ti farger og tre penselstørrelser. Det finnes også viskelær og en knapp som tømmer hele siden på én gang.
 Ta opp stemme
 Trykk på mikrofonen, så går animasjonen i løkke mens barnet tar opp stemmen sin.
 Lagre i Bilder
@@ -1161,7 +1161,7 @@ Voeg een zelf opgenomen video toe, een video uit de Foto’s-app of een link naa
 Lege flipboeken
 Zonder voorbeelden tekent je kind vrij op wit papier en bladert pagina voor pagina om een eigen flipboek te maken.
 Stempels en kleuren
-Versier met stempels van een hart, cirkel, vierkant, driehoek, ster, bloem, auto en vogel. Er zijn drie stempelformaten, tien kleuren en drie kwastdiktes. Ook zijn er een gum, ongedaan maken en een knop die de hele pagina in één keer wist.
+Versier met stempels van een hart, cirkel, vierkant, driehoek, ster, bloem, auto en vogel. Er zijn drie stempelformaten, tien kleuren en drie kwastdiktes. Ook zijn er een gum en een knop die de hele pagina in één keer wist.
 Stem opnemen
 Tik op de microfoon en de animatie blijft herhalen terwijl je kind zijn of haar stem opneemt.
 Bewaren in Foto’s
@@ -1212,7 +1212,7 @@ Dodaj własnoręcznie nagrany film, film z aplikacji Zdjęcia albo link do pliku
 Puste flipbooki
 Bez konturów dziecko rysuje swobodnie na białej kartce i przewraca strona po stronie, by stworzyć własny flipbook.
 Pieczątki i kolory
-Ozdabiaj pieczątkami: serce, kółko, kwadrat, trójkąt, gwiazdka, kwiatek, auto i ptaszek. Są trzy rozmiary pieczątek, dziesięć kolorów i trzy grubości pędzla. Jest też gumka, cofanie i przycisk, który czyści całą stronę naraz.
+Ozdabiaj pieczątkami: serce, kółko, kwadrat, trójkąt, gwiazdka, kwiatek, auto i ptaszek. Są trzy rozmiary pieczątek, dziesięć kolorów i trzy grubości pędzla. Jest też gumka i przycisk, który czyści całą stronę naraz.
 Nagrywanie głosu
 Dotknij mikrofonu, a animacja będzie się zapętlać, gdy dziecko nagrywa swój głos.
 Zapis w Zdjęciach
@@ -1263,7 +1263,7 @@ Hämta in en video du spelat in själv, en från appen Bilder eller en länk til
 Tomma flipbooks
 Utan förlagor ritar barnet fritt på vitt papper och bläddrar sida för sida för att skapa sin alldeles egna flipbook.
 Stämplar och färger
-Dekorera med stämplar som hjärta, cirkel, fyrkant, triangel, stjärna, blomma, bil och fågel. Det finns tre stämpelstorlekar, tio färger och tre penselstorlekar. Det finns också suddgummi, ångra och en knapp som rensar hela sidan på en gång.
+Dekorera med stämplar som hjärta, cirkel, fyrkant, triangel, stjärna, blomma, bil och fågel. Det finns tre stämpelstorlekar, tio färger och tre penselstorlekar. Det finns också suddgummi och en knapp som rensar hela sidan på en gång.
 Spela in röst
 Tryck på mikrofonen så loopar animationen medan barnet spelar in sin röst till den.
 Spara i Bilder
@@ -1314,7 +1314,7 @@ Kendi çektiğiniz bir videoyu, Fotoğraflar uygulamasından bir videoyu veya bi
 Boş flipbook'lar
 Kılavuz olmadan beyaz kâğıda serbestçe çizilir, sayfa sayfa çevrilerek kendi flipbook'unu oluşturur.
 Damgalar ve renkler
-Kalp, daire, kare, üçgen, yıldız, çiçek, araba ve kuş damgalarıyla süsleyin. Üç damga boyutu, on renk ve üç fırça kalınlığı vardır. Ayrıca silgi, geri alma ve tüm sayfayı tek seferde temizleyen bir düğme bulunur.
+Kalp, daire, kare, üçgen, yıldız, çiçek, araba ve kuş damgalarıyla süsleyin. Üç damga boyutu, on renk ve üç fırça kalınlığı vardır. Ayrıca silgi ve tüm sayfayı tek seferde temizleyen bir düğme bulunur.
 Ses kaydı
 Mikrofona dokunun; çocuk sesini kaydederken animasyon tekrar tekrar oynar.
 Fotoğraflar'a kaydet
@@ -1370,7 +1370,7 @@ Palang Book: رسم متحرك للأطفال
 بلا خطوط جاهزة، يرسم طفلك بحرية على ورق أبيض ويقلب الصفحة تلو الأخرى ليصنع دفتره المتحرك الخاص.
 
 الأختام والألوان
-زيّن الرسمة بأختام القلب والدائرة والمربع والمثلث والنجمة والزهرة والسيارة والطائر. ثلاثة أحجام للأختام، وعشرة ألوان، وثلاثة أحجام للفرشاة، مع ممحاة وزر تراجع وزر يمسح الصفحة كلها دفعة واحدة.
+زيّن الرسمة بأختام القلب والدائرة والمربع والمثلث والنجمة والزهرة والسيارة والطائر. ثلاثة أحجام للأختام، وعشرة ألوان، وثلاثة أحجام للفرشاة، مع ممحاة وزر يمسح الصفحة كلها دفعة واحدة.
 
 سجّل الصوت
 اضغط على الميكروفون فتتكرر الرسوم المتحركة بينما يسجّل طفلك صوته ليرافقها.

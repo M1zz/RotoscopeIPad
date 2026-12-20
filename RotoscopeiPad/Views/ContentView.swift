@@ -13,7 +13,7 @@ struct ContentView: View {
     @State private var showDone = false
     /// The trash asks first: a big O to wipe the page, a big X to keep it.
     @State private var askClear = false
-    @AppStorage(Flipbooks.key) private var flipbooksOpen = false
+    @AppStorage(Flipbooks.key) private var flipbooksOpen = true
     /// The stamps a grown-up picked in Settings (at most 10).
     @AppStorage(StampShape.storageKey) private var stampIDs = StampShape.starterIDs
     private var stamps: [StampShape] { StampShape.chosen(stampIDs) }

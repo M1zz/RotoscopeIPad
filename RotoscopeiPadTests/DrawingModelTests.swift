@@ -231,4 +231,17 @@ extension DrawingModelTests {
         XCTAssertFalse(other.isPermission)
         XCTAssertEqual(other.message, Exporter.ExportError.encodeFailed.localizedDescription)
     }
+
+    // MARK: - Flipbooks switch
+
+    func testFlipbooksAreOpenUnlessAGrownUpClosedThem() throws {
+        let suite = "flipbooks-\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        Flipbooks.openByDefault(defaults)
+        XCTAssertTrue(defaults.bool(forKey: Flipbooks.key))
+        defaults.set(false, forKey: Flipbooks.key)
+        Flipbooks.openByDefault(defaults)
+        XCTAssertFalse(defaults.bool(forKey: Flipbooks.key))
+    }
 }

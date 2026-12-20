@@ -11,7 +11,7 @@ struct RotoscopeiPadSupportView: View {
     @State private var workCount = RotoProject.listProjects().count
     @State private var trashCount = RotoProject.listTrash().count
     @State private var pictureCount = PictureLibrary.list().count
-    @AppStorage(Flipbooks.key) private var flipbooksOpen = false
+    @AppStorage(Flipbooks.key) private var flipbooksOpen = true
     @AppStorage(StampShape.storageKey) private var stampIDs = StampShape.starterIDs
 
     var body: some View {
@@ -101,7 +101,7 @@ struct RotoscopeiPadSupportView: View {
         .disabled(store.isRestoring)
     }
 
-    /// Out of the box a kid gets a sketchbook; flipbooks are a grown-up's call.
+    /// Flipbooks are open out of the box; a grown-up can close them and leave just the sketchbook.
     private var drawingSection: some View {
         Section {
             Toggle(isOn: $flipbooksOpen) {

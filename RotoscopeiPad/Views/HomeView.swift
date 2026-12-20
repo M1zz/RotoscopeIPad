@@ -15,7 +15,7 @@ struct HomeView: View {
     @AppStorage(PictureLibrary.fadedKey) private var picturesFaded = true
     @State private var lock: LockReason?
     /// Off: just the sketchbook. A grown-up opens flipbooks in Settings.
-    @AppStorage(Flipbooks.key) private var flipbooksOpen = false
+    @AppStorage(Flipbooks.key) private var flipbooksOpen = true
 
     /// Sizes that follow the screen (iPad either way up, or a phone): the
     /// three rows grow to fill the height, so everything is as big as a

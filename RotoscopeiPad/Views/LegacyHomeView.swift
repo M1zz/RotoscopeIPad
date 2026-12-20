@@ -17,7 +17,7 @@ struct LegacyHomeView: View {
     @AppStorage(PictureLibrary.fadedKey) private var picturesFaded = true
     @State private var lock: LockReason?
     /// Off: just the sketchbook. A grown-up opens flipbooks in Settings.
-    @AppStorage(Flipbooks.key) private var flipbooksOpen = false
+    @AppStorage(Flipbooks.key) private var flipbooksOpen = true
 
     /// Everything shown on the home grid, in display order.
     private enum Item: Identifiable {

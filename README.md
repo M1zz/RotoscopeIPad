@@ -39,7 +39,7 @@ iPad
 
 #### 도장과 색
 
-- 하트, 동그라미, 네모, 세모, 별, 꽃, 자동차, 새 도장을 콕 찍어 꾸며요. 도장 크기는 세 가지, 색은 열 가지, 붓 굵기도 세 가지예요. 지우개와 되돌리기, 한 번에 지우기도 있어요.
+- 하트, 동그라미, 네모, 세모, 별, 꽃, 자동차, 새 도장을 콕 찍어 꾸며요. 도장 크기는 세 가지, 색은 열 가지, 붓 굵기도 세 가지예요. 지우개와 한 번에 지우기도 있어요.
 
 #### 목소리 녹음
 
@@ -79,7 +79,7 @@ Every button in Palang Book is a picture, so even kids who can't read yet can ju
 
 #### Stamps and colors
 
-- Decorate with heart, circle, square, triangle, star, flower, car and bird stamps. Pick from three stamp sizes, ten colors and three brush sizes. There's an eraser, undo, and a button that clears the whole page at once.
+- Decorate with heart, circle, square, triangle, star, flower, car and bird stamps. Pick from three stamp sizes, ten colors and three brush sizes. There's an eraser and a button that clears the whole page at once.
 
 #### Record a voice
 
