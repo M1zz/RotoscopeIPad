@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0D6FE3E58B65518B388D70B7 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2B6390F85281E2586E61433 /* Foundation.framework */; };
 		19DFBC0E3587A6D8A5EA00DF /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2B6390F85281E2586E61433 /* Foundation.framework */; };
 		27635556B9AD3A223B0C6677 /* RotoscopeiPadSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69D32DC4106D7910C7BA5794 /* RotoscopeiPadSpec.swift */; };
 		4BDB97D041044798868D72C9 /* RotoscopeiPadRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69B2C6F87C2497F86586385 /* RotoscopeiPadRoadmap.swift */; };
@@ -14,6 +15,8 @@
 		5A6E000000000000000000A4 /* PageStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A3 /* PageStrip.swift */; };
 		5A6E000000000000000000A6 /* LegacyHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A5 /* LegacyHomeView.swift */; };
 		5A6E000000000000000000A8 /* LegacyEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6E000000000000000000A7 /* LegacyEditorView.swift */; };
+		88474BCEAA510A945AD72700 /* WidgetShelf.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E5A5A9550430E8F61AD7CA /* WidgetShelf.swift */; };
+		95BDDECFB30D57D3621F3932 /* PalangWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22DA7ED369CE36070E038E8D /* PalangWidget.swift */; };
 		9654DF2616D73B51227F27D2 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 71B648ACA53B0BD6FBED7A12 /* PrivacyInfo.xcprivacy */; };
 		A26FB1D7F28CDA647FD9F6C6 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 79808A022338D6B875EF30F3 /* LeeoKit */; };
 		B1000011 /* RotoscopeiPadApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000001 /* RotoscopeiPadApp.swift */; };
@@ -39,6 +42,8 @@
 		C2000011 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C2000001 /* Localizable.xcstrings */; };
 		C2000012 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C2000002 /* InfoPlist.xcstrings */; };
 		D115A3F0D2A184F36A0DC3AC /* RotoscopeiPadSupportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 925FF54F8FD6B11267BD271D /* RotoscopeiPadSupportView.swift */; };
+		E1BDE40B401AB40B9E0D7AAC /* PalangWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3A0BCC95274FB6D31441F32B /* PalangWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E4F9C01E2D0E8EA796230F40 /* WidgetShelf.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E5A5A9550430E8F61AD7CA /* WidgetShelf.swift */; };
 		E5A1000000000000000000A2 /* FirstRunOnboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000A1 /* FirstRunOnboarding.swift */; };
 		E5A1000000000000000000B2 /* PalangTips.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000B1 /* PalangTips.swift */; };
 		E5A1000000000000000000C2 /* PalangShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A1000000000000000000C1 /* PalangShortcuts.swift */; };
@@ -46,6 +51,7 @@
 		E5A100000000000000000E02 /* DrawingModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000E01 /* DrawingModelTests.swift */; };
 		E5A100000000000000000E04 /* PaletteAndFreeTierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000E03 /* PaletteAndFreeTierTests.swift */; };
 		E5A100000000000000000E14 /* MonetizationRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000E13 /* MonetizationRulesTests.swift */; };
+		E80188C5E875BD081AE3F4E1 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C44898612ADEF68FDC7F2FD6 /* Localizable.xcstrings */; };
 		F7EE0A010000000000000002 /* FreeTier.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000001 /* FreeTier.swift */; };
 		F7EE0A010000000000000004 /* UnlockSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000003 /* UnlockSheet.swift */; };
 		F7EE0A010000000000000012 /* ProLatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EE0A010000000000000011 /* ProLatch.swift */; };
@@ -56,6 +62,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		825953FEFB4B7C97A230493C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B1000060 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4ACCE7E6CBCC5A45FA82DD97;
+			remoteInfo = PalangWidget;
+		};
 		E5A100000000000000000E30 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = B1000060 /* Project object */;
@@ -72,13 +85,31 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		A33A2A933FF69BD4979A5372 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E1BDE40B401AB40B9E0D7AAC /* PalangWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		22DA7ED369CE36070E038E8D /* PalangWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PalangWidget.swift; sourceTree = "<group>"; };
+		3A0BCC95274FB6D31441F32B /* PalangWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PalangWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		5A6E000000000000000000A1 /* StagePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StagePalette.swift; sourceTree = "<group>"; };
 		5A6E000000000000000000A3 /* PageStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageStrip.swift; sourceTree = "<group>"; };
 		5A6E000000000000000000A5 /* LegacyHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyHomeView.swift; sourceTree = "<group>"; };
 		5A6E000000000000000000A7 /* LegacyEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyEditorView.swift; sourceTree = "<group>"; };
+		5B41962D52587B3F888A87DD /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		69D32DC4106D7910C7BA5794 /* RotoscopeiPadSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RotoscopeiPadSpec.swift; sourceTree = "<group>"; };
 		71B648ACA53B0BD6FBED7A12 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		83E5A5A9550430E8F61AD7CA /* WidgetShelf.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WidgetShelf.swift; sourceTree = "<group>"; };
 		925FF54F8FD6B11267BD271D /* RotoscopeiPadSupportView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RotoscopeiPadSupportView.swift; sourceTree = "<group>"; };
 		B1000001 /* RotoscopeiPadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotoscopeiPadApp.swift; sourceTree = "<group>"; };
 		B1000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -103,8 +134,10 @@
 		B10000C2 /* TogetherViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TogetherViews.swift; sourceTree = "<group>"; };
 		C2000001 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		C2000002 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		C44898612ADEF68FDC7F2FD6 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		D2B6390F85281E2586E61433 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		DB8B3E93892F736B6EF047BE /* RotoscopeiPadUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RotoscopeiPadUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E14730AC8235E44A28ED4C4F /* PalangWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = PalangWidget.entitlements; sourceTree = "<group>"; };
 		E5A1000000000000000000A1 /* FirstRunOnboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstRunOnboarding.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000B1 /* PalangTips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalangTips.swift; sourceTree = "<group>"; };
 		E5A1000000000000000000C1 /* PalangShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalangShortcuts.swift; sourceTree = "<group>"; };
@@ -134,6 +167,14 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		B0957CF56C4FE10B714398DD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D6FE3E58B65518B388D70B7 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B1000020 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -177,6 +218,8 @@
 				B1000032 /* Products */,
 				387C803288CE1500A1D553A9 /* Frameworks */,
 				AA0C271E364928D4832EDA70 /* RotoscopeiPadUITests */,
+				BABF7887EE0541F56B1335E7 /* PalangWidget */,
+				E353F4E31D248D1B3DEBAD91 /* Shared */,
 			);
 			sourceTree = "<group>";
 		};
@@ -208,6 +251,7 @@
 				B100000C /* RotoscopeiPad.app */,
 				E5A100000000000000000E05 /* RotoscopeiPadTests.xctest */,
 				DB8B3E93892F736B6EF047BE /* RotoscopeiPadUITests.xctest */,
+				3A0BCC95274FB6D31441F32B /* PalangWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -270,12 +314,33 @@
 			path = Export;
 			sourceTree = "<group>";
 		};
+		BABF7887EE0541F56B1335E7 /* PalangWidget */ = {
+			isa = PBXGroup;
+			children = (
+				22DA7ED369CE36070E038E8D /* PalangWidget.swift */,
+				C44898612ADEF68FDC7F2FD6 /* Localizable.xcstrings */,
+				5B41962D52587B3F888A87DD /* Info.plist */,
+				E14730AC8235E44A28ED4C4F /* PalangWidget.entitlements */,
+			);
+			name = PalangWidget;
+			path = PalangWidget;
+			sourceTree = "<group>";
+		};
 		CEC7F3215FDA29D992445169 /* iOS */ = {
 			isa = PBXGroup;
 			children = (
 				D2B6390F85281E2586E61433 /* Foundation.framework */,
 			);
 			name = iOS;
+			sourceTree = "<group>";
+		};
+		E353F4E31D248D1B3DEBAD91 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				83E5A5A9550430E8F61AD7CA /* WidgetShelf.swift */,
+			);
+			name = Shared;
+			path = Shared;
 			sourceTree = "<group>";
 		};
 		E5A100000000000000000E10 /* RotoscopeiPadTests */ = {
@@ -291,6 +356,23 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		4ACCE7E6CBCC5A45FA82DD97 /* PalangWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F35BCCD9EAC556503F2E2DE /* Build configuration list for PBXNativeTarget "PalangWidget" */;
+			buildPhases = (
+				793A5F585B7B4D701E58B083 /* Sources */,
+				B0957CF56C4FE10B714398DD /* Frameworks */,
+				419B6C5BC4F7297EAA0F8FE8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PalangWidget;
+			productName = PalangWidget;
+			productReference = 3A0BCC95274FB6D31441F32B /* PalangWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		B1000040 /* RotoscopeiPad */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = B1000050 /* Build configuration list for PBXNativeTarget "RotoscopeiPad" */;
@@ -298,10 +380,12 @@
 				B1000041 /* Sources */,
 				B1000020 /* Frameworks */,
 				B1000042 /* Resources */,
+				A33A2A933FF69BD4979A5372 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				09A31A27E2CC24CF505262A9 /* PBXTargetDependency */,
 			);
 			name = RotoscopeiPad;
 			packageProductDependencies = (
@@ -413,11 +497,20 @@
 				B1000040 /* RotoscopeiPad */,
 				E5A100000000000000000E40 /* RotoscopeiPadTests */,
 				EC914B66FF7C0B9DED73E96A /* RotoscopeiPadUITests */,
+				4ACCE7E6CBCC5A45FA82DD97 /* PalangWidget */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		419B6C5BC4F7297EAA0F8FE8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E80188C5E875BD081AE3F4E1 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B1000042 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -445,6 +538,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		793A5F585B7B4D701E58B083 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				95BDDECFB30D57D3621F3932 /* PalangWidget.swift in Sources */,
+				88474BCEAA510A945AD72700 /* WidgetShelf.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -486,6 +588,7 @@
 				E5A1000000000000000000B2 /* PalangTips.swift in Sources */,
 				B10000C3 /* TogetherViews.swift in Sources */,
 				E5A1000000000000000000C2 /* PalangShortcuts.swift in Sources */,
+				E4F9C01E2D0E8EA796230F40 /* WidgetShelf.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -502,6 +605,12 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		09A31A27E2CC24CF505262A9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PalangWidget;
+			target = 4ACCE7E6CBCC5A45FA82DD97 /* PalangWidget */;
+			targetProxy = 825953FEFB4B7C97A230493C /* PBXContainerItemProxy */;
+		};
 		A1AC27940732B9BC5AE66018 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = RotoscopeiPad;
@@ -516,6 +625,58 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		6ACFDD739E5A1B5AD0077F38 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PalangWidget/PalangWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 13;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PalangWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2026.50.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.RotoscopeiPad.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		96C5C0E87C4A523F1D432B34 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PalangWidget/PalangWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 13;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PalangWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2026.50.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.RotoscopeiPad.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		B1000070 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -671,6 +832,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		9F35BCCD9EAC556503F2E2DE /* Build configuration list for PBXNativeTarget "PalangWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96C5C0E87C4A523F1D432B34 /* Release */,
+				6ACFDD739E5A1B5AD0077F38 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		B1000050 /* Build configuration list for PBXNativeTarget "RotoscopeiPad" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

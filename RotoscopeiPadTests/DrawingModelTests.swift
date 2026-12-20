@@ -244,4 +244,31 @@ extension DrawingModelTests {
         Flipbooks.openByDefault(defaults)
         XCTAssertFalse(defaults.bool(forKey: Flipbooks.key))
     }
+
+    // MARK: - Home Screen widget
+
+    func testLongFlipbookIsSampledFromFirstPageToLast() {
+        XCTAssertEqual(WidgetShelf.sample(0), [])
+        XCTAssertEqual(WidgetShelf.sample(3), [0, 1, 2])
+        let long = WidgetShelf.sample(100)
+        XCTAssertEqual(long.count, WidgetShelf.maxPages)
+        XCTAssertEqual(long.first, 0)
+        XCTAssertEqual(long.last, 99)
+        XCTAssertEqual(long, long.sorted())
+    }
+
+    func testHangingANewDrawingTakesTheOldOneDown() throws {
+        let root = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        try FileManager.default.createDirectory(at: root, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: root) }
+        let shelf = root.appendingPathComponent("Hung", isDirectory: true)
+
+        XCTAssertTrue(WidgetShelf.hang([Data("a".utf8), Data("b".utf8), Data("c".utf8)], in: shelf))
+        XCTAssertEqual(WidgetShelf.pages(in: shelf).count, 3)
+        XCTAssertTrue(WidgetShelf.hang([Data("d".utf8)], in: shelf))
+        XCTAssertEqual(try WidgetShelf.pages(in: shelf).map { try Data(contentsOf: $0) }, [Data("d".utf8)])
+        // Nothing drawn: what hangs there stays.
+        XCTAssertFalse(WidgetShelf.hang([], in: shelf))
+        XCTAssertEqual(WidgetShelf.pages(in: shelf).count, 1)
+    }
 }

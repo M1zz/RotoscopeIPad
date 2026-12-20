@@ -1,6 +1,7 @@
 import SwiftUI
 import AVFoundation
 import UIKit
+import WidgetKit
 
 /// Drawing tool modes. Raw values are the kid-facing Korean labels.
 enum ToolMode: String, CaseIterable {
@@ -754,6 +755,7 @@ final class RotoProject: ObservableObject {
         stopPlayback()
         saveNow()
         writeThumbnail()
+        hangOnWidget()
         source = nil
         displayImage = nil
         videoURL = nil
@@ -829,6 +831,37 @@ final class RotoProject: ObservableObject {
         }
         try? data.write(to: dir.appendingPathComponent("thumb.png"))
         thumbnails.removeObject(forKey: dir as NSURL)
+    }
+
+    // MARK: - Home Screen widget
+
+    /// Hangs this work on the Home Screen widget, when the kid leaves it. An
+    /// empty work leaves the last drawing hanging.
+    func hangOnWidget() {
+        guard isOpen else { return }
+        if WidgetShelf.hang(widgetPages()) { WidgetCenter.shared.reloadAllTimelines() }
+    }
+
+    /// The drawn pages on white, small: what plays with the guide or video hidden.
+    func widgetPages() -> [Data] {
+        let drawn = drawnScenes
+        let scale = WidgetShelf.pageSide / max(canvasSize.width, canvasSize.height, 1)
+        let size = CGSize(width: canvasSize.width * scale, height: canvasSize.height * scale)
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        format.opaque = true
+        let renderer = UIGraphicsImageRenderer(size: size, format: format)
+        return WidgetShelf.sample(drawn.count).map { i in
+            renderer.pngData { rc in
+                let page = CGRect(origin: .zero, size: size)
+                UIColor.white.setFill()
+                rc.fill(page)
+                picture?.draw(in: page, blendMode: .normal, alpha: pictureOpacity)
+                if let mask = masks[drawn[i]], let paint = MaskRasterizer.paintLayer(for: mask, size: size) {
+                    UIImage(cgImage: paint).draw(in: page)
+                }
+            }
+        }
     }
 
     // MARK: - Playback
