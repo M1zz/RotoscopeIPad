@@ -63,7 +63,7 @@ struct RotoscopeiPadSupportView: View {
         }
     }
 
-    /// 요금제 → 응원 → 선물 → 구매 복원, one place for everything that costs money.
+    /// 요금제 → 내 회원 카드 → 응원 → 선물 → 구매 복원, one place for everything that costs money.
     private var planSection: some View {
         Section {
             if store.hasPro {
@@ -74,6 +74,8 @@ struct RotoscopeiPadSupportView: View {
                     Label("평생 이용권", systemImage: "star.fill")
                 }
             }
+            // Member card: the higher of plan and tips. Only shows once there is a grade.
+            LeeoMemberCardRow<RotoscopeiPadSpec>()
             // The supporter badge rides on this row (LeeoTipJarLink).
             if let tipJar = store.tipJar {
                 TipLink(tipJar: tipJar)
