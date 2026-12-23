@@ -67,15 +67,16 @@ struct RotoscopeiPadSupportView: View {
     private var planSection: some View {
         Section {
             if store.hasPro {
-                Label("모든 기능이 열려 있어요", systemImage: "checkmark.seal.fill")
-                    .foregroundStyle(Color.accentColor)
+                // 산 사람은 눌러서 내 회원 카드로 들어간다
+                LeeoPlanLink<RotoscopeiPadSpec> {
+                    Label("모든 기능이 열려 있어요", systemImage: "checkmark.seal.fill")
+                        .foregroundStyle(Color.accentColor)
+                }
             } else {
                 Button { showUnlock = true } label: {
                     Label("평생 이용권", systemImage: "star.fill")
                 }
             }
-            // Member card: the higher of plan and tips. Only shows once there is a grade.
-            LeeoMemberCardRow<RotoscopeiPadSpec>()
             // The supporter badge rides on this row (LeeoTipJarLink).
             if let tipJar = store.tipJar {
                 TipLink(tipJar: tipJar)
