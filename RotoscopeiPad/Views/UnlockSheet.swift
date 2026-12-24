@@ -221,7 +221,12 @@ private struct PurchaseView: View {
 
     @ViewBuilder
     private var purchaseSection: some View {
-        if let product = store.products.first {
+        if store.hasPro {
+            Label("모든 기능이 열려 있어요", systemImage: "checkmark.seal.fill")
+                .font(.headline)
+                .foregroundStyle(Color.accentColor)
+                .padding(.vertical, 24)
+        } else if let product = store.products.first {
             purchaseControls(price: product.displayPrice,
                              familyShareable: product.isFamilyShareable) {
                 Task { await store.purchase(product) { try await purchaseAction($0) } }

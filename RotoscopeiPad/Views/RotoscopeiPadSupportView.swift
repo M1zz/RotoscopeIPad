@@ -68,9 +68,11 @@ struct RotoscopeiPadSupportView: View {
         Section {
             if store.hasPro {
                 // 산 사람은 눌러서 내 회원 카드로 들어간다
-                LeeoPlanLink<RotoscopeiPadSpec> {
+                LeeoPlanLink<RotoscopeiPadSpec>(.flipbookPass) {
                     Label("모든 기능이 열려 있어요", systemImage: "checkmark.seal.fill")
                         .foregroundStyle(Color.accentColor)
+                } plans: {
+                    UnlockSheet(reason: .general)
                 }
             } else {
                 Button { showUnlock = true } label: {

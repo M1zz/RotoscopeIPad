@@ -210,3 +210,19 @@ private struct EndCardArt: View {
         .background(Color.black.opacity(0.85), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
     }
 }
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension LeeoPlan {
+    /// The same benefits the purchase screen draws, as a list.
+    @MainActor static var flipbookPass: LeeoPlan {
+        let icons = [LockReason.presets.rawValue: LockReason.presets.icon,
+                     LockReason.projects.rawValue: LockReason.projects.icon,
+                     LockReason.video.rawValue: LockReason.video.icon,
+                     LockReason.recording.rawValue: LockReason.recording.icon]
+        return LeeoPlan(id: "pro", name: "Pro", summary: String(localized: "팔랑북 평생 이용권"),
+                        features: PaywallShowcases.all(first: .general).map {
+                            .init(icon: icons[$0.id] ?? "film", title: $0.title)
+                        })
+    }
+}
