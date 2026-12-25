@@ -178,7 +178,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δείχνει την τελευταία ζωγραφιά στην οθόνη Αφετηρίας. Αν έχει πολλές σελίδες, γυρίζουν μία μία."
+            "value" : "Δείχνει την τελευταία ζωγραφιά στην Οθόνη Αφετηρίας. Αν έχει πολλές σελίδες, γυρίζουν μία μία."
           }
         },
         "en" : {
@@ -196,7 +196,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Muestra el último dibujo en la pantalla de inicio. Si tiene varias hojas, pasan una por una."
+            "value" : "Muestra el último dibujo en la pantalla de inicio. Si tiene varias páginas, pasan una por una."
           }
         },
         "fi" : {
@@ -244,7 +244,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pokazuje ostatni rysunek na ekranie początkowym. Jeśli ma kilka stron, przewracają się po kolei."
+            "value" : "Pokazuje ostatni rysunek na ekranie głównym. Jeśli ma kilka stron, przewracają się po kolei."
           }
         },
         "pt-BR" : {
@@ -274,7 +274,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Son çizimi Ana Ekranda gösterir. Birden çok sayfası varsa sayfalar tek tek çevrilir."
+            "value" : "Son çizimi Ana Ekran'da gösterir. Birden çok sayfası varsa sayfalar tek tek çevrilir."
           }
         },
         "vi" : {
@@ -308,7 +308,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nakresli obrázek a objeví se tady"
+            "value" : "Nakreslete obrázek a objeví se tady"
           }
         },
         "da" : {
@@ -356,7 +356,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dessine et ton dessin s’affichera ici"
+            "value" : "Faites un dessin et il s’affichera ici"
           }
         },
         "id" : {
@@ -404,7 +404,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нарисуй что-нибудь, и рисунок появится здесь"
+            "value" : "Нарисуйте что-нибудь, и рисунок появится здесь"
           }
         },
         "sv" : {
@@ -422,7 +422,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bir şey çiz, burada asılsın"
+            "value" : "Çizdiğin resim buraya asılır"
           }
         },
         "vi" : {
@@ -510,7 +510,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La mia opera"
+            "value" : "La mia creazione"
           }
         },
         "ja" : {
@@ -534,19 +534,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Moja praca"
+            "value" : "Moje prace"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minha obra"
+            "value" : "Minha criação"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Моя работа"
+            "value" : "Мой рисунок"
           }
         },
         "sv" : {
@@ -564,7 +564,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Çalışmam"
+            "value" : "Benim Çalışmam"
           }
         },
         "vi" : {
@@ -588,7 +588,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "أعمالي"
+            "value" : "أعمالي الفنية"
           }
         }
       }

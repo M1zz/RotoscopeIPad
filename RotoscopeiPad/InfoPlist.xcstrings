@@ -162,55 +162,55 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potřebné k natáčení videí, přes která můžete kreslit."
+            "value": "Aplikace potřebuje přístup k fotoaparátu, abyste mohli natočit video a kreslit přes něj."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skal bruges til at optage videoer, du kan tegne oven på."
+            "value": "Kameraet bruges til at optage videoer, du kan tegne oven på."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wird benötigt, um Videos zum Nachzeichnen aufzunehmen."
+            "value": "Die Kamera wird benötigt, um Videos zum Nachmalen aufzunehmen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Απαραίτητο για την εγγραφή βίντεο πάνω στα οποία μπορείτε να ζωγραφίσετε."
+            "value": "Το Palang Book χρησιμοποιεί την κάμερα για την εγγραφή βίντεο πάνω στα οποία μπορείτε να ζωγραφίσετε."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed to record videos you can draw over."
+            "value": "Palang Book uses the camera to record videos you can draw over."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed to record videos you can draw over."
+            "value": "Palang Book uses the camera to record videos you can draw over."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se usa para grabar videos sobre los que dibujar."
+            "value": "Palang Book usa la cámara para grabar videos sobre los que dibujar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarvitaan sellaisten videoiden kuvaamiseen, joiden päälle voi piirtää."
+            "value": "Kameraa tarvitaan, jotta voit kuvata videoita, joiden päälle voi piirtää."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nécessaire pour filmer des vidéos sur lesquelles dessiner."
+            "value": "L’accès à l’appareil photo est nécessaire pour filmer des vidéos sur lesquelles dessiner."
           }
         },
         "id": {
@@ -222,7 +222,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serve per registrare video su cui disegnare."
+            "value": "Questa autorizzazione serve per registrare i video su cui disegnare."
           }
         },
         "ja": {
@@ -234,79 +234,79 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "동영상을 찍어서 그림을 그리기 위해 필요해요."
+            "value": "동영상을 찍고 그 위에 그림을 그리려면 카메라가 필요해요."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trengs for å ta opp videoer du kan tegne oppå."
+            "value": "Kameraet trengs for å ta opp videoer du kan tegne oppå."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nodig om video’s op te nemen waarover je kunt tekenen."
+            "value": "Dit is nodig om video’s op te nemen waar je overheen kunt tekenen."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potrzebne do nagrywania filmów, po których można rysować."
+            "value": "Aplikacja potrzebuje dostępu do aparatu, aby nagrywać filmy, po których można rysować."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usada para gravar vídeos e desenhar sobre eles."
+            "value": "A câmera é usada para gravar vídeos e desenhar sobre eles."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нужно, чтобы снимать видео, на которых можно рисовать."
+            "value": "Доступ к камере нужен, чтобы снимать видео, поверх которых можно рисовать."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behövs för att spela in videor som du kan rita ovanpå."
+            "value": "Kameran behövs för att spela in videor som du kan rita ovanpå."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "จำเป็นสำหรับถ่ายวิดีโอเพื่อวาดทับ"
+            "value": "แอปต้องใช้กล้องเพื่อถ่ายวิดีโอสำหรับวาดภาพทับ"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Üzerine çizim yapabileceğin videolar çekmek için gerekir."
+            "value": "Üzerine çizim yapabileceğin videolar çekmek için kameraya erişim gerekiyor."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cần để quay video để vẽ lên."
+            "value": "Cần quyền này để quay video rồi vẽ lên đó."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "用于拍摄视频，以便在上面画画。"
+            "value": "需要使用相机拍摄视频，以便在上面画画。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "用於拍攝影片，以便在上面畫畫。"
+            "value": "需要此權限才能拍攝影片，並在上面畫畫。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "نحتاج إليها لتصوير فيديوهات ترسم فوقها."
+            "value": "يستخدم Palang Book الكاميرا لتصوير فيديوهات يمكنك الرسم فوقها."
           }
         }
       }
@@ -317,55 +317,55 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potřebné k nahrávání hlasu do animací."
+            "value": "Aplikace potřebuje přístup k mikrofonu, abyste mohli k animaci nahrát svůj hlas."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skal bruges til at optage stemmer til dine animationer."
+            "value": "Mikrofonen bruges til at optage stemmer til dine animationer."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wird benötigt, um Stimmen für Animationen aufzunehmen."
+            "value": "Das Mikrofon wird benötigt, um Stimmen für Animationen aufzunehmen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Απαραίτητο για την εγγραφή φωνών στις κινούμενες εικόνες σας."
+            "value": "Το Palang Book χρησιμοποιεί το μικρόφωνο για την εγγραφή φωνής στις κινούμενες ζωγραφιές σας."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed to record voices for your animations."
+            "value": "Palang Book uses the microphone to record voices for your animations."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed to record voices for your animations."
+            "value": "Palang Book uses the microphone to record voices for your animations."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se usa para grabar voces en tus animaciones."
+            "value": "Palang Book usa el micrófono para grabar voces en tus animaciones."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarvitaan äänen tallentamiseen animaatioihisi."
+            "value": "Mikrofonia tarvitaan, jotta voit äänittää puhetta animaatioihisi."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nécessaire pour enregistrer des voix sur vos animations."
+            "value": "L’accès au micro est nécessaire pour enregistrer des voix sur vos animations."
           }
         },
         "id": {
@@ -377,7 +377,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serve per registrare la voce nelle animazioni."
+            "value": "Questa autorizzazione serve per registrare la voce nelle animazioni."
           }
         },
         "ja": {
@@ -389,79 +389,79 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "애니메이션에 목소리를 녹음하기 위해 필요해요."
+            "value": "플립북에 목소리를 녹음하려면 마이크가 필요해요."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trengs for å ta opp stemmer til animasjonene dine."
+            "value": "Mikrofonen trengs for å ta opp stemmer til animasjonene dine."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nodig om stemmen voor je animaties op te nemen."
+            "value": "Dit is nodig om stemmen voor je animaties op te nemen."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potrzebne do nagrywania głosu do animacji."
+            "value": "Aplikacja potrzebuje dostępu do mikrofonu, aby nagrywać głos do animacji."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usado para gravar vozes nas suas animações."
+            "value": "O microfone é usado para gravar vozes nas suas animações."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нужно, чтобы записывать голос для анимаций."
+            "value": "Доступ к микрофону нужен, чтобы записывать голос для анимаций."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behövs för att spela in röster till dina animationer."
+            "value": "Mikrofonen behövs för att spela in röster till dina animationer."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "จำเป็นสำหรับบันทึกเสียงใส่ในภาพเคลื่อนไหว"
+            "value": "แอปต้องใช้ไมโครโฟนเพื่อบันทึกเสียงใส่ในภาพเคลื่อนไหว"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Animasyonların için ses kaydetmek için gerekir."
+            "value": "Animasyonlarına sesini kaydedebilmen için mikrofona erişim gerekiyor."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cần để ghi giọng nói cho hoạt hình của bạn."
+            "value": "Cần quyền này để ghi giọng nói cho tranh chuyển động."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "用于为动画录制声音。"
+            "value": "需要使用麦克风为动画录制声音。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "用於為動畫錄製聲音。"
+            "value": "需要此權限才能為動畫錄製聲音。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "نحتاج إليه لتسجيل صوتك في رسومك المتحركة."
+            "value": "يستخدم Palang Book الميكروفون لتسجيل صوتك وإضافته إلى رسوماتك المتحركة."
           }
         }
       }
@@ -472,55 +472,55 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potřebné k ukládání hotových animací do Fotek."
+            "value": "Aplikace potřebuje přístup k Fotkám, aby do nich mohla ukládat hotové animace."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skal bruges til at gemme færdige animationer i Fotos."
+            "value": "Adgang til Fotos bruges til at gemme færdige animationer."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wird benötigt, um fertige Animationen in Fotos zu sichern."
+            "value": "Der Zugriff auf Fotos wird benötigt, um fertige Animationen zu sichern."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Απαραίτητο για την αποθήκευση έτοιμων κινούμενων εικόνων στις Φωτογραφίες."
+            "value": "Το Palang Book χρειάζεται πρόσβαση για να αποθηκεύει τις έτοιμες κινούμενες ζωγραφιές σας στις Φωτογραφίες."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed to save finished animations to Photos."
+            "value": "Palang Book needs access to save your finished animations to Photos."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed to save finished animations to Photos."
+            "value": "Palang Book needs access to save your finished animations to Photos."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se usa para guardar las animaciones terminadas en Fotos."
+            "value": "Palang Book necesita acceso a Fotos para guardar las animaciones terminadas."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarvitaan valmiiden animaatioiden tallentamiseen Kuviin."
+            "value": "Kuvien käyttöoikeus tarvitaan, jotta valmiit animaatiot voidaan tallentaa Kuviin."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nécessaire pour enregistrer les animations terminées dans Photos."
+            "value": "L’accès à Photos est nécessaire pour y enregistrer les animations terminées."
           }
         },
         "id": {
@@ -532,7 +532,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serve per salvare le animazioni finite in Foto."
+            "value": "Questa autorizzazione serve per salvare in Foto le animazioni finite."
           }
         },
         "ja": {
@@ -544,79 +544,79 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "완성한 애니메이션을 사진 앱에 저장하기 위해 필요해요."
+            "value": "완성한 플립북을 사진 앱에 저장하려면 권한이 필요해요."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trengs for å lagre ferdige animasjoner i Bilder."
+            "value": "Tilgang til Bilder trengs for å lagre ferdige animasjoner der."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nodig om voltooide animaties in Foto’s te bewaren."
+            "value": "Dit is nodig om voltooide animaties in Foto’s te bewaren."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potrzebne do zapisywania gotowych animacji w Zdjęciach."
+            "value": "Aplikacja potrzebuje dostępu do Zdjęć, aby zapisywać w nich gotowe animacje."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usado para salvar as animações prontas no app Fotos."
+            "value": "O acesso ao app Fotos é usado para salvar as animações prontas."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нужно, чтобы сохранять готовые анимации в «Фото»."
+            "value": "Доступ к «Фото» нужен, чтобы сохранять готовые анимации."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behövs för att spara färdiga animationer i Bilder."
+            "value": "Åtkomst till Bilder behövs för att spara färdiga animationer där."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "จำเป็นสำหรับบันทึกภาพเคลื่อนไหวที่เสร็จแล้วลงรูปภาพ"
+            "value": "แอปต้องเข้าถึงรูปภาพเพื่อบันทึกภาพเคลื่อนไหวที่เสร็จแล้วลงในแอปรูปภาพ"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tamamlanan animasyonları Fotoğraflar'a kaydetmek için gerekir."
+            "value": "Tamamladığın animasyonları Fotoğraflar'a kaydetmek için erişim izni gerekiyor."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cần để lưu hoạt hình đã hoàn thành vào Ảnh."
+            "value": "Cần quyền này để lưu tranh chuyển động đã hoàn thành vào Ảnh."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "用于将完成的动画存储到“照片”。"
+            "value": "需要访问“照片”，以便存储完成的动画。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "用於將完成的動畫儲存到「照片」。"
+            "value": "需要此權限才能將完成的動畫儲存到「照片」。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "نحتاج إليه لحفظ الرسوم المتحركة المكتملة في الصور."
+            "value": "يحتاج Palang Book إلى الوصول إلى الصور لحفظ رسوماتك المتحركة المكتملة."
           }
         }
       }
@@ -627,55 +627,55 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potřebné k přidávání videí, přes která můžete kreslit."
+            "value": "Aplikace potřebuje přístup k Fotkám, abyste mohli vybrat video, přes které budete kreslit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skal bruges til at hente videoer, du kan tegne oven på."
+            "value": "Adgang til Fotos bruges til at hente videoer, du kan tegne oven på."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wird benötigt, um Videos zum Nachzeichnen zu laden."
+            "value": "Der Zugriff auf Fotos wird benötigt, um Videos zum Nachmalen auszuwählen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Απαραίτητο για την προσθήκη βίντεο πάνω στα οποία μπορείτε να ζωγραφίσετε."
+            "value": "Το Palang Book χρειάζεται πρόσβαση στις φωτογραφίες σας για την προσθήκη βίντεο πάνω στα οποία μπορείτε να ζωγραφίσετε."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed to bring in videos to draw over."
+            "value": "Palang Book needs access to your photos to bring in videos to draw over."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed to bring in videos to draw over."
+            "value": "Palang Book needs access to your photos to bring in videos to draw over."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se usa para traer videos sobre los que dibujar."
+            "value": "Palang Book necesita acceso a tus fotos para añadir videos sobre los que dibujar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarvitaan sellaisten videoiden tuomiseen, joiden päälle voi piirtää."
+            "value": "Kuvien käyttöoikeus tarvitaan, jotta voit tuoda videoita, joiden päälle voi piirtää."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nécessaire pour importer des vidéos sur lesquelles dessiner."
+            "value": "L’accès à Photos est nécessaire pour importer des vidéos sur lesquelles dessiner."
           }
         },
         "id": {
@@ -687,7 +687,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serve per importare i video su cui disegnare."
+            "value": "Questa autorizzazione serve per importare i video su cui disegnare."
           }
         },
         "ja": {
@@ -699,79 +699,79 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "그림을 그릴 동영상을 가져오기 위해 필요해요."
+            "value": "따라 그릴 동영상을 사진 앱에서 가져오려면 권한이 필요해요."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trengs for å hente inn videoer du kan tegne oppå."
+            "value": "Tilgang til Bilder trengs for å hente inn videoer du kan tegne oppå."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nodig om video’s toe te voegen waarover je kunt tekenen."
+            "value": "Dit is nodig om video’s toe te voegen waar je overheen kunt tekenen."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potrzebne do dodawania filmów, po których można rysować."
+            "value": "Aplikacja potrzebuje dostępu do Zdjęć, aby dodawać filmy, po których można rysować."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usado para trazer vídeos para desenhar por cima."
+            "value": "O acesso ao app Fotos é usado para trazer vídeos e desenhar sobre eles."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нужно, чтобы добавлять видео, на которых можно рисовать."
+            "value": "Доступ к «Фото» нужен, чтобы добавлять видео, поверх которых можно рисовать."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behövs för att hämta in videor som du kan rita ovanpå."
+            "value": "Åtkomst till Bilder behövs för att hämta in videor som du kan rita ovanpå."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "จำเป็นสำหรับนำเข้าวิดีโอเพื่อวาดทับ"
+            "value": "แอปต้องเข้าถึงรูปภาพเพื่อนำเข้าวิดีโอสำหรับวาดภาพทับ"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Üzerine çizim yapabileceğin videoları getirmek için gerekir."
+            "value": "Üzerine çizim yapacağın videoları Fotoğraflar'dan eklemek için erişim izni gerekiyor."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cần để thêm video để vẽ lên."
+            "value": "Cần quyền này để thêm video rồi vẽ lên đó."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "用于导入要在上面画画的视频。"
+            "value": "需要访问“照片”，以便导入要在上面画画的视频。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "用於匯入要在上面畫畫的影片。"
+            "value": "需要此權限才能匯入影片，並在上面畫畫。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "نحتاج إليه لإحضار فيديوهات ترسم فوقها."
+            "value": "يحتاج Palang Book إلى الوصول إلى صورك لإحضار فيديوهات يمكنك الرسم فوقها."
           }
         }
       }
@@ -782,61 +782,61 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "مطلوب للرسم معًا مع الأجهزة القريبة."
+            "value": "يبحث Palang Book عن الأجهزة القريبة لترسموا معًا."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potřebné ke kreslení spolu se zařízeními poblíž."
+            "value": "Aplikace potřebuje přístup k místní síti, abyste mohli kreslit spolu se zařízeními poblíž."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skal bruges til at tegne sammen med enheder i nærheden."
+            "value": "Det lokale netværk bruges til at tegne sammen med enheder i nærheden."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wird benötigt, um mit Geräten in der Nähe zusammen zu malen."
+            "value": "Der Zugriff auf das lokale Netzwerk wird benötigt, um zusammen mit Geräten in der Nähe zu malen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Απαιτείται για ζωγραφική μαζί με κοντινές συσκευές."
+            "value": "Το Palang Book αναζητά κοντινές συσκευές για να μπορείτε να ζωγραφίζετε μαζί."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed to draw together with nearby devices."
+            "value": "Palang Book looks for nearby devices so you can draw together."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needed to draw together with nearby devices."
+            "value": "Palang Book looks for nearby devices so you can draw together."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se necesita para dibujar juntos con dispositivos cercanos."
+            "value": "Palang Book busca dispositivos cercanos para dibujar juntos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarvitaan yhdessä piirtämiseen lähellä olevien laitteiden kanssa."
+            "value": "Yhteys lähellä oleviin laitteisiin tarvitaan, jotta voitte piirtää yhdessä."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nécessaire pour dessiner ensemble avec des appareils à proximité."
+            "value": "L’accès au réseau local est nécessaire pour dessiner ensemble avec des appareils à proximité."
           }
         },
         "id": {
@@ -848,73 +848,73 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serve per disegnare insieme con i dispositivi vicini."
+            "value": "Questa autorizzazione serve per disegnare insieme con i dispositivi vicini."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "近くの端末といっしょに絵を描くために必要です。"
+            "value": "近くのデバイスといっしょに絵をかくために使います。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "근처 기기와 같이 그림을 그리기 위해 필요해요."
+            "value": "근처 기기와 같이 그림을 그리려면 권한이 필요해요."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trengs for å tegne sammen med enheter i nærheten."
+            "value": "Tilgang til lokalnettverket trengs for å tegne sammen med enheter i nærheten."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nodig om samen te tekenen met apparaten in de buurt."
+            "value": "Dit is nodig om samen te tekenen met apparaten in de buurt."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potrzebne do wspólnego rysowania z urządzeniami w pobliżu."
+            "value": "Aplikacja potrzebuje dostępu do sieci lokalnej, aby umożliwić wspólne rysowanie z urządzeniami w pobliżu."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Necessário para desenhar juntos com aparelhos por perto."
+            "value": "A rede local é usada para desenhar juntos com aparelhos por perto."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нужно, чтобы рисовать вместе с устройствами рядом."
+            "value": "Доступ к локальной сети нужен, чтобы рисовать вместе с устройствами рядом."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behövs för att rita tillsammans med enheter i närheten."
+            "value": "Åtkomst till det lokala nätverket behövs för att rita tillsammans med enheter i närheten."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "จำเป็นสำหรับการวาดด้วยกันกับเครื่องที่อยู่ใกล้ๆ"
+            "value": "แอปต้องเชื่อมต่อกับเครื่องที่อยู่ใกล้ๆ เพื่อวาดภาพด้วยกัน"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Yakındaki cihazlarla birlikte çizmek için gerekli."
+            "value": "Yakındaki cihazlarla birlikte çizebilmen için yerel ağa erişim gerekiyor."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cần để vẽ cùng nhau với thiết bị ở gần."
+            "value": "Cần quyền này để vẽ cùng nhau với thiết bị ở gần."
           }
         },
         "zh-Hans": {
