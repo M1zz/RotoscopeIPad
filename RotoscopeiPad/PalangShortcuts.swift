@@ -94,6 +94,7 @@ struct PalangShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: NewBlankFlipbookIntent(),
             phrases: [
+                "\(.applicationName)에서 빈 종이 플립북 열어 줘",
                 "\(.applicationName)에서 새 플립북 만들기",
                 "\(.applicationName)으로 그림 그리기"
             ],
@@ -102,6 +103,7 @@ struct PalangShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: TraceAlongIntent(),
             phrases: [
+                "\(.applicationName)에서 따라 그리기 시작해 줘",
                 "\(.applicationName)에서 \(\.$drawing) 따라 그리기",
                 "\(.applicationName)으로 \(\.$drawing) 그리기",
                 "\(.applicationName)에서 따라 그리기"
