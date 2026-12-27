@@ -14,7 +14,7 @@ final class QAButtonTests: XCTestCase {
         let app = QA.launch()
         QA.openCanvas(app, "따라 그리기 1")
         let tools = ["옮기기", "지우개", "가는 붓", "굵은 붓", "보통 붓", "붓", "빨강", "파랑", "흰색", "검정",
-                     "동그라미 도장", "네모 도장", "세모 도장", "하트 도장", "별 도장", "꽃 도장", "고양이 도장", "자동차 도장"]
+                     "동그라미 도장", "네모 도장", "세모 도장", "하트 도장", "별 도장", "꽃 도장", "고양이 도장", "자동차 도장", "새 도장"]
         var dead: [String] = []
         for t in tools {
             let b = app.buttons[t].firstMatch

@@ -172,3 +172,21 @@ extension QA {
         waitHome(app)
     }
 }
+
+extension QA {
+    /// 시뮬레이터 사진 보관함에 든 파일(확장자로 거른다). 시험 러너가 시뮬레이터 안에서 돌 때만 보인다.
+    static func savedMedia(_ exts: [String]) -> [String] {
+        let root = (ProcessInfo.processInfo.environment["SIMULATOR_SHARED_RESOURCES_DIRECTORY"] ?? "") + "/Media/DCIM"
+        return (FileManager.default.enumerator(atPath: root)?.allObjects as? [String] ?? []).filter { exts.contains(($0 as NSString).pathExtension.lowercased()) }
+    }
+    static let photoExts = ["jpg", "jpeg", "png", "heic"]
+    static let movieExts = ["mp4", "mov"]
+    /// 시스템 사진 권한 창에서 허용을 고른다. 창이 떴으면 true.
+    static func allowPhotos() -> Bool {
+        let alert = XCUIApplication(bundleIdentifier: "com.apple.springboard").alerts.firstMatch
+        guard alert.waitForExistence(timeout: 30) else { return false }
+        for name in ["허용", "전체 접근 허용", "Allow", "Allow Full Access"] where alert.buttons[name].exists { alert.buttons[name].firstMatch.tap(); return true }
+        XCTFail("허용 단추를 못 찾았다: \(alert.buttons.allElementsBoundByIndex.map(\.label))")
+        return false
+    }
+}

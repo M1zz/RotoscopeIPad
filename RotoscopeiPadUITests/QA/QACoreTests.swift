@@ -201,31 +201,55 @@ final class QACoreTests: XCTestCase {
         for name in ["지우개", "이 장 모두 지우기", "가는 붓", "보통 붓", "굵은 붓"] + colors + stamps {
             XCTAssertTrue(app.buttons[name].firstMatch.exists, "스토어가 말한 \(name) 이(가) 그림판에 없다")
         }
+        // 기본 도장은 9개(스토어의 8가지 + 고양이)이고, 모두 화면 안에서 눌린다.
+        let window = app.windows.firstMatch.frame
+        let shown = app.buttons.allElementsBoundByIndex.filter { $0.label.hasSuffix(" 도장") }
+        print("STAMPS", shown.map { "\($0.label) \($0.frame)" })
+        XCTAssertEqual(Set(shown.map(\.label)), Set(stamps + ["고양이 도장"]), "처음 그림판의 도장이 9개(스토어 8가지 + 고양이)가 아니다")
+        for b in shown {
+            XCTAssertTrue(window.contains(b.frame) && b.isHittable, "\(b.label) 이 화면 밖에 있거나 눌리지 않는다: \(b.frame)")
+        }
+        for (a, b) in zip(shown, shown.dropFirst()) where abs(a.frame.midY - b.frame.midY) < 4 {
+            XCTAssertLessThanOrEqual(a.frame.maxX, b.frame.minX + 1, "\(a.label) 과 \(b.label) 이 겹친다")
+        }
         QA.snap(self, app, "tools", dump: false)
     }
 
-    /// 스토어: "빈 종이 플립북 — 밑그림 없이 하얀 종이에 마음대로 그리고, 다음 장으로 넘기며 나만의 플립북을 만들어요."
-    func test11_BlankFlipbookHasNextPageAndPlays() {
+    /// 스토어: "빈 종이 스케치북 — 밑그림 없이 하얀 종이 한 장에 마음대로 그려요. 완성한 그림은 사진으로 저장돼요."
+    /// (예전 '빈 종이 플립북' 시험 자리. 25개 언어 스토어 문구가 한 장짜리 스케치북으로 바뀌어 지금 약속을 본다.)
+    /// 빈 종이에 그린 그림을 저장하면 사진 앱에 사진이 한 장 늘어야 한다. 동영상으로 저장되면 약속과 다르다.
+    func test11_BlankSketchbookSavesAsPhoto() throws {
+        #if !targetEnvironment(simulator)
+        throw XCTSkip("사용자의 실제 사진 앱을 건드리지 않는다")
+        #endif
+        XCUIApplication().resetAuthorizationStatus(for: .photos)
+        // 허용한 채로 끝내면 권한 거절을 보는 다른 시험이 창을 못 본다.
+        addTeardownBlock { @MainActor in XCUIApplication().resetAuthorizationStatus(for: .photos) }
         let app = QA.launch()
         QA.openBlank(app)
+        app.buttons["굵은 붓"].tap()
+        let ink0 = QA.inkRatio(app)
         QA.scribble(app)
-        let next = app.buttons["다음 그림 그리기"]
-        if !next.exists {
-            // 숨은 길이 있는지도 본다: 옆으로 밀기, 홈에서 다시 열기.
-            QA.snap(self, app, "blankNoNextPage", dump: false)
-            app.windows.firstMatch.swipeLeft(velocity: .fast)
-            print("BLANK after swipe", next.exists)
-            QA.goHome(app)
-            QA.tapHome(app, "내 작품"); sleep(2)
-            QA.snap(self, app, "blankReopened")
-            print("BLANK reopened", next.exists)
-        }
-        XCTAssertTrue(next.exists, "빈 종이에 다음 장으로 넘기는 버튼이 없어 플립북을 만들 수 없다")
-        XCTAssertTrue(app.buttons["재생"].exists, "빈 종이 그림판에 재생이 없다")
-        guard next.exists else { return }
-        let first = QA.inkRatio(app)
-        next.tap(); sleep(1)
-        XCTAssertLessThan(QA.inkRatio(app), first * 0.5, "다음 장이 빈 종이가 아니다")
+        XCTAssertGreaterThan(QA.inkRatio(app), ink0 + 0.003, "빈 종이에 줄을 그었는데 선이 안 보인다")
+        let save = app.buttons["사진 앱에 저장"].firstMatch
+        XCTAssertTrue(save.exists && save.isHittable, "빈 종이 그림판에 사진으로 저장하는 버튼이 없다")
+        guard save.exists else { fail(app, "blankNoSave"); return }
+        let photos = QA.savedMedia(QA.photoExts), movies = QA.savedMedia(QA.movieExts)
+        save.tap()
+        XCTAssertTrue(QA.allowPhotos(), "사진 권한 창이 안 떴다")
+        let end = Date().addingTimeInterval(40)
+        while Date() < end, QA.savedMedia(QA.photoExts + QA.movieExts).count <= photos.count + movies.count { usleep(300_000) }
+        sleep(2)
+        let newPhotos = QA.savedMedia(QA.photoExts).filter { !photos.contains($0) }
+        let newMovies = QA.savedMedia(QA.movieExts).filter { !movies.contains($0) }
+        print("BLANK SAVE photos", newPhotos, "movies", newMovies)
+        QA.snap(self, app, "blankSaved", dump: false)
+        XCTAssertEqual(newPhotos.count, 1, "빈 종이 그림을 저장했는데 사진 앱에 사진이 한 장 늘지 않았다 (새 동영상 \(newMovies.count)개)")
+        XCTAssertEqual(newMovies.count, 0, "사진으로 저장된다고 했는데 동영상이 저장됐다")
+        if newPhotos.count != 1 { fail(app, "blankSaveNoPhoto") }
+        XCTAssertEqual(app.state, .runningForeground)
+        // 저장한 뒤에도 그림은 그대로 그림판에 있다.
+        XCTAssertGreaterThan(QA.inkRatio(app), ink0 + 0.003, "저장하고 나니 그림이 사라졌다")
     }
 
     /// 색칠 놀이(이용권): 칠한 색이 앱을 강제로 끄고 다시 켜도 남아 있다.
@@ -252,25 +276,31 @@ final class QACoreTests: XCTestCase {
         QA.snap(self, app, "coloringReopened")
     }
 
-    /// 새 도장은 처음엔 그림판에 없다. 설정의 '도장 고르기' 에서 더하면 그림판에 나오고, 찍히고, 다시 켜도 남는다.
-    func test13_BirdStampCanBeAddedInSettings() {
+    /// 설정의 '도장 고르기': 처음 그림판에 없는 도장(토끼)을 더하면 그림판에 나오고, 찍히고, 다시 켜도 남는다.
+    /// (예전에는 새 도장으로 봤다. 새가 기본 도장이 되어 기본에 없는 도장으로 바꿨다.)
+    func test13_StampPickerChoiceSurvivesRelaunch() {
         let app = QA.launch()
+        QA.openBlank(app)
+        XCTAssertFalse(app.buttons["토끼 도장"].exists, "토끼 도장 은 처음엔 없다고 보고 쓴 시험이다 — 기본 도장이 바뀌었으면 시험을 고친다")
+        QA.goHome(app)
         QA.openSettings(app)
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH '도장 고르기'")).firstMatch.tap(); sleep(2)
         QA.snap(self, app, "stampPicker")
-        let bird = app.buttons.matching(NSPredicate(format: "label IN {'새', '새 도장'}")).firstMatch
-        XCTAssertTrue(bird.exists, "도장 고르기에 새 도장이 없다")
-        guard bird.exists else { return }
-        bird.tap(); sleep(1)
+        let pick = app.buttons.matching(NSPredicate(format: "label == '토끼 도장'")).firstMatch
+        XCTAssertTrue(pick.exists, "도장 고르기에 토끼 도장이 없다")
+        guard pick.exists else { return }
+        pick.tap(); sleep(1)
         QA.relaunch(app)
         QA.openBlank(app)
-        let stamp = app.buttons["새 도장"].firstMatch
-        XCTAssertTrue(stamp.exists, "고른 새 도장이 그림판에 없다")
+        let stamp = app.buttons["토끼 도장"].firstMatch
+        XCTAssertTrue(stamp.exists, "고른 토끼 도장이 다시 켠 그림판에 없다")
+        QA.snap(self, app, "stampsAfterPick", dump: false)
         guard stamp.exists else { return }
+        XCTAssertTrue(stamp.isHittable, "고른 토끼 도장이 화면에서 눌리지 않는 자리에 있다: \(stamp.frame)")
         let before = QA.inkRatio(app)
         stamp.tap()
         app.windows.firstMatch.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6)).tap(); sleep(1)
-        XCTAssertGreaterThan(QA.inkRatio(app), before + 0.002, "새 도장을 찍었는데 그림판에 안 나타난다")
+        XCTAssertGreaterThan(QA.inkRatio(app), before + 0.002, "토끼 도장을 찍었는데 그림판에 안 나타난다")
     }
 
     /// 휴지통에서 되살린 작품이 홈에 다시 나오고, 앱을 다시 켜도 있다. (설정: "되살리면 홈에 다시 나와요")
@@ -293,5 +323,19 @@ final class QACoreTests: XCTestCase {
         restore.tap(); sleep(1)
         QA.relaunch(app)
         XCTAssertEqual(QA.artworkCount(app), 1, "되살린 작품이 홈에 없다")
+    }
+
+    /// 설정의 'Siri와 단축어' 화면이 빈 종이를 스케치북이라고 부른다(스토어 문구와 같은 말). 빈 종이 플립북이라는 말이 남아 있으면 안 된다.
+    func test15_ShortcutsScreenCallsBlankPaperASketchbook() {
+        let app = QA.launch()
+        QA.openSettings(app)
+        var row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Siri'")).firstMatch
+        if !row.exists || !row.isHittable { app.swipeUp(); sleep(1); row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Siri'")).firstMatch }
+        row.tap(); sleep(2)
+        let texts = app.staticTexts.allElementsBoundByIndex.map(\.label)
+        print("SHORTCUTS", texts)
+        XCTAssertTrue(texts.contains("빈 종이 스케치북"), "단축어 화면에 빈 종이 스케치북이 없다")
+        XCTAssertTrue(texts.contains("따라 그리기"), "단축어 화면에 따라 그리기가 없다")
+        XCTAssertFalse(texts.contains { $0.contains("플립북") }, "단축어 화면에 플립북이라는 말이 남아 있다")
     }
 }
