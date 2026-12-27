@@ -12,9 +12,7 @@ final class QAButtonTests: XCTestCase {
     /// 그림판 도구 막대 · 아래 막대
     func test01_CanvasButtons() {
         let app = QA.launch()
-        QA.setAnimationMode(app, on: true)
-        app.buttons["따라 그리기 1"].tap(); sleep(3)
-        QA.dismissTip(app)
+        QA.openCanvas(app, "따라 그리기 1")
         let tools = ["옮기기", "지우개", "가는 붓", "굵은 붓", "보통 붓", "붓", "빨강", "파랑", "흰색", "검정",
                      "동그라미 도장", "네모 도장", "세모 도장", "하트 도장", "별 도장", "꽃 도장", "고양이 도장", "자동차 도장"]
         var dead: [String] = []
@@ -25,7 +23,7 @@ final class QAButtonTests: XCTestCase {
             if !app.buttons[t].firstMatch.isSelected { dead.append(t) }
             XCTAssertEqual(app.state, .runningForeground, "\(t) 를 누르니 앱이 죽었다")
         }
-        print("CANVAS not-selected-after-tap:", dead)
+        XCTAssertTrue(dead.isEmpty, "눌러도 선택되지 않는 도구: \(dead)")
         // 같이 그리기 → 닫을 수 있어야 한다
         app.buttons["person.2"].tap(); sleep(2)
         QA.snap(self, app, "canvasTogether")
@@ -80,8 +78,7 @@ final class QAButtonTests: XCTestCase {
     /// 홈의 동영상 링크: 주소 없이는 '열기' 가 잠겨 있고, 엉뚱한 주소를 넣으면 알려 준다.
     func test03_VideoLinkBadURL() {
         let app = QA.launch()
-        QA.setAnimationMode(app, on: true)
-        app.buttons["동영상 링크 열기"].tap(); sleep(2)
+        QA.tapHome(app, "동영상 링크 열기"); sleep(2)
         let open = app.buttons["열기"]
         XCTAssertFalse(open.isEnabled, "주소가 비었는데 열기가 눌린다")
         let tf = app.textFields.firstMatch

@@ -2,14 +2,19 @@ import XCTest
 
 /// QA 시험이 같이 쓰는 도움 함수.
 enum QA {
+    /// 늘 새로 깐 것처럼 켠다: `-UITestFresh` 가 작품과 설정을 비우고, 첫 실행 안내는 건너뛴다.
+    /// 앞 시험의 작품이 남아 무료 3개 한도에 걸리는 일이 없게 한다. 다시 켤 때는 `relaunch` 를 쓴다.
     static func launch(_ lang: String = "ko", _ locale: String = "ko_KR", extra: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments += ["-AppleLanguages", "(\(lang))", "-AppleLocale", locale] + extra
+        app.launchArguments += ["-UITestFresh", "-hasSeenOnboarding", "YES",
+                                "-AppleLanguages", "(\(lang))", "-AppleLocale", locale] + extra
         app.launch()
-        _ = app.wait(for: .runningForeground, timeout: 20)
-        sleep(2)
-        goHome(app)
+        waitHome(app)
         return app
+    }
+    static func waitHome(_ app: XCUIApplication) {
+        _ = app.buttons.matching(NSPredicate(format: "identifier IN {'gearshape', 'house.fill'}")).firstMatch.waitForExistence(timeout: 20)
+        goHome(app)
     }
     static func goHome(_ app: XCUIApplication) {
         for _ in 0..<3 where !app.buttons["gearshape"].exists {
@@ -32,8 +37,54 @@ enum QA {
         sleep(2)
         return true
     }
+    static let artworks = NSPredicate(format: "label == %@ OR label == %@", "내 작품", "My Artwork")
+    /// 작품은 홈 맨 아래에 놓인다. 화면 밖의 칸은 목록에 없을 수 있어 끝까지 내려 세고 맨 위로 돌아온다.
     static func artworkCount(_ app: XCUIApplication) -> Int {
-        app.buttons.matching(NSPredicate(format: "label == %@ OR label == %@", "내 작품", "My Artwork")).count
+        scrollHome(app, toTop: false)
+        let n = app.buttons.matching(artworks).count
+        scrollHome(app, toTop: true)
+        return n
+    }
+    /// 홈을 끝까지 쓸어 올리거나 내린다. 칸의 자리가 더 안 바뀌면 끝이다.
+    static func scrollHome(_ app: XCUIApplication, toTop: Bool) {
+        func place() -> String { app.buttons.allElementsBoundByIndex.map { "\($0.label)\(Int($0.frame.minY))" }.joined() }
+        var last = place()
+        for _ in 0..<10 {
+            if toTop { app.swipeDown(velocity: .fast) } else { app.swipeUp(velocity: .fast) }
+            let now = place()
+            if now == last { return }
+            last = now
+        }
+    }
+    /// 홈의 칸을 화면 안으로 데려온다(맨 위부터 조금씩 내려가며 찾는다).
+    static func reveal(_ app: XCUIApplication, _ query: @autoclosure () -> XCUIElement) -> XCUIElement {
+        let h = app.windows.firstMatch.frame.height
+        func inside() -> Bool { let e = query(); return e.exists && e.frame.midY > h * 0.1 && e.frame.midY < h * 0.92 }
+        if inside() { return query() }
+        scrollHome(app, toTop: true)
+        for _ in 0..<12 where !inside() { app.swipeUp(velocity: .slow) }
+        return query()
+    }
+    /// 홈의 칸을 찾아 누른다. 없으면 시험이 여기서 실패한다.
+    static func tapHome(_ app: XCUIApplication, _ label: String) { reveal(app, app.buttons[label].firstMatch).tap() }
+    /// 홈의 칸을 눌러 그림판을 연다.
+    static func openCanvas(_ app: XCUIApplication, _ label: String) {
+        tapHome(app, label)
+        XCTAssertTrue(app.buttons["house.fill"].waitForExistence(timeout: 10), "\(label) 을 눌렀는데 그림판이 안 열린다")
+        sleep(1)
+        dismissTip(app)
+    }
+    static func openBlank(_ app: XCUIApplication) { openCanvas(app, "빈 종이 스케치북 만들기") }
+    /// 시스템 권한 창에서 '허용 안 함' 을 고른다. 창이 떴으면 true.
+    static func denyPermission(_ springboard: XCUIApplication) -> Bool {
+        let alert = springboard.alerts.firstMatch
+        guard alert.waitForExistence(timeout: 8) else { return false }
+        for name in ["허용 안 함", "Don’t Allow", "Don't Allow"] where alert.buttons[name].exists {
+            alert.buttons[name].firstMatch.tap()
+            return true
+        }
+        XCTFail("허용 안 함 단추를 못 찾았다: \(alert.debugDescription)")
+        return false
     }
     static func snap(_ tc: XCTestCase, _ app: XCUIApplication, _ name: String, dump: Bool = true) {
         if dump { print("=== DUMP \(name) ===\n" + app.debugDescription) }
@@ -56,12 +107,22 @@ extension QA {
         }
         closeSettings(app)
     }
+    /// 설정은 아이폰 · 아이패드 모두 시트다. 아이패드는 바깥을 누르고, 아이폰은 제목을 아래로 끌어 닫는다.
     static func closeSettings(_ app: XCUIApplication) {
-        let done = app.navigationBars.buttons.firstMatch
-        if app.buttons["xmark.circle.fill"].exists { app.buttons["xmark.circle.fill"].tap() }
-        else if done.exists { done.tap() }
-        else { app.swipeDown(velocity: .fast) }
-        sleep(2)
+        for _ in 0..<4 where !isHome(app) {
+            let w = app.windows.firstMatch
+            if app.buttons["xmark.circle.fill"].exists { app.buttons["xmark.circle.fill"].firstMatch.tap() }
+            else if UIDevice.current.userInterfaceIdiom == .pad { w.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.06)).tap() }
+            else {
+                w.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.11))
+                    .press(forDuration: 0.05, thenDragTo: w.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.95)))
+            }
+            sleep(1)
+        }
+    }
+    /// 홈이 맨 앞에 있는가(시트가 덮고 있으면 아니다).
+    static func isHome(_ app: XCUIApplication) -> Bool {
+        app.buttons["gearshape"].exists && app.buttons["gearshape"].isHittable && !app.switches.firstMatch.exists
     }
 }
 
@@ -103,11 +164,11 @@ extension QA {
         let x = app.buttons.matching(identifier: "xmark").firstMatch
         if x.exists && x.isHittable { x.tap(); sleep(1) }
     }
+    /// 강제로 끄고 다시 켠다. 저장을 보는 자리이므로 비우는 인자는 뺀다.
     static func relaunch(_ app: XCUIApplication) {
         app.terminate()
+        app.launchArguments.removeAll { $0 == "-UITestFresh" }
         app.launch()
-        _ = app.wait(for: .runningForeground, timeout: 20)
-        sleep(2)
-        goHome(app)
+        waitHome(app)
     }
 }
