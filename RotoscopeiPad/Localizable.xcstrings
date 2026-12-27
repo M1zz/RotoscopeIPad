@@ -11050,151 +11050,151 @@
         }
       }
     },
-    "빈 종이 플립북": {
-      "comment": "Shortcuts app: short title of the New Blank Flipbook action",
+    "빈 종이 스케치북": {
+      "comment": "Shortcuts app: short title of the New Blank Sketchbook action",
       "localizations": {
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prázdný flipbook"
+            "value": "Prázdný skicák"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tom flipbog"
+            "value": "Tom skitsebog"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leeres Daumenkino"
+            "value": "Leeres Skizzenbuch"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Λευκό flipbook"
+            "value": "Λευκό μπλοκ ζωγραφικής"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blank Flipbook"
+            "value": "Blank Sketchbook"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blank Flipbook"
+            "value": "Blank Sketchbook"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Libro animado en blanco"
+            "value": "Cuaderno en blanco"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tyhjä peukalokino"
+            "value": "Tyhjä luonnoskirja"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folioscope vierge"
+            "value": "Carnet vierge"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Flipbook Kosong"
+            "value": "Buku Sketsa Kosong"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Flipbook vuoto"
+            "value": "Album da disegno vuoto"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "白紙のパラパラ漫画"
+            "value": "白紙のスケッチブック"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tom flipbook"
+            "value": "Tom skissebok"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leeg flipboek"
+            "value": "Leeg schetsboek"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pusty flipbook"
+            "value": "Pusty szkicownik"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Flipbook em branco"
+            "value": "Caderno em branco"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чистый флипбук"
+            "value": "Чистый альбом"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tom flipbook"
+            "value": "Tomt skissblock"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ฟลิปบุ๊กเปล่า"
+            "value": "สมุดวาดเขียนเปล่า"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Boş Flipbook"
+            "value": "Boş Eskiz Defteri"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Flipbook trắng"
+            "value": "Sổ vẽ trống"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "空白翻页书"
+            "value": "空白画本"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "空白翻頁書"
+            "value": "空白畫本"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "دفتر متحرك فارغ"
+            "value": "دفتر رسم فارغ"
           }
         }
       }
@@ -21545,151 +21545,151 @@
         }
       }
     },
-    "팔랑북을 열고 새 빈 종이 플립북을 바로 시작해요.": {
-      "comment": "Shortcuts app: description of the New Blank Flipbook action",
+    "팔랑북을 열고 새 빈 종이 스케치북을 바로 시작해요.": {
+      "comment": "Shortcuts app: description of the New Blank Sketchbook action",
       "localizations": {
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otevře Palang Book s novým prázdným flipbookem připraveným ke kreslení."
+            "value": "Otevře Palang Book s novým prázdným skicákem připraveným ke kreslení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Åbner Palang Book med en ny, tom flipbog, klar til at tegne i."
+            "value": "Åbner Palang Book med en ny, tom skitsebog, klar til at tegne i."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Öffnet Palang Book direkt mit einem neuen leeren Daumenkino."
+            "value": "Öffnet Palang Book direkt mit einem neuen leeren Skizzenbuch."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ανοίγει το Palang Book με ένα νέο λευκό flipbook, έτοιμο για ζωγραφική."
+            "value": "Ανοίγει το Palang Book με ένα νέο λευκό μπλοκ, έτοιμο για ζωγραφική."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opens Palang Book on a fresh blank flipbook, ready to draw."
+            "value": "Opens Palang Book on a fresh blank sketchbook, ready to draw."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opens Palang Book on a fresh blank flipbook, ready to draw."
+            "value": "Opens Palang Book on a fresh blank sketchbook, ready to draw."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abre Palang Book con un nuevo libro animado en blanco, listo para dibujar."
+            "value": "Abre Palang Book con un nuevo cuaderno en blanco, listo para dibujar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avaa Palang Bookin ja aloittaa heti uuden tyhjän peukalokinon."
+            "value": "Avaa Palang Bookin ja aloittaa heti uuden tyhjän luonnoskirjan."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvre Palang Book et commence aussitôt un nouveau folioscope vierge."
+            "value": "Ouvre Palang Book et commence aussitôt un nouveau carnet vierge."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Membuka Palang Book dengan flipbook kosong baru, siap untuk menggambar."
+            "value": "Membuka Palang Book dengan buku sketsa kosong baru, siap untuk menggambar."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apre Palang Book su un nuovo flipbook vuoto, pronto per disegnare."
+            "value": "Apre Palang Book su un nuovo album vuoto, pronto per disegnare."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Palang Bookを開いて、新しい白紙のパラパラ漫画をすぐに始めます。"
+            "value": "Palang Bookを開いて、新しい白紙のスケッチブックをすぐに始めます。"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Åpner Palang Book med en ny, tom flipbook, klar til å tegne i."
+            "value": "Åpner Palang Book med en ny, tom skissebok, klar til å tegne i."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opent Palang Book met een nieuw leeg flipboek, klaar om te tekenen."
+            "value": "Opent Palang Book met een nieuw leeg schetsboek, klaar om te tekenen."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwiera Palang Book z nowym pustym flipbookiem, gotowym do rysowania."
+            "value": "Otwiera Palang Book z nowym pustym szkicownikiem, gotowym do rysowania."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abre o Palang Book com um novo flipbook em branco, pronto para desenhar."
+            "value": "Abre o Palang Book com um novo caderno em branco, pronto para desenhar."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открывает Palang Book с новым чистым флипбуком — можно сразу рисовать."
+            "value": "Открывает Palang Book с новым чистым альбомом — можно сразу рисовать."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Öppnar Palang Book med en ny tom flipbook, redo att rita i."
+            "value": "Öppnar Palang Book med ett nytt tomt skissblock, redo att rita i."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เปิด Palang Book พร้อมฟลิปบุ๊กเปล่าเล่มใหม่ ให้วาดได้ทันที"
+            "value": "เปิด Palang Book พร้อมสมุดวาดเขียนเปล่าเล่มใหม่ ให้วาดได้ทันที"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Palang Book'u açar ve hemen yeni bir boş flipbook başlatır."
+            "value": "Palang Book'u açar ve hemen yeni bir boş eskiz defteri başlatır."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mở Palang Book với một flipbook trắng mới, sẵn sàng để vẽ."
+            "value": "Mở Palang Book với một sổ vẽ trống mới, sẵn sàng để vẽ."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "打开 Palang Book，立即开始一本新的空白翻页书。"
+            "value": "打开 Palang Book，立即开始一本新的空白画本。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "打開 Palang Book，立即開始一本新的空白翻頁書。"
+            "value": "打開 Palang Book，立即開始一本新的空白畫本。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يفتح Palang Book على دفتر متحرك فارغ جديد، جاهز للرسم."
+            "value": "يفتح Palang Book على دفتر رسم فارغ جديد، جاهز للرسم."
           }
         }
       }

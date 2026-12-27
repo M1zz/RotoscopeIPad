@@ -771,156 +771,156 @@
         }
       }
     },
-    "${applicationName}에서 빈 종이 플립북 열어 줘": {
+    "${applicationName}에서 빈 종이 스케치북 열어 줘": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "افتح دفترًا متحركًا فارغًا في تطبيق ${applicationName}"
+            "value": "افتح دفتر رسم فارغًا في تطبيق ${applicationName}"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vytvoř nový flipbook v aplikaci ${applicationName}"
+            "value": "Vytvoř nový skicák v aplikaci ${applicationName}"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lav en tom flipbog i ${applicationName}"
+            "value": "Lav en tom skitsebog i ${applicationName}"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Erstelle ein leeres Daumenkino in ${applicationName}"
+            "value": "Erstelle ein leeres Skizzenbuch in ${applicationName}"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ξεκίνα ένα λευκό flipbook στο ${applicationName}"
+            "value": "Ξεκίνα ένα λευκό μπλοκ ζωγραφικής στο ${applicationName}"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start a blank flipbook in ${applicationName}"
+            "value": "Start a blank sketchbook in ${applicationName}"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start a blank flipbook in ${applicationName}"
+            "value": "Start a blank sketchbook in ${applicationName}"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Empieza un libro animado en blanco en ${applicationName}"
+            "value": "Empieza un cuaderno en blanco en ${applicationName}"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aloita tyhjä peukalokino sovelluksessa ${applicationName}"
+            "value": "Aloita tyhjä luonnoskirja sovelluksessa ${applicationName}"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crée un folioscope vierge dans ${applicationName}"
+            "value": "Crée un carnet vierge dans ${applicationName}"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buat flipbook baru di ${applicationName}"
+            "value": "Buat buku sketsa baru di ${applicationName}"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea un flipbook vuoto su ${applicationName}"
+            "value": "Crea un album da disegno vuoto su ${applicationName}"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "${applicationName}で新しいパラパラ漫画をかきたい"
+            "value": "${applicationName}で新しいスケッチブックにかきたい"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "${applicationName}에서 빈 종이 플립북 열어 줘"
+            "value": "${applicationName}에서 빈 종이 스케치북 열어 줘"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lag en tom flipbook i ${applicationName}"
+            "value": "Lag en tom skissebok i ${applicationName}"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maak een leeg flipboek in ${applicationName}"
+            "value": "Maak een leeg schetsboek in ${applicationName}"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utwórz nowy flipbook w ${applicationName}"
+            "value": "Utwórz nowy szkicownik w ${applicationName}"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crie um flipbook em branco no ${applicationName}"
+            "value": "Crie um caderno em branco no ${applicationName}"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создай новый флипбук в ${applicationName}"
+            "value": "Создай новый альбом для рисования в ${applicationName}"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skapa en tom flipbook i ${applicationName}"
+            "value": "Skapa ett tomt skissblock i ${applicationName}"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เริ่มฟลิปบุ๊กเล่มใหม่ใน ${applicationName}"
+            "value": "เริ่มสมุดวาดเขียนเล่มใหม่ใน ${applicationName}"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "${applicationName} uygulamasında boş bir flipbook aç"
+            "value": "${applicationName} uygulamasında boş bir eskiz defteri aç"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tạo flipbook mới trong ${applicationName}"
+            "value": "Tạo sổ vẽ mới trong ${applicationName}"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "用${applicationName}做一本新翻页书"
+            "value": "用${applicationName}打开一本新画本"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "用${applicationName}做一本新的翻頁書"
+            "value": "用${applicationName}打開一本新畫本"
           }
         }
       }
