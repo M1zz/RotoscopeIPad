@@ -1,23 +1,26 @@
 #!/usr/bin/env python3
 """Generates the bundled "따라 그리기" guide presets.
 
-Each preset is a folder of 20 transparent PNGs (1600x1200) with soft
-blue-gray outlines — like the non-photo-blue guides animators trace over.
-A kid traces every page with the brush; on playback the guides are hidden,
-so only the child's drawing animates (rotoscoping!).
+Each preset is a folder of 20 transparent PNGs (1600x1200): a big, friendly
+character in the paper-cut style of 조물조물 (round shapes, two tones, navy
+eyes, pink cheeks). The rule a kid can see without words:
 
-How the drawings are made
-  * Every character is built from smooth closed curves (Catmull-Rom splines
-    through a few control points), so outlines are round and friendly.
-  * Shapes are drawn back-to-front and each one first erases what is under
-    it, like cut paper — a head in front of a body hides the body's line.
-  * Everything is drawn at 3x and downsampled for soft, even lines.
+  * what has an ink outline is what you trace,
+  * what has none (sun, hills, clouds, waves) is only the scenery.
+
+The home card shows the picture in full color; the page shows it faded
+(`GuidePreset.pageOpacity`) so the kid's own lines stand out. On playback
+the guides are hidden, so only the child's drawing animates.
 
 Run from the repo root:
-    python3 Tools/generate_presets.py            # all presets
-    python3 Tools/generate_presets.py 03_bird    # just one (for tweaking)
+    python3 Tools/generate_presets.py              # all presets
+    python3 Tools/generate_presets.py 03_bird_2    # just one (for tweaking)
 
-Output: RotoscopeiPad/Presets/<NN_name>/frame_00.png … frame_19.png
+Output: RotoscopeiPad/Presets/<name>/frame_00.png … frame_19.png
+
+Presets/retired/ holds the first edition of the ten sets. Works started on
+them still open on their own guides, so never delete or redraw those; when a
+set is redrawn again, move it there and give the new one a new name.
 """
 
 import math
@@ -25,15 +28,36 @@ import os
 import shutil
 import sys
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageChops, ImageDraw
 
 W, H = 1600, 1200          # matches RotoProject.blankCanvasSize
-SS = 3                     # supersample factor for smooth lines
+SS = 2                     # supersample factor for smooth lines
 FRAMES = 20
-LINE = (146, 170, 198, 255)   # soft blue-gray guide color
 CLEAR = (0, 0, 0, 0)
-LW = 19                    # main outline width at final resolution
-DW = 13                    # detail line width (faces, patterns)
+LW = 15                    # outline width at final resolution
+DW = 10                    # detail line width (faces, patterns)
+
+INK = "4A4A68"
+EYE = "2F3A55"
+WHITE = "FFFFFF"
+CREAM = "FBF1E0"
+CHEEK = "F4A9A8"
+RED = "EC6F5B"
+ORANGE = "F79A4B"
+YELLOW = "F8CF4F"
+GREEN = "7CCB92"
+LEAF = "5DB97D"
+TEAL = "62C2AE"
+BLUE = "6DB5E6"
+PURPLE = "A98FDB"
+PINK = "F3A0B6"
+WOOD = "DDB886"
+# scenery: pale, never outlined
+SKY = "E3F1F6"
+HILL = "D3EFD8"
+GRASS = "B4E2BD"
+SUN = "FBE3A0"
+SAND = "F1E3C8"
 
 OUT_ROOT = os.path.join(os.path.dirname(__file__), "..",
                         "RotoscopeiPad", "Presets")
@@ -147,6 +171,18 @@ def cloud(cx, cy, rx, ry, bumps=7, puff=0.16, phase=0.0):
 
 # ---------------------------------------------------------------- drawing
 
+def rgba(color):
+    if isinstance(color, tuple):
+        return color
+    return tuple(int(color[i:i + 2], 16) for i in (0, 2, 4)) + (255,)
+
+
+def darker(color, k=0.13):
+    """The second tone: the same paper, a step darker and cooler."""
+    r, g, b, a = rgba(color)
+    return (round(lerp(r, 96, k)), round(lerp(g, 84, k)), round(lerp(b, 122, k)), a)
+
+
 class Pen:
     """Draws in 1600x1200 space through an optional transform `self.T`."""
 
@@ -160,33 +196,87 @@ class Pen:
             pts = self.T(pts)
         return [(x * SS, y * SS) for (x, y) in pts]
 
-    def line(self, pts, w=LW):
+    def line(self, pts, w=DW, color=INK):
+        """An ink line: something to trace."""
         p = self._px(pts)
-        self.d.line(p, fill=LINE, width=round(w * SS), joint="curve")
+        self.d.line(p, fill=rgba(color), width=round(w * SS), joint="curve")
         r = w * SS / 2
         for (x, y) in (p[0], p[-1]):
-            self.d.ellipse([x - r, y - r, x + r, y + r], fill=LINE)
+            self.d.ellipse([x - r, y - r, x + r, y + r], fill=rgba(color))
 
-    def shape(self, pts, w=LW, erase=True):
-        """Closed outline; erases whatever is underneath first."""
+    def fill(self, pts, color):
+        """A flat patch with no outline: scenery, cheeks, shine."""
+        self.d.polygon(self._px(pts), fill=rgba(color))
+
+    def shape(self, pts, color, w=LW, shade=(-10, -16), inside=()):
+        """Paper cut-out: a flat color, a darker edge along the bottom,
+        patches kept `inside` it [(points, color)], then the outline."""
         pts = list(pts)
-        if erase:
-            self.d.polygon(self._px(pts), fill=CLEAR)
-        self.line(pts + pts[:2], w)
+        px = self._px(pts)
+        x0 = max(int(min(x for x, _ in px)) - 2, 0)
+        y0 = max(int(min(y for _, y in px)) - 2, 0)
+        x1 = min(int(max(x for x, _ in px)) + 3, W * SS)
+        y1 = min(int(max(y for _, y in px)) + 3, H * SS)
+        self.d.polygon(px, fill=rgba(color))
+        if (shade or inside) and x1 > x0 and y1 > y0:
+            def mask(points):
+                m = Image.new("L", (x1 - x0, y1 - y0), 0)
+                ImageDraw.Draw(m).polygon([(x - x0, y - y0) for x, y in points], fill=255)
+                return m
+            body = mask(px)
+            for patch, c in inside:
+                self.img.paste(rgba(c), (x0, y0),
+                               ImageChops.multiply(body, mask(self._px(patch))))
+            if shade:
+                lit = mask([(x + shade[0] * SS, y + shade[1] * SS) for x, y in px])
+                edge = ImageChops.subtract(body, lit)
+                part = self.img.crop((x0, y0, x1, y1))
+                dark = Image.blend(part.convert("RGB"),
+                                   Image.new("RGB", part.size, (96, 84, 122)), 0.16)
+                self.img.paste(dark, (x0, y0), edge)
+        if w:
+            self.line(pts + pts[:2], w)
 
-    def fill(self, pts, color=LINE):
-        self.d.polygon(self._px(pts), fill=color)
+    # faces ------------------------------------------------------------
 
-    def dot(self, cx, cy, r):
-        self.fill(ellipse(cx, cy, r))
+    def eye(self, cx, cy, r=20, blink=False):
+        if blink:
+            self.line(ellipse(cx, cy + r * 0.3, r, r * 0.75, 200, 340), DW)
+            return
+        self.fill(ellipse(cx, cy, r, r * 1.18), EYE)
+        self.fill(ellipse(cx - r * 0.3, cy - r * 0.42, r * 0.36), WHITE)
 
-    def eye(self, cx, cy, rx, ry=None, look=(0.0, 0.0)):
-        """Shiny cartoon eye: solid with a little highlight."""
-        ry = ry or rx
-        self.fill(ellipse(cx, cy, rx, ry))
-        hx = cx - rx * 0.35 + look[0]
-        hy = cy - ry * 0.38 + look[1]
-        self.fill(ellipse(hx, hy, rx * 0.36, ry * 0.36), CLEAR)
+    def face(self, cx, cy, gap, r=20, blink=False, mouth=26, cheek=True, nose=None):
+        """The one face everybody shares: eyes, cheeks and a smile."""
+        for side in (-1, 1):
+            if cheek:
+                self.fill(ellipse(cx + side * gap * 1.42, cy + r * 2.0, r * 1.35, r * 0.85), CHEEK)
+            self.eye(cx + side * gap, cy, r, blink)
+        if nose:
+            self.fill(ellipse(cx, cy + r * 1.2, r * 0.8, r * 0.58), nose)
+        self.line(ellipse(cx, cy + r * 1.75, mouth, mouth * 0.75, 20, 160), DW)
+
+    # scenery ----------------------------------------------------------
+
+    def sun(self, x, y, r):
+        self.fill(ellipse(x, y, r * 1.5), "FDF3D2")
+        self.fill(ellipse(x, y, r), SUN)
+
+    def puff(self, x, y, s, color=SKY):
+        for dx, dy, r in ((-70, 8, 44), (-20, -22, 60), (45, -8, 50), (90, 14, 34)):
+            self.fill(ellipse(x + dx * s, y + dy * s, r * s), color)
+        self.fill(ellipse(x + 8 * s, y + 26 * s, 118 * s, 30 * s), color)
+
+    def meadow(self, y=960, grass=1010):
+        self.fill(ellipse(420, y + 560, 1150, 620), HILL)
+        self.fill(ellipse(1350, y + 590, 900, 600), "DDF3E0")
+        self.fill([(0, grass), (W, grass), (W, H), (0, H)], GRASS)
+        for x in (130, 330, 1260, 1480):
+            for a in (-12, 0, 12):
+                self.line([(x, grass + 70), (x + a * 1.4, grass + 70 - 34 + abs(a))], 7, "93CFA0")
+
+    def shadow(self, x, y, r, color="96CDA2"):
+        self.fill(ellipse(x, y, r, r * 0.16), color)
 
     def result(self):
         return self.img.resize((W, H), Image.LANCZOS)
@@ -199,483 +289,457 @@ def placed(dx, dy, sx=1.0, sy=1.0, deg=0.0):
     return T
 
 
+def hop(f, first, last, top):
+    """Height and speed (+1 up … -1 down) of a jump between two frames."""
+    if not first <= f <= last:
+        return 0.0, 0.0
+    u = (f - first) / (last - first)
+    return top * 4 * u * (1 - u), 1 - 2 * u
+
+
 # ---------------------------------------------------------------- presets
 
 def ball(p, t):
-    """Beach ball bouncing in place: squash on the floor, stretch in flight."""
-    ground, R, top = 1010, 150, 520
-    h = top * (1 - (2 * t - 1) ** 2)               # 0 at t=0, peak at t=.5
-    v = abs(2 * t - 1)                             # speed (1 at the floor)
+    """A smiling beach ball: squash on the floor, stretch in flight."""
+    ground, R, top = 1060, 235, 480
+    p.sun(1330, 210, 105)
+    p.puff(300, 250, 1.1)
+    p.meadow()
+    h = top * (1 - (2 * t - 1) ** 2)
+    v = abs(2 * t - 1)
     if t == 0:
-        sx, sy = 1.28, 0.74                        # squash on contact
+        sx, sy = 1.2, 0.76
     else:
-        sy = 1 + 0.14 * v ** 3                     # stretch when fast
+        sy = 1 + 0.1 * v ** 3
         sx = 1 / sy
-    # shadow on the floor shrinks as the ball rises
-    k = 1 - 0.55 * h / top
-    p.shape(ellipse(800, ground + 6, 150 * k * (1.2 if t == 0 else 1),
-                    26 * k), w=DW)
+    p.shadow(800, ground, 235 * (1 - 0.5 * h / top) * (1.15 if t == 0 else 1))
     p.T = placed(800, ground - h, sx, sy)
-    p.shape(ellipse(0, -R, R))
-    seam = ellipse(0, -R, R * 0.42, R, -90, 90)
-    p.line(seam, DW)
-    p.line(mirror(seam), DW)
-    p.shape(ellipse(0, -R * 1.62, R * 0.2, R * 0.13), w=DW)   # top cap
-    # shine
-    p.line(ellipse(0, -R, R * 0.74, R * 0.74, 200, 245), DW)
+    tilt = 10 * wave(t)
+    c = (0, -R)
+    turn = lambda pts: rotate(pts, tilt, *c)
+    side = lambda s: turn([(s * x, y) for x, y in
+                           ellipse(0, -R, R * 0.62, R, -90, 90) + [(R * 1.2, 0), (R * 1.2, -2 * R)]])
+    p.shape(ellipse(0, -R, R), CREAM, inside=[(side(-1), RED), (side(1), BLUE)])
+    for s in (-1, 1):
+        p.line(turn([(s * x, y) for x, y in ellipse(0, -R, R * 0.62, R, -90, 90)]), DW)
+    p.shape(turn(ellipse(0, -R * 1.86, R * 0.24, R * 0.12)), YELLOW, w=DW, shade=None)
+    p.T = placed(800, ground - h, sx, sy, 0)
+    q = p.T
+    p.T = lambda pts: q(turn(pts))
+    p.face(0, -R * 1.08, 58, 21, blink=(t == 0), mouth=34)
+    p.fill(ellipse(-R * 0.8, -R * 1.32, 17, 42), "F7B5A8")
     p.T = None
-    if t == 0:                                     # bump marks
-        for side in (-1, 1):
-            for dy, ln in ((-60, 70), (-10, 90)):
-                x0 = 800 + side * 230
-                p.line([(x0, ground + dy), (x0 + side * ln, ground + dy - 25)],
-                       DW)
 
 
 def bunny(p, t):
-    """Front-facing bunny hopping in place; ears lag behind the jump."""
-    ground, top = 1075, 230
-    f = t * FRAMES
-    # vertical keys: crouch → launch → air → land → settle
-    air0, air1 = 3, 17
-    if air0 <= f <= air1:
-        u = (f - air0) / (air1 - air0)
-        h = top * 4 * u * (1 - u)
-        vel = 1 - 2 * u                            # +1 up … -1 down
-    else:
-        h, vel = 0.0, 0.0
-    squash = {0: 0.82, 1: 0.84, 2: 0.92, 3: 1.10, 4: 1.06,
-              16: 1.06, 17: 0.84, 18: 0.87, 19: 0.92}.get(round(f), 1.0)
-    sy, sx = squash, 1 / squash ** 0.7
-
-    k = 1 - 0.5 * h / top
-    p.shape(ellipse(800, ground + 26, 165 * k, 18 * k), w=DW)
-    p.T = placed(800, ground - h, sx, sy)
-
-    # ears (behind head): swept down while rising, perked when falling
-    droop = 30 * vel
-    for side in (-1, 1):
-        ear = spline([(-38, 0), (-52, -110), (-30, -215), (0, -245),
-                      (30, -215), (52, -110), (38, 0)])
-        inner = spline([(-16, -30), (-24, -120), (0, -195), (24, -120),
-                        (16, -30)])
-        bend = lambda pts: [(x + (y / 245) ** 2 * side * droop * 2.2, y)
-                            for (x, y) in pts]
-        place = lambda pts: move(rotate(bend(pts), side * (10 + droop * 0.3)),
-                                 side * 62, -395)
-        p.shape(place(ear))
-        p.shape(place(inner), w=DW)
-    # body
-    p.shape(spline([(0, -240), (90, -215), (128, -120), (108, -30), (0, -6),
-                    (-108, -30), (-128, -120), (-90, -215)]))
-    p.line(ellipse(0, -100, 52, 50, 30, 150), DW)       # tummy
-    # paws hug the tummy, feet stand on the ground
-    for side in (-1, 1):
-        p.shape(ellipse(side * 82, -150, 30, 38))
-        p.shape(ellipse(side * 70, -28, 60, 28))
-        for dx in (-14, 14):
-            p.line([(side * 70 + dx, -44), (side * 70 + dx, -34)], DW * 0.8)
+    """Bunny hugging a carrot, hopping; the ears lag behind the jump."""
+    ground = 1085
+    f = round(t * FRAMES)
+    p.sun(260, 230, 105)
+    p.puff(1330, 280, 1.1)
+    p.meadow()
+    h, vel = hop(f, 3, 17, 200)
+    sy = {0: 0.88, 1: 0.86, 2: 0.94, 3: 1.05, 4: 1.04, 16: 1.04, 17: 0.88,
+          18: 0.90, 19: 0.95}.get(f, 1.0)
+    p.shadow(800, ground, 260 * (1 - 0.4 * h / 200))
+    p.T = placed(800, ground - h, 1 / sy ** 0.6, sy)
+    fur, inner = CREAM, "F5B9B6"
+    droop = 26 * vel
+    for s in (-1, 1):
+        def ear(pts):
+            bent = [(x + (y / 280) ** 2 * s * droop * 2.4, y) for x, y in pts]
+            return move(rotate(bent, s * (9 + droop * 0.25)), s * 84, -560)
+        p.shape(ear(spline([(-46, 30), (-62, -110), (-38, -235), (0, -270),
+                            (38, -235), (62, -110), (46, 30)])), fur)
+        p.fill(ear(spline([(-22, 0), (-30, -110), (0, -215), (30, -110), (22, 0)])), inner)
+    # feet, body, tummy
+    p.shape(spline([(0, -340), (118, -300), (172, -170), (150, -50), (0, -14),
+                    (-150, -50), (-172, -170), (-118, -300)]), fur,
+            inside=[(ellipse(0, -140, 104, 118), WHITE)])
+    for s in (-1, 1):
+        p.shape(ellipse(s * 104, -26, 88, 38), fur)
+    # carrot in both paws
+    for a in (-24, 0, 24):
+        p.shape(move(rotate(spline([(-15, 6), (-19, -48), (0, -84), (19, -48), (15, 6)], n=8), a),
+                     0, -232), LEAF, w=DW, shade=None)
+    p.shape(spline([(-52, -226), (0, -246), (52, -226), (34, -140), (0, -66), (-34, -140)]), ORANGE)
+    for y, a, b in ((-190, -30, -4), (-150, 2, 24)):
+        p.line([(a, y), (b, y)], DW)
+    for s in (-1, 1):
+        p.shape(rotate(ellipse(s * 80, -178, 52, 34), s * -24, s * 80, -178), fur)
     # head
-    p.shape(spline([(0, -440), (115, -425), (178, -350), (170, -270),
-                    (100, -222), (0, -212), (-100, -222), (-170, -270),
-                    (-178, -350), (-115, -425)]))
-    # face
-    blink = round(f) == 10
-    for side in (-1, 1):
-        if blink:
-            p.line(ellipse(side * 64, -325, 21, 14, 200, 340), DW)
-        else:
-            p.eye(side * 64, -327, 19, 23)
-        p.shape(ellipse(side * 118, -275, 25, 15), w=DW)     # cheeks
-    p.fill(spline([(-17, -295), (17, -295), (0, -277)]))     # nose
-    p.line(ellipse(-16, -276, 16, 15, 0, 150), DW)           # mouth "w"
-    p.line(ellipse(16, -276, 16, 15, 30, 180), DW)
+    p.shape(spline([(0, -642), (150, -606), (222, -486), (190, -360), (90, -302),
+                    (0, -294), (-90, -302), (-190, -360), (-222, -486), (-150, -606)]), fur)
+    p.face(0, -470, 90, 24, blink=(8 <= f <= 11), mouth=26, nose="EE8F94")
     p.T = None
 
 
 def bird(p, t):
-    """Round little bird flapping in place, two wingbeats per loop."""
-    flap = wave(t, 2, 0.05)       # +1 up, -1 down; never edge-on (0)
-    cx, cy = 790, 620 - 40 * flap                  # body rises on downbeat
-    p.T = placed(cx, cy, 1.2, 1.2, deg=-3 * flap)
+    """Round blue bird flapping in place, two wingbeats per loop."""
+    flap = wave(t, 2, 0.05)
+    p.sun(1360, 200, 95)
+    for x, y, s in ((250, 300, 1.2), (1330, 760, 1.35), (240, 950, 1.0)):
+        p.puff(x + 26 * wave(t), y, s)
+    p.T = placed(790, 640 - 42 * flap, 1.5, 1.5, -3 * flap)
+    up = 14 + 46 * flap
 
-    def wing(deg, hinge=(-20, -25)):
-        # rounded leaf-shaped wing pointing back from the hinge
-        w = spline([(30, -38), (-80, -62), (-190, -40), (-235, 0),
-                    (-180, 38), (-70, 52), (25, 36)])
+    def wing(deg, hinge):
+        w = spline([(46, -40), (-70, -72), (-190, -52), (-246, -4),
+                    (-176, 34), (-170, 46), (-92, 62), (30, 44)])
         return move(rotate(w, deg), *hinge)
 
-    def feathers(deg, hinge=(-20, -25)):
-        return [move(rotate(f, deg), *hinge) for f in
-                (bezier((-95, -15), (-140, -8), (-175, 2)),
-                 bezier((-80, 18), (-120, 24), (-150, 26)))]
-
-    up = 20 + 48 * flap                            # 68° up … -28° down
-    # far wing pokes over the back on the upstroke
-    if flap > 0.3:
-        p.shape(wing(up + 16, (-60, -70)))
-    # tail feathers
-    for ang in (-24, -2, 20):
-        feather = spline([(0, -32), (90, -42), (165, 0), (90, 42), (0, 32)])
-        p.shape(move(rotate(feather, 180 + ang), -150, 20))
-    # beak
-    p.shape(spline([(150, -95), (235, -62), (150, -30)], n=8))
-    # body: chubby rounded teardrop, head on top front
-    p.shape(spline([(165, -60), (140, -150), (40, -195), (-80, -165),
-                    (-175, -60), (-185, 40), (-110, 125), (20, 145),
-                    (130, 95), (175, 20)]))
-    # belly line + head tuft
-    p.line(spline([(125, 55), (55, 100), (-35, 108)], closed=False), DW)
-    p.line(spline([(20, -190), (5, -245), (40, -270)], closed=False), DW)
-    p.line(spline([(45, -186), (55, -230), (95, -240)], closed=False), DW)
-    # face
-    p.eye(85, -85, 22, 25)
-    p.shape(ellipse(102, -22, 26, 15), w=DW)
-    # near wing
-    p.shape(wing(up))
-    for f in feathers(up):
-        p.line(f, DW)
+    if flap > 0.1:
+        p.shape(wing(up + 16, (-50, -70)), "4F9BD2")
+    for a in (-22, 4):
+        p.shape(move(rotate(spline([(0, -30), (95, -40), (150, 0), (95, 40), (0, 30)]),
+                            180 + a), -150, 26), "4F9BD2")
+    # tuft
+    for a in (-20, 16):
+        p.shape(move(rotate(spline([(-16, 10), (-20, -44), (0, -78), (20, -44), (16, 10)], n=8), a),
+                     50, -186), BLUE, w=DW, shade=None)
+    # feet tucked under
+    for x in (-20, 48):
+        p.line([(x, 138), (x - 14, 176)], LW, ORANGE)
+    body = spline([(178, -56), (142, -156), (40, -200), (-80, -166), (-176, -60),
+                   (-186, 46), (-104, 132), (22, 152), (136, 98), (182, 18)])
+    p.shape(body, BLUE, inside=[(ellipse(86, 92, 140, 104), CREAM)])
+    p.shape(spline([(150, -78), (214, -58), (236, -36), (206, -20), (150, -16)], n=8), YELLOW)
+    p.fill(ellipse(76, -20, 30, 18), CHEEK)
+    p.eye(104, -74, 21, blink=round(t * FRAMES) in (9, 10))
+    w = wing(up, (-16, -8))
+    p.shape(w, "8CC8EF")
+    for q in (bezier((-100, -22), (-140, -20), (-178, -10)), bezier((-90, 14), (-120, 18), (-150, 18))):
+        p.line(move(rotate(q, up), -16, -8), DW)
     p.T = None
 
 
 def fish(p, t):
-    """Chubby fish swimming in place; tail wags, bubbles rise."""
+    """Clownfish swimming in place; tail wags, bubbles rise."""
     wag = wave(t, 2)
-    cx, cy = 760, 600 + 30 * wave(t, 1)
-    p.T = placed(cx, cy, deg=4 * wave(t, 1, 0.25))
-    # tail (behind body), hinged where it meets the body
-    tail = spline([(-150, -40), (-270, -165), (-345, -150), (-300, 0),
-                   (-345, 150), (-270, 165), (-150, 40)])
-    tail = rotate(scale(tail, 1 - 0.12 * abs(wag), 1, -170, 0), 18 * wag,
-                  -170, 0)
-    p.shape(tail)
-    p.line(rotate([(-205, -40), (-275, -110)], 18 * wag, -170, 0), DW)
-    p.line(rotate([(-205, 40), (-275, 110)], 18 * wag, -170, 0), DW)
-    # top and bottom fins
-    p.shape(spline([(-110, -110), (-60, -215), (40, -235), (90, -200),
-                    (80, -120)]))
-    p.shape(spline([(-60, 110), (-20, 185), (50, 175), (60, 110)]))
-    # body
-    p.shape(spline([(250, 10), (210, -110), (60, -165), (-110, -135),
-                    (-200, -50), (-205, 40), (-120, 135), (60, 165),
-                    (210, 115)]))
-    # gill + face
-    p.line(spline([(70, -130), (100, -20), (70, 115)], closed=False), DW)
-    p.shape(ellipse(160, -45, 40))
-    p.eye(170, -45, 22)
-    p.line(ellipse(225, 45, 26, 22, 80, 200), DW)
+    # water, sand, weeds
+    p.fill([(0, 0), (W, 0), (W, H), (0, H)], "E6F5FA")
+    p.fill(ellipse(500, 1330, 1000, 260), SAND)
+    p.fill(ellipse(1400, 1330, 620, 210), "F6ECD8")
+    for x, ht, c in ((170, 420, "C2E8CF"), (250, 290, "D3EFD8"), (1450, 360, "C2E8CF"), (1370, 230, "D3EFD8")):
+        mid = [(x + 9 * k * wave(t, 1, x / 1600 - k * 0.12), 1150 - ht * k / 5) for k in range(6)]
+        p.fill(tube(spline(mid, closed=False, n=8), 46, 20), c)
+    p.T = placed(740, 600 + 30 * wave(t), 1.45, 1.45, 4 * wave(t, 1, 0.25))
+    tail = spline([(-160, -34), (-262, -150), (-338, -138), (-306, 0),
+                   (-338, 138), (-262, 150), (-160, 34)])
+    p.shape(rotate(scale(tail, 1 - 0.14 * abs(wag), 1, -170, 0), 16 * wag, -170, 0), "F7B04B")
+    for y in (-1, 1):
+        p.line(rotate([(-226, y * 38), (-282, y * 88)], 16 * wag, -170, 0), DW)
+    p.shape(spline([(-116, -110), (-70, -206), (20, -232), (92, -196), (96, -116)]), "F7B04B")
+    p.shape(spline([(-60, 118), (-34, 190), (40, 186), (56, 122)]), "F7B04B")
+    body = spline([(252, 6), (214, -112), (70, -166), (-100, -136), (-198, -46),
+                   (-198, 46), (-100, 136), (70, 166), (214, 118)])
+    band = lambda x, w: spline([(x - w, -190), (x + w, -190), (x + w + 24, 0), (x + w, 190),
+                                (x - w, 190), (x - w + 24, 0)])
+    p.shape(body, ORANGE, inside=[(band(56, 34), WHITE), (band(-104, 26), WHITE)])
+    for x, w, k in ((56, 34, 151), (-104, 26, 120)):
+        for s in (-1, 1):
+            top = k + (6 if (s > 0) == (x > 0) else -8) * (1 if x > 0 else -1.6)
+            p.line(spline([(x + s * w, -top), (x + s * w + 22, 0), (x + s * w, top)], closed=False), DW)
+    fin = rotate(spline([(-10, -24), (-78, -20), (-112, 22), (-70, 54), (-8, 30)]), 12 * wag)
+    p.shape(move(fin, 34, 44), "F7B04B")
+    p.fill(ellipse(168, 34, 28, 17), CHEEK)
+    p.eye(172, -34, 25, blink=round(t * FRAMES) in (14, 15))
+    p.line(ellipse(222, 26, 24, 20, 60, 170), DW)
     p.T = None
-    # bubbles drift upward and loop
-    for k, (bx0, r) in enumerate(((1170, 22), (1110, 32), (1200, 44))):
+    for k, (bx, r) in enumerate(((1290, 30), (1210, 44), (1360, 58))):
         ph = (t + k / 3) % 1.0
-        bx = bx0 + 30 * wave(ph, 1, k * 0.3)
-        by = 700 - 540 * ph
-        p.shape(ellipse(bx, by, r), w=DW)
-        p.line(ellipse(bx, by, r * 0.55, r * 0.55, 200, 250), DW * 0.8)
+        x, y = bx + 26 * wave(ph, 1, k * 0.3), 860 - 720 * ph
+        p.shape(ellipse(x, y, r), "CDEBF7", w=DW, shade=None)
+        p.fill(ellipse(x - r * 0.35, y - r * 0.35, r * 0.24), WHITE)
 
 
 def flower(p, t):
-    """A sprout grows, the bud opens into a smiling flower, then it sways."""
-    ground = 1040
-    grow = ease(t / 0.45)                          # stem
-    bloom = ease((t - 0.40) / 0.30)                # petals
-    sway = 6 * math.sin(2 * math.pi * max(0.0, t - 0.7) / 0.3) * ease(
-        (t - 0.7) / 0.1)
-    # soil mound and grass
-    p.line(spline([(430, ground + 10), (600, ground - 18), (800, ground - 26),
-                   (1000, ground - 18), (1170, ground + 10)], closed=False))
-    for gx in (520, 1080):
-        for dx, ht in ((-22, 50), (0, 72), (22, 50)):
-            p.line([(gx, ground - 10), (gx + dx * 1.8, ground - 10 - ht)], DW)
-
-    root = (800, ground - 24)
-    height = 120 + 500 * grow
-    top = (800 + sway * 6, root[1] - height)
-    stem = spline([root, (800 - 40 * grow, root[1] - height * 0.5), top],
-                  closed=False, n=20)
-    p.line(stem, LW)
-
-    # leaves unfold along the stem
-    for side, at, delay in ((-1, 0.38, 0.0), (1, 0.55, 0.15)):
+    """In a pot, a sprout grows and opens into a smiling sunflower."""
+    # in full bloom by the middle frame, which is the picture on the home card
+    grow = ease(t / 0.32)
+    bloom = ease((t - 0.28) / 0.22)
+    late = max(0.0, t - 0.5) / 0.5
+    sway = 7 * math.sin(2 * math.pi * late) * ease(late * 3)
+    p.sun(270, 220, 105)
+    p.puff(1330, 260, 1.1)
+    p.fill(ellipse(800, 1190, 1150, 200), HILL)
+    p.shadow(800, 1118, 270, "B4E2BD")
+    root = (800, 860)
+    height = 110 + 400 * grow
+    top = (800 + sway * 5, root[1] - height)
+    stem = spline([root, (800 - 26 * grow, root[1] - height * 0.5), top], closed=False, n=20)
+    p.shape(tube(stem, 34, 26), LEAF, shade=None)
+    for side, at, delay in ((-1, 0.30, 0.0), (1, 0.46, 0.15)):
         g = ease((grow - 0.25 - delay) / 0.4)
         if g <= 0:
             continue
-        g = 0.35 + 0.65 * g
-        sx_, sy_ = stem[int(at * (len(stem) - 1))]
-        leaf = spline([(0, 0), (70, -45), (170, -40), (110, 10)], n=10)
-        leaf = rotate(scale(leaf, g * side, g), side * -15 + sway * 0.5)
-        p.shape(move(leaf, sx_, sy_))
-        p.line(move(rotate(scale([(15, -6), (120, -26)], g * side, g),
-                           side * -15 + sway * 0.5), sx_, sy_), DW)
-
+        g = 0.4 + 0.75 * g
+        x, y = stem[int(at * (len(stem) - 1))]
+        place = lambda pts: move(rotate(scale(pts, g * side, g), side * -14 + sway * 0.5), x, y)
+        p.shape(place(spline([(0, 0), (70, -58), (170, -62), (206, -40), (150, 14), (60, 24)], n=10)), GREEN)
+        p.line(place([(34, -8), (150, -34)]), DW)
+    # pot
+    p.shape([(630, 880), (970, 880), (925, 1105), (905, 1120), (695, 1120), (675, 1105)], RED,
+            inside=[([(600, 960), (1000, 960), (1000, 1010), (600, 1010)], "F6A08E")])
+    p.shape(spline([(606, 838), (800, 832), (994, 838), (1000, 866), (994, 894), (800, 900),
+                    (606, 894), (600, 866)], n=8), RED)
     hx, hy = top
-    tilt = sway
     if bloom <= 0:
-        # seedling bud: a closed teardrop
-        bud = scale(spline([(0, 10), (40, -20), (0, -95), (-40, -20)]),
-                    0.4 + 0.6 * grow)
-        p.shape(move(bud, hx, hy))
+        k = 0.7 + 0.6 * grow
+        bud = lambda pts: move(scale(pts, k), hx, hy)
+        p.shape(bud(spline([(0, 20), (52, -20), (34, -84), (0, -120), (-34, -84), (-52, -20)])), YELLOW)
+        p.shape(bud(spline([(0, 24), (56, -10), (48, -48), (22, -26), (0, -50), (-22, -26), (-48, -48),
+                            (-56, -10)], n=8)), GREEN, w=DW, shade=None)
         return
-    # petals open out from the bud
-    n = 8
-    pr = lerp(40, 118, bloom)
-    for i in range(n):
-        a = i * 360 / n + 22.5 * (1 - bloom) + tilt
-        petal = spline([(0, -40), (pr * 0.9, -55), (pr + 70, 0),
-                        (pr * 0.9, 55), (0, 40)])
-        petal = scale(petal, lerp(0.45, 1, bloom))
-        p.shape(move(rotate(petal, a), hx, hy))
-    # face in the middle
-    r = lerp(55, 92, bloom)
-    p.shape(ellipse(hx, hy, r))
-    if bloom > 0.5:
-        p.T = placed(hx, hy, deg=tilt)
-        for side in (-1, 1):
-            p.line(ellipse(side * 30, -10, 15, 12, 200, 340), DW)  # ^ ^
-            p.shape(ellipse(side * 52, 22, 13, 8), w=DW * 0.8)
-        p.line(ellipse(0, 18, 22, 18, 20, 160), DW)
+    n = 10
+    reach = lerp(70, 205, bloom)
+    for ring in (0, 1):
+        for i in range(ring, n, 2):
+            petal = spline([(0, -40), (reach * 0.62, -58), (reach, -26), (reach * 1.05, 0),
+                            (reach, 26), (reach * 0.62, 58), (0, 40)])
+            p.shape(move(rotate(petal, i * 360 / n - 90 + tilt_of(sway)), hx, hy),
+                    YELLOW if ring else "F6BC45", shade=(-5, -8))
+    r = lerp(56, 116, bloom)
+    p.shape(ellipse(hx, hy, r), "C98B57")
+    if bloom > 0.4:
+        p.T = placed(hx, hy, r / 116, r / 116, tilt_of(sway))
+        p.face(0, -20, 42, 17, mouth=26, blink=t > 0.9)
         p.T = None
 
 
-def butterfly(p, t):
-    """Butterfly fluttering along a gentle figure-eight."""
-    cx = 800 + 230 * wave(t, 1)
-    cy = 560 + 90 * wave(t, 2)
-    flap = 0.5 + 0.5 * math.cos(2 * math.pi * t * 3)   # 3 beats per loop
-    open_ = lerp(0.38, 1.0, flap)
-    p.T = placed(cx, cy, deg=8 * wave(t, 1, 0.25))
+def tilt_of(sway):
+    return sway * 1.4
 
-    upper = spline([(14, -30), (50, -150), (170, -225), (290, -200),
-                    (295, -110), (205, -25), (40, 10)])
-    lower = spline([(16, 0), (150, 15), (230, 95), (195, 190),
-                    (90, 200), (25, 90)])
-    for side in (-1, 1):
-        def w(pts):
-            return [(side * x * open_, y) for (x, y) in pts]
-        p.shape(w(lower))
-        p.shape(w(ellipse(120, 110, 34, 30)), w=DW)
-        p.shape(w(upper))
-        p.shape(w(ellipse(180, -125, 50, 44)), w=DW)
-    # body, head, antennae
-    p.shape(tube(spline([(0, -60), (0, 40), (0, 150)], closed=False, n=8),
-                 54, 34))
-    for y in (10, 60):
-        p.line([(-18, y), (18, y)], DW)
-    for side in (-1, 1):
-        ant = spline([(side * 14, -110), (side * 40, -190), (side * 95, -235)],
-                     closed=False)
-        p.line(ant, DW)
-        p.shape(ellipse(side * 100, -238, 15), w=DW)
-    p.shape(ellipse(0, -100, 52, 48))
-    for side in (-1, 1):
-        p.eye(side * 20, -106, 10, 12)
-    p.line(ellipse(0, -90, 16, 12, 20, 160), DW)
+
+def butterfly(p, t):
+    """Butterfly fluttering along a gentle figure-eight over flowers."""
+    p.sun(1360, 200, 95)
+    p.puff(260, 240, 1.1)
+    p.meadow(1010, 1070)
+    for x, c in ((210, "F9D3DC"), (470, "FBE9B8"), (1180, "DDD2F2"), (1410, "F9D3DC")):
+        p.line([(x, 1120), (x, 1050)], 9, "93CFA0")
+        for k in range(5):
+            a = math.radians(k * 72 - 90)
+            p.fill(ellipse(x + 24 * math.cos(a), 1030 + 24 * math.sin(a), 19), c)
+        p.fill(ellipse(x, 1030, 14), WHITE)
+    cx, cy = 800 + 150 * wave(t), 560 + 60 * wave(t, 2)
+    open_ = lerp(0.42, 1.0, 0.5 + 0.5 * math.cos(2 * math.pi * t * 2))
+    p.T = placed(cx, cy, 1.55, 1.55, 7 * wave(t, 1, 0.25))
+    upper = spline([(10, -34), (52, -150), (160, -214), (268, -196), (290, -110), (210, -22), (40, 12)])
+    lower = spline([(12, 0), (140, 8), (222, 74), (206, 168), (112, 196), (34, 100)])
+    for s in (-1, 1):
+        w = lambda pts: [(s * x * open_, y) for x, y in pts]
+        p.shape(w(lower), PINK, inside=[(w(ellipse(136, 104, 44, 42)), "FBD3DC")])
+        p.shape(w(upper), PURPLE, inside=[(w(ellipse(188, -118, 58, 54)), YELLOW)])
+        p.line(w(ellipse(188, -118, 58, 54)), DW)
+        p.line(w(ellipse(136, 104, 44, 42)), DW)
+    for s in (-1, 1):
+        p.line(spline([(s * 14, -118), (s * 34, -190), (s * 82, -216)], closed=False), DW)
+        p.shape(ellipse(s * 88, -218, 15), YELLOW, w=DW, shade=None)
+    body = tube(spline([(0, -50), (0, 50), (0, 150)], closed=False, n=8), 62, 40)
+    p.shape(body, YELLOW, inside=[([(-60, y), (60, y), (60, y + 28), (-60, y + 28)], "F2B24A")
+                                  for y in (12, 66, 120)])
+    p.shape(ellipse(0, -84, 64, 60), CREAM)
+    p.face(0, -92, 25, 11, mouth=14, blink=round(t * FRAMES) in (6, 7))
     p.T = None
 
 
-def car(p, t):
-    """Round little car driving along; wheels roll, road slides past."""
-    ground = 1000
-    R = 92
-    roll = 2 * math.pi * R                         # one wheel turn per loop
-    # road edge + sliding dashes (one dash period = half a wheel turn)
-    p.line([(140, ground), (1460, ground)])
-    period = roll / 2
-    x = 140 - (t * roll) % period
-    while x < 1460:
-        a, b = max(x, 160), min(x + period * 0.5, 1440)
-        if b > a + 20:
-            p.line([(a, ground + 70), (b, ground + 70)], DW)
-        x += period
-    # speed lines + puff behind
-    for y, ln, ph in ((640, 120, 0.0), (720, 170, 0.33), (800, 110, 0.66)):
-        sh = 40 * wave(t, 2, ph)
-        p.line([(300 + sh, y), (300 + sh + ln, y)], DW)
-    ph = (t * 2) % 1.0
-    p.shape(cloud(390 - 110 * ph, 905 - 30 * ph, 34 + 30 * ph, 26 + 22 * ph,
-                  bumps=5, puff=0.22), w=DW)
+def bear_head(p, x, y, k, blink=False, fur="C99A6B"):
+    """조물조물's bear, as a driver or an astronaut."""
+    at = lambda pts: move(scale(pts, k), x, y)
+    for s in (-1, 1):
+        p.shape(at(ellipse(s * 62, -66, 32)), fur, w=DW, shade=None)
+    p.shape(at(ellipse(0, 0, 100, 90)), fur, w=DW, shade=(-6, -9))
+    p.fill(at(ellipse(0, 32, 46, 34)), CREAM)
+    for s in (-1, 1):
+        p.fill(at(ellipse(s * 66, 26, 19, 12)), CHEEK)
+        if blink:
+            p.line(at(ellipse(s * 38, -6, 13, 10, 200, 340)), DW * 0.8)
+        else:
+            p.eye(x + s * 38 * k, y - 8 * k, 13 * k)
+    p.fill(at(ellipse(0, 16, 15, 11)), EYE)
+    p.line(at(ellipse(0, 32, 14, 11, 20, 160)), DW * 0.7)
 
+
+def car(p, t):
+    """A bear drives a round little car; wheels roll, the road slides past."""
+    ground, R = 1010, 118
+    roll = 2 * math.pi * R
+    f = round(t * FRAMES)
+    p.sun(1350, 190, 95)
+    p.puff(280, 210, 1.1)
+    p.fill(ellipse(420, 1370, 1150, 520), HILL)
+    p.fill(ellipse(1350, 1390, 900, 500), "DDF3E0")
+    # trees slide by behind (one full page width per loop)
+    for k, x0 in enumerate((180, 1000)):
+        x = (x0 - t * 1800) % 1800 - 100
+        p.fill([(x - 14, 780), (x + 14, 780), (x + 14, 960), (x - 14, 960)], "E8D5B5")
+        p.fill(ellipse(x, 720, 88, 104), "BFE6C8" if k else "C9EBD0")
+    p.fill([(0, ground - 60), (W, ground - 60), (W, H), (0, H)], "E4E2EC")
+    x = -(t * roll) % (roll / 2) - roll / 2
+    while x < W:
+        p.fill(tube([(x, 1100), (x + 170, 1100)], 24), WHITE)
+        x += roll / 2
+    p.shadow(800, ground + 6, 560, "CFCBDD")
+    # exhaust
+    ph = (t * 2) % 1.0
+    p.shape(cloud(190 - 60 * ph, 890 - 40 * ph, 34 + 26 * ph, 28 + 20 * ph, bumps=5, puff=0.2), WHITE, w=DW,
+            shade=None)
     bob = 7 * wave(t, 4)
-    p.T = placed(820, ground - R + bob, deg=-1.2 * wave(t, 4, 0.25))
-    # body: rounded bubble car, wheel centers at (±230, 0)
-    p.shape(spline([(390, -20), (395, -95), (330, -150), (180, -175),
-                    (100, -300), (-60, -330), (-230, -300), (-330, -170),
-                    (-385, -90), (-375, -15), (-300, 20), (300, 20)], n=16))
-    # windows
-    p.shape(spline([(-20, -305), (85, -285), (150, -180), (-20, -180)], n=10),
-            w=DW)
-    p.shape(spline([(-60, -305), (-60, -180), (-275, -180), (-210, -280)],
-                   n=10), w=DW)
-    # door + handle, lights, bumper
-    p.line([(-40, -165), (-40, -10)], DW)
-    p.line([(10, -130), (55, -130)], DW)
-    p.shape(ellipse(330, -95, 28, 24), w=DW)
-    p.shape(spline([(-385, -125), (-355, -125), (-355, -85), (-385, -85)],
-                   n=6), w=DW)
-    p.T = placed(820, ground - R)
-    # wheels with rolling hubs
-    spin = 360 * t
-    for wx in (-230, 230):
-        p.shape(ellipse(wx, 0, R))
-        p.shape(ellipse(wx, 0, 46), w=DW)
+    p.T = placed(800, ground - R + bob, 1.32, 1.32, -1.0 * wave(t, 4, 0.25))
+    # cabin, then the driver, then the shell in front
+    roof = spline([(-262, -140), (-222, -290), (-120, -358), (60, -358), (152, -290), (206, -140)], n=12)
+    p.shape(roof, "F28D7A")
+    glass = spline([(-216, -146), (-188, -268), (-108, -318), (44, -318), (118, -268), (160, -146)], n=12)
+    p.shape(glass, "DDF1FA", w=DW, shade=None)
+    bear_head(p, 14, -214, 0.80, blink=f in (12, 13))
+    p.line([(-104, -310), (-104, -140)], LW)
+    p.shape(spline([(-392, -96), (-372, -146), (-200, -160), (160, -160), (330, -138), (396, -84),
+                    (400, -10), (370, 26), (0, 30), (-370, 26), (-398, -20)], n=12), RED,
+            inside=[([(-500, -52), (500, -52), (500, -18), (-500, -18)], CREAM)])
+    p.line([(-104, -152), (-104, 18)], DW)
+    p.line([(-62, -104), (-18, -104)], LW)
+    p.shape(ellipse(348, -78, 32, 30), YELLOW, w=DW, shade=None)
+    p.T = placed(800, ground - R)
+    for wx in (-292, 292):
+        p.shape(ellipse(wx, 0, R), "6B6B8A")
+        p.shape(ellipse(wx, 0, 62), CREAM, w=DW, shade=None)
         for k in range(3):
-            a = math.radians(spin + k * 120)
-            p.dot(wx + 24 * math.cos(a), 24 * math.sin(a), 9)
+            a = math.radians(360 * t + k * 120)
+            p.line([(wx, 0), (wx + 40 * math.cos(a), 40 * math.sin(a))], DW)
     p.T = None
 
 
 def rocket(p, t):
-    """Rocket rumbles on the pad, then blasts off into the stars."""
-    pad = 990
+    """The bear's rocket rumbles on the pad, then blasts off to the moon."""
+    f = round(t * FRAMES)
+    pad = 940
     rumble = 1 - ease((t - 0.25) / 0.1)
-    lift = ease((t - 0.25) / 0.75) ** 1.4 * 380
-    shake = 6 * rumble * (1 if round(t * FRAMES) % 2 else -1)
-    # stars twinkle above
-    for i, (sx_, sy_, r) in enumerate(((330, 220, 26), (1250, 170, 30),
-                                       (1340, 520, 20), (240, 560, 20),
-                                       (1080, 90, 16))):
+    lift = ease((t - 0.25) / 0.75) ** 1.4 * 190
+    shake = 6 * rumble * (1 if f % 2 else -1)
+    p.fill([(0, 0), (W, 0), (W, H), (0, H)], "E9E6F7")
+    p.fill(ellipse(1310, 250, 130), SUN)
+    for x, y, r in ((1270, 220, 26), (1350, 290, 34), (1330, 190, 16)):
+        p.fill(ellipse(x, y, r), "F5D78A")
+    p.fill(ellipse(250, 330, 84), "F9D3DC")
+    p.fill(rotate(ellipse(250, 330, 140, 22), -18, 250, 330), "D9C9F0")
+    for i, (x, y, r) in enumerate(((470, 150, 26), (1110, 120, 22), (180, 640, 24), (1430, 640, 28), (330, 830, 18))):
         k = r * (0.75 + 0.25 * wave(t, 2, i * 0.37))
-        star = []
-        for j in range(8):
-            rr = k if j % 2 == 0 else k * 0.35
-            a = math.radians(j * 45 - 90)
-            star.append((sx_ + rr * math.cos(a), sy_ + rr * math.sin(a)))
-        p.shape(spline(star, n=4), w=DW)
-    # launch pad
-    p.line([(560, pad), (1040, pad)])
-
-    p.T = placed(800 + shake, pad - 220 - lift)
-    # flame grows with lift; three tongues flicker
+        p.fill([(x + (k if j % 2 == 0 else k * 0.36) * math.cos(math.radians(j * 45 - 90)),
+                 y + (k if j % 2 == 0 else k * 0.36) * math.sin(math.radians(j * 45 - 90))) for j in range(8)],
+               "F7D67A")
+    p.fill(ellipse(800, 1290, 1150, 390), "D6D0EC")
+    p.T = placed(800 + shake, pad - 206 - lift)
     fl = ease((t - 0.05) / 0.3) * (1 + 0.1 * wave(t, 5))
     if fl > 0.05:
-        def grow(pts):
-            return [(x, 205 + (y - 205) * fl) for (x, y) in pts]
-        p.shape(grow(spline([(-55, 200), (-62, 270), (-40, 370), (-18, 350),
-                             (0, 450), (18, 350), (40, 370), (62, 270),
-                             (55, 200)], n=8)))
-        p.shape(grow(spline([(-26, 205), (-22, 270), (0, 340), (22, 270),
-                             (26, 205)], n=8)), w=DW)
-    # fins (behind body)
-    for side in (-1, 1):
-        p.shape([(side * x, y) for (x, y) in
-                 spline([(70, 30), (170, 120), (190, 210), (150, 205),
-                         (80, 160)], n=10)])
-    # nozzle
-    p.shape(spline([(-60, 175), (60, 175), (75, 215), (-75, 215)], n=4))
-    # body
-    p.shape(spline([(0, -330), (75, -250), (112, -90), (108, 80),
-                    (80, 185), (-80, 185), (-108, 80), (-112, -90),
-                    (-75, -250)], n=16))
-    p.line(spline([(-82, -205), (0, -185), (82, -205)], closed=False), DW)
-    p.shape(ellipse(0, -40, 58))
-    p.shape(ellipse(0, -40, 38), w=DW)
-    p.line(ellipse(0, -40, 26, 26, 200, 250), DW * 0.8)
-    p.shape(tube([(0, 90), (0, 205)], 34))          # center fin
+        g = lambda pts: [(x, 196 + (y - 196) * fl) for x, y in pts]
+        p.shape(g(spline([(-62, 190), (-78, 262), (-46, 334), (-22, 320), (0, 400), (22, 320), (46, 334),
+                          (78, 262), (62, 190)], n=8)), ORANGE, shade=None)
+        p.fill(g(spline([(-32, 196), (-34, 250), (0, 326), (34, 250), (32, 196)], n=8)), YELLOW)
+    for s in (-1, 1):
+        p.shape([(s * x, y) for x, y in
+                 spline([(100, 0), (196, 84), (232, 196), (190, 204), (100, 150)], n=10)], BLUE)
+    p.shape(spline([(-72, 166), (72, 166), (88, 206), (-88, 206)], n=4), "8D8BA8")
+    body = spline([(0, -420), (92, -330), (150, -160), (150, 40), (104, 180), (-104, 180), (-150, 40),
+                   (-150, -160), (-92, -330)], n=16)
+    p.shape(body, WHITE, inside=[([(-200, -460), (200, -460), (200, -262), (-200, -262)], RED),
+                                 ([(-200, 96), (200, 96), (200, 134), (-200, 134)], RED)])
+    p.line(spline([(-118, -262), (0, -256), (118, -262)], closed=False), DW)
+    p.shape(ellipse(0, -96, 118), YELLOW)
+    p.shape(ellipse(0, -96, 94), "DDF1FA", w=DW, shade=None)
+    bear_head(p, 0, -84, 0.74, blink=f in (4, 5))
     p.T = None
-    # smoke clouds billow out at liftoff, then drift away
+    # smoke billows at liftoff, then thins away
     k = ease(t / 0.45)
-    fade = t < 0.8
-    if fade:
-        for side in (-1, 1):
-            for i, (ox, r) in enumerate(((130, 70), (270, 55))):
-                x = 800 + side * (ox + 140 * k)
-                y = pad - 40 - 30 * k - 25 * i
-                rr = r * (0.4 + 0.8 * k) * (1 - ease((t - 0.6) / 0.2) * 0.6)
-                p.shape(cloud(x, y, rr * 1.25, rr, bumps=6, puff=0.18,
-                              phase=i + side), w=DW)
+    if 0.05 < t < 0.85:
+        for s in (-1, 1):
+            for i, (ox, r) in enumerate(((120, 92), (290, 72))):
+                rr = r * (0.4 + 0.8 * k) * (1 - ease((t - 0.6) / 0.25) * 0.6)
+                p.shape(cloud(800 + s * (ox + 110 * k), pad + 30 - 24 * i, rr * 1.25, rr, bumps=6, puff=0.18,
+                              phase=i + s), WHITE, w=DW)
 
 
 def frog(p, t):
-    """Front-facing frog: crouch, leap with legs out, land."""
-    ground = 1060
-    f = t * FRAMES
-    air0, air1 = 4, 16
-    if air0 <= f <= air1:
-        u = (f - air0) / (air1 - air0)
-        h = 300 * 4 * u * (1 - u)
-        reach = ease(min(u / 0.3, (1 - u) / 0.3, 1.0))   # legs out mid-air
-    else:
-        h, reach = 0.0, 0.0
-    squash = {0: 0.84, 1: 0.80, 2: 0.82, 3: 0.92, 4: 1.08, 5: 1.05,
-              15: 1.04, 16: 0.86, 17: 0.80, 18: 0.84, 19: 0.86}.get(
-                  round(f), 1.0)
-    sy, sx = squash, 1 / squash ** 0.6
-
-    k = 1 - 0.5 * h / 300
-    p.shape(ellipse(800, ground + 34, 230 * k, 18 * k), w=DW)
-    p.T = placed(800, ground - h, sx, sy)
-    # back legs: folded bumps on the ground, stretched down in the air
-    for side in (-1, 1):
-        hip = (side * 120, -110)
-        knee = (side * lerp(225, 175, reach), lerp(-80, -30, reach))
-        foot = (side * lerp(205, 150, reach), lerp(-26, 70, reach))
-        p.shape(tube(spline([hip, knee, foot], closed=False, n=8), 90, 60))
-        for dx in (-36, 0, 36):
-            p.shape(ellipse(foot[0] + side * dx, foot[1] + 12, 17, 13), w=DW)
-        p.shape(ellipse(foot[0], foot[1], 46, 22))
-    # eye bumps behind the head
-    for side in (-1, 1):
-        p.shape(ellipse(side * 105, -325, 66))
-    # body + head as one plump bean
-    p.shape(spline([(0, -310), (150, -295), (225, -215), (200, -110),
-                    (120, -30), (0, -12), (-120, -30), (-200, -110),
-                    (-225, -215), (-150, -295)], n=16))
-    # front hands: little three-toed mittens
-    for side in (-1, 1):
-        hx = side * 88
-        for dx in (-24, 0, 24):
-            p.shape(ellipse(hx + dx, -14, 15, 12), w=DW)
-        p.shape(ellipse(hx, -30, 42, 26))
-    # face
-    for side in (-1, 1):
-        p.shape(ellipse(side * 105, -330, 40, 40), w=DW)
-        p.eye(side * 105, -328, 22)
-        p.shape(ellipse(side * 155, -200, 26, 15), w=DW)
-        p.dot(side * 18, -248, 6)
-    p.line(spline([(-110, -215), (-55, -178), (0, -170), (55, -178),
-                   (110, -215)], closed=False), DW)
+    """A frog leaps off its lily pad and lands again."""
+    f = round(t * FRAMES)
+    p.sun(1350, 200, 100)
+    p.puff(270, 240, 1.1)
+    p.fill([(0, 860), (W, 860), (W, H), (0, H)], "D5EEF7")
+    for x, y, w in ((200, 950, 150), (1360, 930, 170), (340, 1130, 190), (1280, 1120, 150)):
+        p.fill(ellipse(x, y, w, 9), WHITE)
+    for x, ht in ((120, 330), (180, 250), (1490, 300)):
+        p.line([(x, 900), (x + 8, 900 - ht)], 14, "BFE3C8")
+        p.fill(ellipse(x + 8, 900 - ht, 20, 58), "E2C9A2")
+    ground = 1010
+    h, vel = hop(f, 4, 16, 290)
+    reach = ease(min(1.0, h / 170))
+    sy = {0: 0.88, 1: 0.84, 2: 0.86, 3: 0.95, 4: 1.06, 5: 1.04, 15: 1.03, 16: 0.90, 17: 0.84, 18: 0.88,
+          19: 0.90}.get(f, 1.0)
+    dip = 12 if f in (0, 1, 2, 17, 18, 19) else 0
+    p.shape(ellipse(800, 1050 + dip, 440, 78), "8FD3A0")
+    for a in (200, 250, 290, 340):
+        p.line([(800 + 120 * math.cos(math.radians(a)), 1050 + dip + 22 * math.sin(math.radians(a))),
+                (800 + 350 * math.cos(math.radians(a)), 1050 + dip + 60 * math.sin(math.radians(a)))], 8, "6FBE86")
+    p.fill(ellipse(800, 1052 + dip, 240 * (1 - 0.35 * h / 290), 34), "6FBE86")
+    p.T = placed(800, ground + 40 + dip - h, 1.18 / sy ** 0.6, 1.18 * sy)
+    skin = "9ADB7E"
+    for s in (-1, 1):
+        hip = (s * 150, -110)
+        knee = (s * lerp(262, 206, reach), lerp(-96, -20, reach))
+        foot = (s * lerp(214, 178, reach), lerp(-24, 96, reach))
+        p.shape(tube(spline([hip, knee, foot], closed=False, n=8), 108, 58), skin)
+        p.shape(spline([(foot[0] + s * x, foot[1] + y) for x, y in
+                        ((-50, 0), (-26, -22), (26, -22), (64, -10), (72, 14), (44, 10), (30, 26),
+                         (6, 12), (-14, 26), (-34, 14))], n=6), "F7C35B", w=DW, shade=None)
+    for s in (-1, 1):
+        p.shape(ellipse(s * 116, -388, 78), skin)
+    p.shape(spline([(0, -372), (164, -348), (250, -242), (222, -110), (124, -26), (0, -10), (-124, -26),
+                    (-222, -110), (-250, -242), (-164, -348)], n=16), skin,
+            inside=[(ellipse(0, -46, 150, 104), "EAF7D2")])
+    for s in (-1, 1):
+        p.fill(ellipse(s * 116, -392, 50), WHITE)
+        p.line(ellipse(s * 116, -392, 50), DW)
+        p.eye(s * 112, -388 - 8 * vel, 27, blink=False)
+        p.fill(ellipse(s * 176, -226, 34, 20), CHEEK)
+        p.fill(ellipse(s * 20, -292, 6), EYE)
+        p.shape(rotate(ellipse(s * 92, -44, 50, 30), s * lerp(0, -30, reach), s * 92, -44), skin, w=DW)
+    p.line(spline([(-112, -244), (-56, -204), (0, -194), (56, -204), (112, -244)], closed=False), DW)
     p.T = None
 
 
 def pinwheel(p, t):
-    """Paper pinwheel spinning on its stick while the wind blows by."""
-    cx, cy = 800, 500
-    # stick (behind the blades)
-    p.shape(tube([(cx, cy), (cx + 8, 1090)], 34))
-    spin = 180 * t                                 # 4 blades: seamless
-    R = 300
-    for i in range(4):
-        a = spin + i * 90
-        blade = spline([(0, 0), (R * 0.45, -14), (R, 0), (R * 0.83, 85),
-                        (R * 0.55, 160), (R * 0.22, 110)], n=10)
-        p.shape(move(rotate(blade, a), cx, cy))
-        fold = spline([(R * 0.12, 18), (R * 0.5, 55), (R * 0.83, 85)],
-                      closed=False)
-        p.line(move(rotate(fold, a), cx, cy), DW)
-    p.shape(ellipse(cx, cy, 34))
-    p.dot(cx, cy, 11)
-    # wind swooshes breeze in from the left
-    for i, (x0, y, ln) in enumerate(((180, 330, 240), (220, 760, 200),
-                                     (1180, 860, 180))):
-        dx = 50 * wave(t, 1, i / 3)
-        x = x0 + dx
-        curl = spline([(x, y), (x + ln * 0.5, y - 28), (x + ln * 0.85, y),
-                       (x + ln * 0.75, y + 34), (x + ln * 0.6, y + 10)],
-                      closed=False, n=10)
-        p.line(curl, DW)
+    """Four-color paper pinwheel, one full turn per loop."""
+    cx, cy, R = 800, 480, 360
+    p.sun(230, 210, 95)
+    for x, y, s in ((1370, 250, 1.2), (250, 760, 1.1)):
+        p.puff(x + 30 * wave(t), y, s)
+    p.meadow(1010, 1080)
+    p.shape(tube([(cx, cy), (cx + 4, 1130)], 40), WOOD)
+    spin = 360 * t
+    tones = ((RED, "F9B5A8"), (YELLOW, "FCE9A8"), (TEAL, "B5E5DA"), (PURPLE, "D9CCF2"))
+    for i, (front, back) in enumerate(tones):
+        at = lambda pts: move(rotate(pts, spin + i * 90), cx, cy)
+        p.shape(at(spline([(0, 0), (R * 0.42, -20), (R * 0.94, -12), (R * 0.98, 20), (R * 0.72, 190),
+                           (R * 0.56, 206), (R * 0.2, 110)], n=12)), front)
+        p.shape(at(spline([(8, 14), (R * 0.42, 70), (R * 0.70, 186), (R * 0.56, 206), (R * 0.2, 110)], n=12)),
+                back, w=DW, shade=None)
+    p.shape(ellipse(cx, cy, 82), CREAM)
+    p.T = placed(cx, cy)
+    p.face(0, -12, 30, 13, mouth=19, blink=round(t * FRAMES) in (9, 10))
+    p.T = None
 
 
 PRESETS = [
-    ("01_ball", ball),
-    ("02_bunny", bunny),
-    ("03_bird", bird),
-    ("04_fish", fish),
-    ("05_flower", flower),
-    ("06_butterfly", butterfly),
-    ("07_car", car),
-    ("08_rocket", rocket),
-    ("09_frog", frog),
-    ("10_pinwheel", pinwheel),
+    ("01_ball_2", ball),
+    ("02_bunny_2", bunny),
+    ("03_bird_2", bird),
+    ("04_fish_2", fish),
+    ("05_flower_2", flower),
+    ("06_butterfly_2", butterfly),
+    ("07_car_2", car),
+    ("08_rocket_2", rocket),
+    ("09_frog_2", frog),
+    ("10_pinwheel_2", pinwheel),
 ]
 
 

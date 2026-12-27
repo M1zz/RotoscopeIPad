@@ -371,6 +371,7 @@ final class RotoProject: ObservableObject {
     /// The current page's guide, shown faintly under the kid's strokes.
     @Published var guideImage: UIImage?
     private var guidePreset: GuidePreset?
+    var guideOpacity: Double { guidePreset?.pageOpacity ?? 1 }
 
     var isPreset: Bool { presetId != nil }
     /// 빈 종이: a single-page sketchbook — no page turning, playing or voice.
@@ -803,7 +804,7 @@ final class RotoProject: ObservableObject {
     private func writeThumbnail() {
         guard let dir = projectDirectory else { return }
         Self.writeThumbnail(to: dir, base: displayImage, guide: guideImage ?? picture,
-                            guideAlpha: picture == nil ? 0.6 : pictureOpacity,
+                            guideAlpha: picture == nil ? 0.6 * guideOpacity : pictureOpacity,
                             mask: currentMask, canvasSize: canvasSize)
     }
 

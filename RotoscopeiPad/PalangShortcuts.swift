@@ -33,10 +33,14 @@ struct NewBlankFlipbookIntent: AppIntent {
 
 // MARK: - 따라 그리기
 
-/// Siri 가 이름으로 고르는 따라 그리기 세트. 값은 Presets 폴더 이름이다.
+/// Siri 가 이름으로 고르는 따라 그리기 세트. 값은 사용자가 만든 단축어에 저장되므로
+/// 바꾸지 않는다 — 지금 그림의 폴더 이름은 `presetID` 가 안다.
 enum TraceSet: String, AppEnum {
     case ball = "01_ball", bunny = "02_bunny", bird = "03_bird", fish = "04_fish", flower = "05_flower"
     case butterfly = "06_butterfly", car = "07_car", rocket = "08_rocket", frog = "09_frog", pinwheel = "10_pinwheel"
+
+    /// The current art of this set under Presets/ (second edition).
+    var presetID: String { rawValue + "_2" }
 
     static let typeDisplayRepresentation = TypeDisplayRepresentation(
         name: LocalizedStringResource("따라 그리기", comment: "Siri: a trace-along guide set")
@@ -76,7 +80,7 @@ struct TraceAlongIntent: AppIntent {
     @MainActor
     func perform() async throws -> some IntentResult {
         guard UserDefaults.standard.bool(forKey: Flipbooks.key) else { throw TraceIntentError.flipbooksClosed }
-        ShortcutRouter.shared.pending = .trace(drawing.rawValue)
+        ShortcutRouter.shared.pending = .trace(drawing.presetID)
         return .result()
     }
 }

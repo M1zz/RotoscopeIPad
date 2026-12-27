@@ -25139,155 +25139,6 @@
         }
       }
     },
-    "동영상이나 따라 그리기로 여러 장을 그려 팔랑팔랑 움직이게 해요. 끄면 빈 종이 스케치북만 보여요.": {
-      "comment": "Settings: footer under the moving-pictures switch",
-      "localizations": {
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Z videa nebo sady k obkreslování nakreslíte více stránek, které se pak rozpohybují. Když je vypnuto, je vidět jen prázdný skicák."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tegn flere sider ud fra en video eller et skabelonsæt, så tegningen kommer til live. Når det er slået fra, vises kun en tom skitsebog."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mit einem Video oder einem Nachmal-Set mehrere Seiten malen, die sich dann bewegen. Ausgeschaltet gibt es nur ein leeres Skizzenbuch."
-          }
-        },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ζωγραφίστε πολλές σελίδες από ένα βίντεο ή ένα σετ περιγραμμάτων και δείτε τις να κινούνται. Όταν είναι ανενεργό, εμφανίζεται μόνο το λευκό μπλοκ ζωγραφικής."
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Draw many pages from a video or a tracing set and watch them flip to life. When this is off, only the blank sketchbook is shown."
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Draw many pages from a video or a tracing set and watch them flip to life. When this is off, only the blank sketchbook is shown."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dibuja varias páginas a partir de un video o un set para calcar y míralas moverse. Si lo desactivas, solo se ve el cuaderno de dibujo en blanco."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Piirrä monta sivua videon tai jäljennyssarjan avulla, niin kuvat alkavat liikkua. Kun asetus on pois päältä, näkyvissä on vain tyhjä luonnoskirja."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dessinez plusieurs pages à partir d’une vidéo ou d’une série à décalquer pour les voir s’animer. Désactivé, seul un carnet vierge s’affiche."
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gambar banyak halaman dari video atau set jiplakan agar gambarnya bergerak. Jika dimatikan, hanya ada buku sketsa kosong."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Disegna più pagine partendo da un video o da un set da ricalcare e guardale prendere vita. Se è disattivato, c’è solo un album da disegno vuoto."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動画やなぞり描きで何枚もかいて、パラパラ動かせます。オフにすると、白紙のスケッチブックだけになります。"
-          }
-        },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tegn mange sider fra en video eller en tegnemal, så tegningen blir levende. Når dette er slått av, vises bare en tom skissebok."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Teken meerdere pagina’s met een video of overtrekset en zie ze bewegen. Als dit uitstaat, is er alleen een leeg schetsboek."
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Narysuj wiele stron na podstawie filmu lub zestawu do odrysowywania, a rysunek ożyje. Po wyłączeniu widać tylko pusty szkicownik."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Desenhe várias páginas a partir de um vídeo ou de um conjunto para decalcar e veja tudo ganhar vida. Desativado, aparece só um caderno de desenho em branco."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Нарисуйте много страниц по видео или набору для обводки, и рисунок оживёт. Если выключить, останется только чистый альбом."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rita många sidor utifrån en video eller en ritmall och se teckningarna röra sig. När det är avstängt visas bara ett tomt skissblock."
-          }
-        },
-        "th": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "วาดหลายหน้าจากวิดีโอหรือชุดวาดตามรอย แล้วภาพจะขยับได้ ถ้าปิดไว้ จะมีแค่สมุดวาดเขียนเปล่า"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bir videodan veya üzerinden çizme setinden birçok sayfa çiz ve canlandığını izle. Kapalıyken yalnızca boş eskiz defteri görünür."
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vẽ nhiều trang từ video hoặc bộ vẽ theo mẫu để tranh chuyển động. Khi tắt, chỉ hiện sổ vẽ trống."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用视频或描画模板画好几页，让画动起来。关闭后只显示空白画本。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用影片或描圖畫好幾頁，讓畫動起來。關閉後只顯示空白畫本。"
-          }
-        },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ارسم صفحات كثيرة من فيديو أو مجموعة للرسم فوق الخطوط وشاهدها تتحرك. عند الإيقاف لا يظهر إلا دفتر رسم فارغ."
-          }
-        }
-      }
-    },
     "빈 종이 스케치북 만들기": {
       "comment": "Home: the blank-page card that starts a new one-page sketchbook (VoiceOver)",
       "localizations": {
@@ -34615,6 +34466,751 @@
           "stringUnit": {
             "state": "translated",
             "value": "打開設定"
+          }
+        }
+      }
+    },
+    "다음 그림": {
+      "comment": "VoiceOver: coloring, go to the next picture",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصورة التالية"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Další obrázek"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Næste billede"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nächstes Bild"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επόμενη εικόνα"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next picture"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siguiente dibujo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seuraava kuva"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dessin suivant"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gambar berikutnya"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disegno successivo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "つぎの絵"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neste bilde"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volgende plaatje"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Następny obrazek"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximo desenho"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Следующая картинка"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nästa bild"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ภาพถัดไป"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonraki resim"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tranh tiếp theo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下一张图"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下一張圖"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next picture"
+          }
+        }
+      }
+    },
+    "다 칠했어요": {
+      "comment": "VoiceOver: announced when every area of a coloring picture is filled",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتمل التلوين"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Všechno je vybarvené"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alt er farvelagt"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertig ausgemalt"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όλα χρωματίστηκαν"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All colored in"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All coloured in"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo coloreado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaikki on väritetty"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coloriage terminé"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semua sudah diwarnai"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutto colorato"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ぜんぶぬれたよ"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alt er fargelagt"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles is ingekleurd"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wszystko pokolorowane"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tudo colorido"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всё раскрашено"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allt är färglagt"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ระบายสีครบแล้ว"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hepsi boyandı"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tô màu xong rồi"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部涂好了"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部塗好了"
+          }
+        }
+      }
+    },
+    "색칠 놀이 %lld": {
+      "comment": "VoiceOver: coloring picture card on the home screen, numbered",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تلوين %lld"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omalovánka %lld"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Malebillede %lld"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausmalbild %lld"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ζωγραφιά για χρωμάτισμα %lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coloring page %lld"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colouring page %lld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dibujo para colorear %lld"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Värityskuva %lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coloriage %lld"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gambar mewarnai %lld"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disegno da colorare %lld"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ぬりえ %lld"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fargeleggingsbilde %lld"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kleurplaat %lld"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kolorowanka %lld"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desenho para colorir %lld"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Раскраска %lld"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Målarbild %lld"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ภาพระบายสี %lld"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Boyama sayfası %lld"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tranh tô màu %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "涂色画 %lld"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "著色畫 %lld"
+          }
+        }
+      }
+    },
+    "톡톡 눌러 칠하는 색칠 놀이 %lld장": {
+      "comment": "Paywall benefit: tap-to-fill coloring pictures (always 6)",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld صور للتلوين بلمسة واحدة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld omalovánek, které se vybarví klepnutím"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld malebilleder, der farves med et tryk"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Ausmalbilder zum Antippen"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ζωγραφιές που χρωματίζονται με ένα άγγιγμα"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld tap-to-fill coloring pages"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld tap-to-fill colouring pages"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld dibujos para colorear con un toque"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld värityskuvaa, jotka väritetään napauttamalla"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld coloriages à remplir du bout du doigt"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld gambar mewarnai, cukup ketuk"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld disegni da colorare con un tocco"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タップでぬれるぬりえ%lldまい"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld fargeleggingsbilder du fyller med et trykk"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld kleurplaten die je met een tik inkleurt"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld kolorowanek do wypełniania dotknięciem"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld desenhos para colorir com um toque"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld раскрасок: коснись, и цвет разольётся"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld målarbilder som färgläggs med ett tryck"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ภาพระบายสี %lld ภาพ แค่แตะก็ลงสี"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dokunarak boyanan %lld boyama sayfası"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld tranh tô màu chỉ cần chạm"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld张点一点就能上色的涂色画"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld張點一點就能上色的著色畫"
+          }
+        }
+      }
+    },
+    "동영상이나 따라 그리기로 여러 장을 그려 팔랑팔랑 움직이게 해요. 끄면 빈 종이 스케치북과 색칠 놀이만 보여요.": {
+      "comment": "Settings: footer under the moving-pictures switch",
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Z videa nebo sady k obkreslování nakreslíte více stránek, které se pak rozpohybují. Když je vypnuto, jsou vidět jen prázdný skicák a omalovánky."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tegn flere sider ud fra en video eller et skabelonsæt, så tegningen kommer til live. Når det er slået fra, vises kun en tom skitsebog og malebillederne."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit einem Video oder einem Nachmal-Set mehrere Seiten malen, die sich dann bewegen. Ausgeschaltet gibt es nur ein leeres Skizzenbuch und die Ausmalbilder."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ζωγραφίστε πολλές σελίδες από ένα βίντεο ή ένα σετ περιγραμμάτων και δείτε τις να κινούνται. Όταν είναι ανενεργό, εμφανίζονται μόνο το λευκό μπλοκ ζωγραφικής και οι ζωγραφιές για χρωμάτισμα."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draw many pages from a video or a tracing set and watch them flip to life. When this is off, only the blank sketchbook and coloring pages are shown."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draw many pages from a video or a tracing set and watch them flip to life. When this is off, only the blank sketchbook and colouring pages are shown."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dibuja varias páginas a partir de un video o un set para calcar y míralas moverse. Si lo desactivas, solo se ven el cuaderno en blanco y los dibujos para colorear."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Piirrä monta sivua videon tai jäljennyssarjan avulla, niin kuvat alkavat liikkua. Kun asetus on pois päältä, näkyvissä ovat vain tyhjä luonnoskirja ja värityskuvat."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dessinez plusieurs pages à partir d’une vidéo ou d’une série à décalquer pour les voir s’animer. Désactivé, seuls le carnet vierge et les coloriages s’affichent."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gambar banyak halaman dari video atau set jiplakan agar gambarnya bergerak. Jika dimatikan, hanya ada buku sketsa kosong dan gambar mewarnai."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disegna più pagine partendo da un video o da un set da ricalcare e guardale prendere vita. Se è disattivato, ci sono solo un album da disegno vuoto e i disegni da colorare."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動画やなぞり描きで何枚もかいて、パラパラ動かせます。オフにすると、白紙のスケッチブックとぬりえだけになります。"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tegn mange sider fra en video eller en tegnemal, så tegningen blir levende. Når dette er slått av, vises bare en tom skissebok og fargeleggingsbildene."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teken meerdere pagina’s met een video of overtrekset en zie ze bewegen. Als dit uitstaat, zijn er alleen een leeg schetsboek en de kleurplaten."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Narysuj wiele stron na podstawie filmu lub zestawu do odrysowywania, a rysunek ożyje. Po wyłączeniu widać tylko pusty szkicownik i kolorowanki."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desenhe várias páginas a partir de um vídeo ou de um conjunto para decalcar e veja tudo ganhar vida. Desativado, aparecem só o caderno em branco e os desenhos para colorir."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нарисуйте много страниц по видео или набору для обводки, и рисунок оживёт. Если выключить, останутся только чистый альбом и раскраски."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rita många sidor utifrån en video eller en ritmall och se teckningarna röra sig. När det är avstängt visas bara ett tomt skissblock och målarbilderna."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "วาดหลายหน้าจากวิดีโอหรือชุดวาดตามรอย แล้วภาพจะขยับได้ ถ้าปิดไว้ จะมีแค่สมุดวาดเขียนเปล่ากับภาพระบายสี"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir videodan veya üzerinden çizme setinden birçok sayfa çiz ve canlandığını izle. Kapalıyken yalnızca boş eskiz defteri ve boyama sayfaları görünür."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vẽ nhiều trang từ video hoặc bộ vẽ theo mẫu để tranh chuyển động. Khi tắt, chỉ hiện sổ vẽ trống và tranh tô màu."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用视频或描画模板画好几页，让画动起来。关闭后只显示空白画本和涂色画。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用影片或描圖畫好幾頁，讓畫動起來。關閉後只顯示空白畫本和著色畫。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ارسم صفحات كثيرة من فيديو أو مجموعة للرسم فوق الخطوط وشاهدها تتحرك. عند الإيقاف لا يظهر إلا دفتر رسم فارغ وصور التلوين."
           }
         }
       }

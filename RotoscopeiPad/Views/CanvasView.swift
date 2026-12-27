@@ -186,6 +186,7 @@ struct CanvasView: View {
                         Image(uiImage: guide)
                             .resizable()
                             .aspectRatio(contentMode: .fit)
+                            .opacity(project.guideOpacity)
                             .allowsHitTesting(false)
                     }
                 }

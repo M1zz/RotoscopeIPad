@@ -129,7 +129,7 @@ struct RotoscopeiPadSupportView: View {
         } header: {
             Text("그리기")
         } footer: {
-            Text("동영상이나 따라 그리기로 여러 장을 그려 팔랑팔랑 움직이게 해요. 끄면 빈 종이 스케치북만 보여요.")
+            Text("동영상이나 따라 그리기로 여러 장을 그려 팔랑팔랑 움직이게 해요. 끄면 빈 종이 스케치북과 색칠 놀이만 보여요.")
         }
     }
 
