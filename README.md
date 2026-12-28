@@ -73,9 +73,9 @@ Every button in Palang Book is a picture, so even kids who can't read yet can ju
 
 - Bring in a video you filmed, one from the Photos app, or a link to a video file, and trace right on top of it. Hide the background and only the scenes your child drew play back, one after another, on clean white paper.
 
-#### Blank flipbooks
+#### Blank sketchbook
 
-- Skip the outlines and draw freely on white paper, turning page after page to make a flipbook of their own.
+- Skip the outlines and draw anything they like on a clean white page. The finished picture is saved as a photo.
 
 #### Stamps and colors
 
@@ -92,7 +92,7 @@ Every button in Palang Book is a picture, so even kids who can't read yet can ju
 Every artwork waits on the main screen, so kids can pick up right where they left off.
 
 - Free to start, Lifetime Pass for everything
-- For free, kids can trace 3 sets, keep 3 artworks, bring in 1 video, draw blank flipbooks up to 10 pages and record up to 15 seconds of voice. A one-time Lifetime Pass unlocks every tracing set, including future ones, plus unlimited artworks, videos, pages and recording time, and removes the Palang Book card at the end of saved videos. It's not a subscription, and it works with Family Sharing. The purchase screen only opens after a grown-up answers a quick question.
+- For free, kids can trace 3 sets, keep 3 artworks, bring in 1 video and record up to 15 seconds of voice. A one-time Lifetime Pass unlocks every tracing set, including future ones, plus unlimited artworks, videos and recording time, and removes the Palang Book card at the end of saved videos. It's not a subscription, and it works with Family Sharing. The purchase screen only opens after a grown-up answers a quick question.
 
 </details>
 
