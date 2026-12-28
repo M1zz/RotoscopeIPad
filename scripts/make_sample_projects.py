@@ -32,15 +32,22 @@ class Recorder(P.Pen):
     def _placed(self, pts):
         return list(self.T(pts) if self.T else pts)
 
-    def line(self, pts, w=P.LW):
-        _lines.append((self._placed(pts), False, False))
+    # 테두리 있는 것만 따라 그린다 — 테두리 없는 해 · 언덕 · 볼은 배경 장식이다
+    def line(self, pts, w=P.DW, color=P.INK):
+        if color == P.INK:
+            _lines.append((self._placed(pts), False, False))
 
-    def shape(self, pts, w=P.LW, erase=True):
+    def shape(self, pts, color, w=P.LW, shade=None, inside=()):
         _lines.append((self._placed(pts), True, False))
 
-    def fill(self, pts, color=P.LINE):
-        if color != P.CLEAR:   # 눈의 반짝임처럼 지우는 칠은 그릴 선이 아니다
-            _lines.append((self._placed(pts), True, True))
+    def fill(self, pts, color):
+        pass
+
+    def eye(self, cx, cy, r=20, blink=False):
+        if blink:
+            super().eye(cx, cy, r, blink)
+        else:
+            _lines.append((self._placed(P.ellipse(cx, cy, r, r * 1.18)), True, True))
 
 
 def guide_lines(fn, f):
@@ -107,17 +114,17 @@ def stamp(shape, cx, cy, size, color):
 # 작품: 밑그림, 펼쳐 둘 장, 색(큰 선, 작은 선, 눈 · 점), 도장
 # 색을 선 순서로 돌리면 밑그림이 바뀔 때마다 뒤죽박죽이 된다 — 선의 크기로 고른다.
 WORKS = [
-    dict(name="bunny", preset="02_bunny", frame=5, colors=("FF9500", "FF2D55", "000000"),
+    dict(name="bunny", preset="02_bunny_2", frame=5, colors=("FF9500", "FF2D55", "000000"),
          stamps=[("heart", 260, 230, .09, "FF2D55"), ("star", 1350, 220, .09, "FFCC00"),
                  ("flower", 1300, 820, .07, "AF52DE")]),
-    dict(name="rocket", preset="08_rocket", frame=6, colors=("007AFF", "FF3B30", "FF9500"),
+    dict(name="rocket", preset="08_rocket_2", frame=6, colors=("007AFF", "FF3B30", "FF9500"),
          stamps=[("star", 300, 230, .07, "FFCC00"), ("star", 1310, 350, .05, "FFCC00"),
                  ("circle", 380, 760, .05, "AF52DE")]),
-    dict(name="fish", preset="04_fish", frame=4, colors=("007AFF", "00C7BE", "000000"),
-         stamps=[("heart", 1390, 230, .07, "FF2D55")]),
-    dict(name="bird", preset="03_bird", frame=3, colors=("AF52DE", "FF9500", "000000"),
+    dict(name="fish", preset="04_fish_2", frame=4, colors=("007AFF", "00C7BE", "000000"),
+         stamps=[("heart", 250, 200, .07, "FF2D55")]),
+    dict(name="bird", preset="03_bird_2", frame=3, colors=("AF52DE", "FF9500", "000000"),
          stamps=[("flower", 230, 900, .05, "FF2D55")]),
-    dict(name="frog", preset="09_frog", frame=2, colors=("34C759", "007AFF", "000000"),
+    dict(name="frog", preset="09_frog_2", frame=2, colors=("34C759", "007AFF", "000000"),
          stamps=[]),
 ]
 
@@ -163,13 +170,13 @@ def build(work, docs):
 
 
 def thumb(work, strokes, out):
-    """앱의 writeThumbnail 과 같게: 하얀 종이 + 밑그림 60% + 그림. 폭 480."""
+    """앱의 writeThumbnail 과 같게: 하얀 종이 + 흐린 밑그림 60% + 그림. 폭 480."""
     tw, th = 480, 360
     ss = 3
     img = Image.new("RGBA", (tw * ss, th * ss), "white")
     guide = Image.open(ROOT / "RotoscopeiPad" / "Presets" / work["preset"] /
                        f"frame_{work['frame']:02d}.png").convert("RGBA").resize((tw * ss, th * ss))
-    guide.putalpha(guide.getchannel("A").point(lambda a: int(a * .6)))
+    guide.putalpha(guide.getchannel("A").point(lambda a: int(a * .6 * .45)))
     img.alpha_composite(guide)
     d = ImageDraw.Draw(img)
     for s in strokes:

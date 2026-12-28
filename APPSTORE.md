@@ -43,8 +43,8 @@ https://m1zz.github.io/RotoscopeIPad/
 내 동영상으로 그리기
 직접 찍은 동영상, 사진 앱의 동영상, 동영상 링크를 불러와 그 위에 따라 그릴 수 있어요. 배경을 가리면 그림을 그린 장면만 흰 종이 위에서 이어져 재생돼요.
 
-빈 종이 플립북
-밑그림 없이 하얀 종이에 마음대로 그리고, 다음 장으로 넘기며 나만의 플립북을 만들어요.
+빈 종이 스케치북
+밑그림 없이 하얀 종이 한 장에 마음대로 그려요. 완성한 그림은 사진으로 저장돼요.
 
 도장과 색
 하트, 동그라미, 네모, 세모, 별, 꽃, 자동차, 새 도장을 콕 찍어 꾸며요. 도장 크기는 세 가지, 색은 열 가지, 붓 굵기도 세 가지예요. 지우개와 한 번에 지우기도 있어요.
@@ -103,8 +103,8 @@ A bouncing ball, a hopping bunny, a flying bird, a swimming fish, a blooming flo
 Draw over your own videos
 Bring in a video you filmed, one from the Photos app, or a link to a video file, and trace right on top of it. Hide the background and only the scenes your child drew play back, one after another, on clean white paper.
 
-Blank flipbooks
-Skip the outlines and draw freely on white paper, turning page after page to make a flipbook of their own.
+Blank sketchbook
+Skip the outlines and draw anything they like on a clean white page. The finished picture is saved as a photo.
 
 Stamps and colors
 Decorate with heart, circle, square, triangle, star, flower, car and bird stamps. Pick from three stamp sizes, ten colors and three brush sizes. There's an eraser and a button that clears the whole page at once.
@@ -118,7 +118,7 @@ Finished animations are saved to the Photos app as videos, ready to share with t
 Every artwork waits on the main screen, so kids can pick up right where they left off.
 
 Free to start, Lifetime Pass for everything
-For free, kids can trace 3 sets, keep 3 artworks, bring in 1 video, draw blank flipbooks up to 10 pages and record up to 15 seconds of voice. A one-time Lifetime Pass unlocks every tracing set, including future ones, plus unlimited artworks, videos, pages and recording time, and removes the Palang Book card at the end of saved videos. It's not a subscription, and it works with Family Sharing. The purchase screen only opens after a grown-up answers a quick question.
+For free, kids can trace 3 sets, keep 3 artworks, bring in 1 video and record up to 15 seconds of voice. A one-time Lifetime Pass unlocks every tracing set, including future ones, plus unlimited artworks, videos and recording time, and removes the Palang Book card at the end of saved videos. It's not a subscription, and it works with Family Sharing. The purchase screen only opens after a grown-up answers a quick question.
 
 ## ja
 
@@ -163,8 +163,8 @@ Palang Book: パラパラ漫画お絵かき
 自分の動画でなぞり描き
 撮影した動画や写真アプリの動画、動画ファイルのリンクを読み込んで、その上からなぞれます。背景を隠すと、絵を描いた場面だけが白い紙の上で続けて再生されます。
 
-白紙のパラパラ漫画
-下絵なしで白い紙に自由に描き、ページをめくりながら自分だけのパラパラ漫画を作れます。
+白紙のスケッチブック
+下絵なしで、白い紙1枚に自由に描けます。できあがった絵は写真として保存されます。
 
 スタンプと色
 ハート、まる、しかく、さんかく、星、花、車、鳥のスタンプをポンと押して飾れます。スタンプの大きさは3種類、色は10色、筆の太さも3種類。消しゴムと、ページをまとめて消す機能もあります。
@@ -178,7 +178,7 @@ Palang Book: パラパラ漫画お絵かき
 描いた作品はトップ画面に並ぶので、いつでも続きから描けます。
 
 無料版と買い切りプラン
-無料でも、なぞり描き3セット、作品の保存3つまで、動画の読み込み1回、白紙のパラパラ漫画10枚まで、声の録音15秒までお使いいただけます。買い切りプランを一度購入すると、これから増えるセットも含めたすべてのなぞり描きが使えるようになり、作品の保存数、動画の読み込み、ページ数、録音時間の制限もなくなります。保存した動画の最後に入るPalang Bookカードも表示されなくなります。サブスクリプションではなく、ファミリー共有にも対応しています。購入画面は、大人向けの確認問題に答えると開きます。
+無料でも、なぞり描き3セット、作品の保存3つまで、動画の読み込み1回、声の録音15秒までお使いいただけます。買い切りプランを一度購入すると、これから増えるセットも含めたすべてのなぞり描きが使えるようになり、作品の保存数、動画の読み込み、録音時間の制限もなくなります。保存した動画の最後に入るPalang Bookカードも表示されなくなります。サブスクリプションではなく、ファミリー共有にも対応しています。購入画面は、大人向けの確認問題に答えると開きます。
 
 ## zh-Hans
 
@@ -223,8 +223,8 @@ Palang Book: 儿童翻页动画绘画
 用自己的视频来描
 可以导入自己拍的视频、照片 App 里的视频或视频文件链接，在上面直接描画。遮住背景后，只有画过的画面会在白纸上连续播放。
 
-白纸翻页书
-不用底稿，在白纸上随意画，一页页往后翻，做出属于自己的翻页书。
+空白画本
+不用底稿，在一张白纸上随意画。画好后会存成照片。
 
 印章和颜色
 爱心、圆形、方形、三角形、星星、花朵、汽车、小鸟印章，轻轻一点就能盖上。印章有三种大小，颜色有十种，画笔粗细也有三种。还有橡皮擦和一键清空整页。
@@ -238,7 +238,7 @@ Palang Book: 儿童翻页动画绘画
 画好的作品都放在首页，随时可以接着画。
 
 免费版与终身解锁
-免费即可体验 3 套描画练习、保存 3 件作品、导入 1 次视频、白纸翻页书最多画 10 页、录音最长 15 秒。一次性购买终身解锁后，全部描画练习（包括以后推出的新内容）都能使用，作品保存数量、视频导入次数、页数和录音时长都不再受限，保存的视频结尾也不再出现 Palang Book 卡片。不是订阅，支持家人共享。购买页面需要大人先答对一道验证题才能打开。
+免费即可体验 3 套描画练习、保存 3 件作品、导入 1 次视频、录音最长 15 秒。一次性购买终身解锁后，全部描画练习（包括以后推出的新内容）都能使用，作品保存数量、视频导入次数和录音时长都不再受限，保存的视频结尾也不再出现 Palang Book 卡片。不是订阅，支持家人共享。购买页面需要大人先答对一道验证题才能打开。
 
 ## zh-Hant
 
@@ -283,8 +283,8 @@ Palang Book: 小朋友的翻頁動畫
 用自己的影片來描
 可以匯入自己拍的影片、照片 App 裡的影片，或是影片檔案的連結，直接在上面描。遮住背景後，只有畫過的畫面會在白紙上接續播放。
 
-白紙翻頁書
-不用底圖，在白紙上自由地畫，一頁一頁往後翻，做出自己專屬的翻頁書。
+空白畫本
+不用底圖，在一張白紙上自由地畫。畫好後會存成照片。
 
 印章和顏色
 愛心、圓形、方形、三角形、星星、花朵、車子、小鳥印章，輕輕一點就能蓋上去。印章有三種大小、十種顏色，筆刷粗細也有三種。另外還有橡皮擦和一鍵清除整頁。
@@ -298,7 +298,7 @@ Palang Book: 小朋友的翻頁動畫
 畫好的作品都會放在首頁，隨時都能接著畫。
 
 免費版與終身解鎖
-免費就能使用 3 組描圖練習、保存 3 件作品、匯入 1 次影片、白紙翻頁書最多 10 頁、錄音最長 15 秒。只要購買一次終身解鎖，就能使用全部描圖練習（包含之後推出的新內容），作品保存數量、影片匯入次數、頁數和錄音長度也都不再受限，儲存的影片結尾也不會再出現 Palang Book 卡片。不是訂閱制，並支援家人共享。購買畫面需要大人先答對一道確認題目才會開啟。
+免費就能使用 3 組描圖練習、保存 3 件作品、匯入 1 次影片、錄音最長 15 秒。只要購買一次終身解鎖，就能使用全部描圖練習（包含之後推出的新內容），作品保存數量、影片匯入次數和錄音長度也都不再受限，儲存的影片結尾也不會再出現 Palang Book 卡片。不是訂閱制，並支援家人共享。購買畫面需要大人先答對一道確認題目才會開啟。
 
 ## es-MX
 
@@ -343,8 +343,8 @@ Una pelota que rebota, un conejo que salta, un pájaro que vuela, un pez que nad
 Dibuja sobre tus propios videos
 Abre un video que grabaste, uno de la app Fotos o el enlace de un archivo de video, y traza encima. Si ocultas el fondo, solo se reproducen las escenas que tu peque dibujó, una tras otra, sobre papel blanco.
 
-Hojas en blanco
-Sin guía, dibuja libremente en papel blanco y pasa de hoja en hoja para crear un flipbook propio.
+Cuaderno en blanco
+Sin guía, dibuja libremente en una hoja blanca. El dibujo terminado se guarda como foto.
 
 Sellos y colores
 Decora con sellos de corazón, círculo, cuadrado, triángulo, estrella, flor, carro y pájaro. Hay tres tamaños de sello, diez colores y tres grosores de pincel. También tiene borrador y un botón para borrar toda la hoja de una vez.
@@ -358,7 +358,7 @@ Las animaciones terminadas se guardan como video en la app Fotos para compartirl
 Todos los dibujos quedan en la pantalla principal, listos para seguir cuando quieran.
 
 Gratis para empezar, Acceso de por vida para todo
-Gratis puedes trazar 3 dibujos guía, guardar 3 dibujos, abrir 1 video, dibujar hasta 10 hojas en blanco y grabar hasta 15 segundos de voz. Con un solo pago, el Acceso de por vida desbloquea todos los dibujos guía, incluidos los que vengan, más dibujos, videos, hojas y tiempo de grabación sin límite, y quita la tarjeta de Palang Book al final de los videos guardados. No es una suscripción y funciona con Compartir en familia. La pantalla de compra solo se abre cuando un adulto responde una pregunta rápida.
+Gratis puedes trazar 3 dibujos guía, guardar 3 dibujos, abrir 1 video y grabar hasta 15 segundos de voz. Con un solo pago, el Acceso de por vida desbloquea todos los dibujos guía, incluidos los que vengan, más dibujos, videos y tiempo de grabación sin límite, y quita la tarjeta de Palang Book al final de los videos guardados. No es una suscripción y funciona con Compartir en familia. La pantalla de compra solo se abre cuando un adulto responde una pregunta rápida.
 
 ## de-DE
 
@@ -403,8 +403,8 @@ Ein hüpfender Ball, ein springender Hase, ein fliegender Vogel, ein schwimmende
 Über eigene Videos zeichnen
 Laden Sie ein selbst gedrehtes Video, ein Video aus der Fotos App oder den Link zu einer Videodatei und zeichnen Sie direkt darüber. Wird der Hintergrund ausgeblendet, laufen nur die bemalten Szenen nacheinander auf weißem Papier ab.
 
-Leere Seiten
-Ganz ohne Vorlage frei auf weißes Papier malen und Seite um Seite ein eigenes Daumenkino gestalten.
+Leeres Skizzenbuch
+Ganz ohne Vorlage frei auf ein weißes Blatt malen. Das fertige Bild wird als Foto gesichert.
 
 Stempel und Farben
 Herz, Kreis, Quadrat, Dreieck, Stern, Blume, Auto und Vogel lassen sich einfach aufstempeln. Es gibt drei Stempelgrößen, zehn Farben und drei Pinselstärken, dazu einen Radiergummi und eine Taste, die die ganze Seite auf einmal löscht.
@@ -418,7 +418,7 @@ Fertige Animationen werden als Video in der Fotos App gespeichert und lassen sic
 Alle Werke liegen auf dem Startbildschirm der App bereit, damit Ihr Kind jederzeit weitermalen kann.
 
 Kostenlos starten, mit lebenslangem Zugang alles nutzen
-Kostenlos gibt es 3 Vorlagen, 3 gespeicherte Werke, 1 Video, leere Daumenkinos mit bis zu 10 Seiten und 15 Sekunden Sprachaufnahme. Der lebenslange Zugang wird einmal bezahlt und schaltet alle Vorlagen frei, auch künftige, dazu unbegrenzt viele Werke, Videos, Seiten und Aufnahmezeit. Außerdem entfällt die Palang Book Karte am Ende gespeicherter Videos. Kein Abo, mit Familienfreigabe. Der Kaufbildschirm öffnet sich erst, wenn ein Erwachsener eine kurze Frage beantwortet.
+Kostenlos gibt es 3 Vorlagen, 3 gespeicherte Werke, 1 Video und 15 Sekunden Sprachaufnahme. Der lebenslange Zugang wird einmal bezahlt und schaltet alle Vorlagen frei, auch künftige, dazu unbegrenzt viele Werke, Videos und Aufnahmezeit. Außerdem entfällt die Palang Book Karte am Ende gespeicherter Videos. Kein Abo, mit Familienfreigabe. Der Kaufbildschirm öffnet sich erst, wenn ein Erwachsener eine kurze Frage beantwortet.
 
 ## fr-FR
 
@@ -463,8 +463,8 @@ Une balle qui rebondit, un lapin qui saute, un oiseau qui vole, un poisson qui n
 Dessiner sur ses propres vidéos
 Importez une vidéo que vous avez filmée, une vidéo de l'app Photos ou le lien d'un fichier vidéo, puis dessinez par-dessus. En masquant le fond, seules les scènes dessinées s'enchaînent sur une feuille blanche.
 
-Pages blanches
-Sans modèle, votre enfant dessine librement sur une feuille blanche et tourne les pages pour créer son propre folioscope.
+Carnet vierge
+Sans modèle, votre enfant dessine librement sur une feuille blanche. Le dessin terminé est enregistré en photo.
 
 Tampons et couleurs
 Cœur, rond, carré, triangle, étoile, fleur, voiture et oiseau : il suffit de toucher pour tamponner. Trois tailles de tampon, dix couleurs et trois épaisseurs de pinceau, avec une gomme et un bouton pour effacer toute la page d'un coup.
@@ -478,7 +478,7 @@ Les animations terminées sont enregistrées en vidéo dans l'app Photos, prête
 Toutes les créations restent sur l'écran principal de l'app pour être reprises à tout moment.
 
 Gratuit pour commencer, Accès à vie pour tout débloquer
-Gratuitement, votre enfant peut décalquer 3 modèles, garder 3 créations, importer 1 vidéo, dessiner jusqu'à 10 pages blanches et enregistrer 15 secondes de voix. L'Accès à vie, payé une seule fois, débloque tous les modèles, y compris les prochains, ainsi qu'un nombre illimité de créations, de vidéos, de pages et de temps d'enregistrement, et retire la carte Palang Book à la fin des vidéos enregistrées. Ce n'est pas un abonnement, et le partage familial est pris en charge. L'écran d'achat ne s'ouvre qu'après une petite question réservée aux adultes.
+Gratuitement, votre enfant peut décalquer 3 modèles, garder 3 créations, importer 1 vidéo et enregistrer 15 secondes de voix. L'Accès à vie, payé une seule fois, débloque tous les modèles, y compris les prochains, ainsi qu'un nombre illimité de créations et de vidéos et un temps d'enregistrement sans limite, et retire la carte Palang Book à la fin des vidéos enregistrées. Ce n'est pas un abonnement, et le partage familial est pris en charge. L'écran d'achat ne s'ouvre qu'après une petite question réservée aux adultes.
 
 ## pt-BR
 
@@ -523,8 +523,8 @@ Uma bola quicando, um coelho pulando, um passarinho voando, um peixe nadando, um
 Desenhe sobre seus próprios vídeos
 Abra um vídeo que você gravou, um vídeo do app Fotos ou o link de um arquivo de vídeo e desenhe por cima. Escondendo o fundo, só as cenas desenhadas aparecem, uma depois da outra, sobre o papel branco.
 
-Páginas em branco
-Sem guia, a criança desenha livremente no papel branco e vai virando as páginas para criar o próprio flipbook.
+Caderno em branco
+Sem guia, a criança desenha livremente em uma folha branca. O desenho pronto é salvo como foto.
 
 Carimbos e cores
 Coração, círculo, quadrado, triângulo, estrela, flor, carro e passarinho: é só tocar para carimbar. São três tamanhos de carimbo, dez cores e três espessuras de pincel, além de borracha e um botão que apaga a página inteira de uma vez.
@@ -538,7 +538,7 @@ As animações prontas são salvas como vídeo no app Fotos, para compartilhar c
 Todos os desenhos ficam na tela inicial do app, prontos para continuar quando quiser.
 
 Grátis para começar, Acesso vitalício para tudo
-De graça, dá para contornar 3 desenhos, guardar 3 criações, abrir 1 vídeo, desenhar até 10 páginas em branco e gravar até 15 segundos de voz. O Acesso vitalício, com pagamento único, libera todos os desenhos para contornar, inclusive os que ainda vão chegar, além de criações, vídeos, páginas e tempo de gravação sem limite, e tira o cartão do Palang Book do fim dos vídeos salvos. Não é assinatura e funciona com o Compartilhamento Familiar. A tela de compra só abre depois que um adulto responde a uma perguntinha.
+De graça, dá para contornar 3 desenhos, guardar 3 criações, abrir 1 vídeo e gravar até 15 segundos de voz. O Acesso vitalício, com pagamento único, libera todos os desenhos para contornar, inclusive os que ainda vão chegar, além de criações, vídeos e tempo de gravação sem limite, e tira o cartão do Palang Book do fim dos vídeos salvos. Não é assinatura e funciona com o Compartilhamento Familiar. A tela de compra só abre depois que um adulto responde a uma perguntinha.
 
 ## it
 
@@ -583,8 +583,8 @@ Una palla che rimbalza, un coniglietto che salta, un uccellino che vola, un pesc
 Disegna sui tuoi video
 Apri un video girato da te, uno dall'app Foto o il link a un file video e ricalca direttamente sopra. Nascondendo lo sfondo, solo le scene disegnate scorrono una dopo l'altra su un foglio bianco.
 
-Fogli bianchi
-Senza guida, si disegna liberamente su un foglio bianco e si gira pagina dopo pagina per creare un flipbook tutto suo.
+Album da disegno vuoto
+Senza guida, si disegna liberamente su un foglio bianco. Il disegno finito viene salvato come foto.
 
 Timbri e colori
 Cuore, cerchio, quadrato, triangolo, stella, fiore, auto e uccellino: basta un tocco per timbrare. Tre misure di timbro, dieci colori e tre spessori di pennello, con gomma e un pulsante per cancellare tutta la pagina in un colpo.
@@ -598,7 +598,7 @@ Le animazioni finite vengono salvate come video nell'app Foto, pronte da condivi
 Tutti i lavori restano nella schermata principale dell'app, pronti per essere ripresi in qualsiasi momento.
 
 Gratis per iniziare, Accesso a vita per avere tutto
-Gratis puoi ricalcare 3 serie, conservare 3 lavori, aprire 1 video, disegnare fino a 10 fogli bianchi e registrare fino a 15 secondi di voce. L'Accesso a vita, con un unico pagamento, sblocca tutte le serie da ricalcare, comprese quelle future, più lavori, video, pagine e tempo di registrazione senza limiti, e toglie la scheda di Palang Book alla fine dei video salvati. Non è un abbonamento e funziona con In famiglia. La schermata di acquisto si apre solo dopo che un adulto risponde a una breve domanda.
+Gratis puoi ricalcare 3 serie, conservare 3 lavori, aprire 1 video e registrare fino a 15 secondi di voce. L'Accesso a vita, con un unico pagamento, sblocca tutte le serie da ricalcare, comprese quelle future, più lavori, video e tempo di registrazione senza limiti, e toglie la scheda di Palang Book alla fine dei video salvati. Non è un abbonamento e funziona con In famiglia. La schermata di acquisto si apre solo dopo che un adulto risponde a una breve domanda.
 
 ## en-GB
 
@@ -643,8 +643,8 @@ A bouncing ball, a hopping bunny, a flying bird, a swimming fish, a blooming flo
 Draw over your own videos
 Bring in a video you filmed, one from the Photos app, or a link to a video file, and trace right on top of it. Hide the background and only the scenes your child drew play back, one after another, on clean white paper.
 
-Blank flipbooks
-Skip the outlines and draw freely on white paper, turning page after page to make a flipbook of their own.
+Blank sketchbook
+Skip the outlines and draw anything they like on a clean white page. The finished picture is saved as a photo.
 
 Stamps and colours
 Decorate with heart, circle, square, triangle, star, flower, car and bird stamps. Pick from three stamp sizes, ten colours and three brush sizes. There's an eraser and a button that clears the whole page at once.
@@ -658,7 +658,7 @@ Finished animations are saved to the Photos app as videos, ready to share with t
 Every artwork waits on the main screen, so kids can pick up right where they left off.
 
 Free to start, Lifetime Pass for everything
-For free, kids can trace 3 sets, keep 3 artworks, bring in 1 video, draw blank flipbooks up to 10 pages and record up to 15 seconds of voice. A one-time Lifetime Pass unlocks every tracing set, including future ones, plus unlimited artworks, videos, pages and recording time, and removes the Palang Book card at the end of saved videos. It's not a subscription, and it works with Family Sharing. The purchase screen only opens after a grown-up answers a quick question.
+For free, kids can trace 3 sets, keep 3 artworks, bring in 1 video and record up to 15 seconds of voice. A one-time Lifetime Pass unlocks every tracing set, including future ones, plus unlimited artworks, videos and recording time, and removes the Palang Book card at the end of saved videos. It's not a subscription, and it works with Family Sharing. The purchase screen only opens after a grown-up answers a quick question.
 
 ## ru
 
@@ -699,8 +699,8 @@ Palang Book: рисуем мультики
 Прыгающий мячик, скачущий зайчик, летящая птица, плывущая рыбка, распускающийся цветок, бабочка, гоночная машинка, взлетающая ракета, лягушка и вертушка. В каждом наборе около 20 страниц с контурами, а рисунок предыдущей страницы слегка просвечивает, так что следующий легко нарисовать на том же месте.
 Рисуйте поверх своих видео
 Снимите видео, выберите ролик из приложения «Фото» или откройте ссылку на видеофайл — и обводите прямо по нему. Если скрыть фон, на белом листе будут по порядку проигрываться только те кадры, которые нарисовал ребёнок.
-Чистые флипбуки
-Без контуров, на белой бумаге: рисуйте как хочется и переворачивайте страницу за страницей, чтобы получился свой флипбук.
+Чистый альбом
+Без контуров: рисуйте что угодно на белом листе. Готовый рисунок сохраняется как фото.
 Штампы и цвета
 Украшайте штампами: сердце, круг, квадрат, треугольник, звезда, цветок, машинка и птичка. Три размера штампов, десять цветов и три толщины кисти. Есть ластик и кнопка, которая стирает всю страницу сразу.
 Запись голоса
@@ -709,7 +709,7 @@ Palang Book: рисуем мультики
 Готовые анимации сохраняются в приложении «Фото» как видео, и ими легко поделиться с семьёй.
 Все работы ждут на главном экране, так что рисовать можно продолжить в любой момент.
 Бесплатно для начала, пожизненный доступ — для всего
-Бесплатно можно обводить 3 набора, хранить 3 работы, добавить 1 видео, рисовать в чистом флипбуке до 10 страниц и записывать голос до 15 секунд. Разовая покупка «Пожизненный доступ» открывает все наборы, в том числе будущие, снимает ограничения на работы, видео, страницы и время записи и убирает карточку Palang Book в конце сохранённых видео. Это не подписка, а покупку можно использовать в Семейном доступе. Экран покупки открывается только после того, как взрослый ответит на простой вопрос.
+Бесплатно можно обводить 3 набора, хранить 3 работы, добавить 1 видео и записывать голос до 15 секунд. Разовая покупка «Пожизненный доступ» открывает все наборы, в том числе будущие, снимает ограничения на работы, видео и время записи и убирает карточку Palang Book в конце сохранённых видео. Это не подписка, а покупку можно использовать в Семейном доступе. Экран покупки открывается только после того, как взрослый ответит на простой вопрос.
 
 ## th
 
@@ -750,8 +750,8 @@ Palang Book: วาดการ์ตูนเด็ก
 ลูกบอลที่เด้งดึ๋ง กระต่ายกระโดด นกบิน ปลาว่ายน้ำ ดอกไม้ที่กำลังบาน ผีเสื้อ รถแข่ง จรวดที่พุ่งขึ้นฟ้า กบ และกังหันลม แต่ละชุดมีหน้าเส้นนำประมาณ 20 หน้า และภาพของหน้าก่อนหน้าจะจางๆ ให้เห็น ทำให้วาดหน้าต่อไปให้ตรงกันได้ง่าย
 วาดทับวิดีโอของคุณเอง
 นำเข้าวิดีโอที่ถ่ายเอง วิดีโอจากแอปรูปภาพ หรือลิงก์ไปยังไฟล์วิดีโอ แล้ววาดตามเส้นทับลงไปได้เลย เมื่อซ่อนพื้นหลัง จะเล่นเฉพาะฉากที่ลูกวาดต่อกันไปบนกระดาษขาวสะอาด
-ฟลิปบุ๊กเปล่า
-ไม่ต้องมีเส้นนำ วาดอิสระบนกระดาษขาว แล้วพลิกไปทีละหน้าเพื่อสร้างฟลิปบุ๊กของตัวเอง
+สมุดวาดเขียนเปล่า
+ไม่ต้องมีเส้นนำ วาดอะไรก็ได้ตามใจบนกระดาษขาวหนึ่งแผ่น ภาพที่วาดเสร็จจะบันทึกเป็นรูปถ่าย
 ตราประทับและสี
 ตกแต่งด้วยตราประทับรูปหัวใจ วงกลม สี่เหลี่ยม สามเหลี่ยม ดาว ดอกไม้ รถ และนก เลือกขนาดตราประทับได้ 3 ขนาด สี 10 สี และขนาดพู่กัน 3 ขนาด มียางลบและปุ่มล้างทั้งหน้าในครั้งเดียว
 บันทึกเสียง
@@ -760,7 +760,7 @@ Palang Book: วาดการ์ตูนเด็ก
 ภาพเคลื่อนไหวที่เสร็จแล้วจะถูกบันทึกเป็นวิดีโอในแอปรูปภาพ พร้อมแชร์ให้คนในครอบครัวได้เลย
 ผลงานทุกชิ้นรออยู่ที่หน้าหลัก ลูกจึงกลับมาวาดต่อจากที่ค้างไว้ได้ทุกเมื่อ
 ใช้ฟรี และมีสิทธิ์ใช้งานตลอดชีพสำหรับทุกอย่าง
-เวอร์ชันฟรีวาดตามเส้นได้ 3 ชุด เก็บผลงานได้ 3 ชิ้น นำเข้าวิดีโอได้ 1 ครั้ง วาดฟลิปบุ๊กเปล่าได้สูงสุด 10 หน้า และบันทึกเสียงได้สูงสุด 15 วินาที สิทธิ์ใช้งานตลอดชีพแบบจ่ายครั้งเดียวจะปลดล็อกทุกชุดวาดตามเส้น รวมถึงชุดใหม่ในอนาคต พร้อมผลงาน วิดีโอ จำนวนหน้า และเวลาบันทึกเสียงแบบไม่จำกัด และเอาการ์ด Palang Book ท้ายวิดีโอที่บันทึกออก ไม่ใช่การสมัครสมาชิก และใช้ร่วมกับการแชร์กับครอบครัวได้ หน้าจอการซื้อจะเปิดได้ก็ต่อเมื่อผู้ใหญ่ตอบคำถามสั้นๆ ถูกต้อง
+เวอร์ชันฟรีวาดตามเส้นได้ 3 ชุด เก็บผลงานได้ 3 ชิ้น นำเข้าวิดีโอได้ 1 ครั้ง และบันทึกเสียงได้สูงสุด 15 วินาที สิทธิ์ใช้งานตลอดชีพแบบจ่ายครั้งเดียวจะปลดล็อกทุกชุดวาดตามเส้น รวมถึงชุดใหม่ในอนาคต พร้อมผลงาน วิดีโอ และเวลาบันทึกเสียงแบบไม่จำกัด และเอาการ์ด Palang Book ท้ายวิดีโอที่บันทึกออก ไม่ใช่การสมัครสมาชิก และใช้ร่วมกับการแชร์กับครอบครัวได้ หน้าจอการซื้อจะเปิดได้ก็ต่อเมื่อผู้ใหญ่ตอบคำถามสั้นๆ ถูกต้อง
 
 ## vi
 
@@ -801,8 +801,8 @@ Mọi nút trong Palang Book đều là hình ảnh, nên ngay cả bé chưa bi
 Quả bóng nảy tưng tưng, chú thỏ nhảy chân sáo, chú chim bay lượn, chú cá bơi, đóa hoa nở, cánh bướm, chiếc xe đua, tên lửa cất cánh, chú ếch và chiếc chong chóng. Mỗi bộ có khoảng 20 trang nét mẫu, và tranh của trang trước hiện mờ phía dưới, giúp bé dễ vẽ tiếp trang sau cho khớp.
 Vẽ lên video của riêng bạn
 Thêm video bạn tự quay, video trong ứng dụng Ảnh hoặc liên kết tới một tệp video, rồi vẽ theo ngay trên đó. Khi ẩn nền, chỉ những cảnh bé đã vẽ mới được phát lần lượt trên nền giấy trắng sạch.
-Flipbook trắng
-Không cần nét mẫu, bé tự do vẽ trên giấy trắng rồi lật từng trang để làm flipbook của riêng mình.
+Sổ vẽ trống
+Không cần nét mẫu, bé tự do vẽ trên một trang giấy trắng. Tranh vẽ xong được lưu thành ảnh.
 Con dấu và màu sắc
 Trang trí bằng con dấu hình trái tim, hình tròn, hình vuông, hình tam giác, ngôi sao, bông hoa, ô tô và chú chim. Có ba cỡ con dấu, mười màu và ba cỡ cọ. Có cả cục tẩy và nút xóa sạch cả trang cùng lúc.
 Ghi giọng nói
@@ -811,7 +811,7 @@ Lưu vào Ảnh
 Hoạt hình hoàn thành được lưu thành video trong ứng dụng Ảnh, sẵn sàng chia sẻ với cả nhà.
 Mọi tác phẩm đều nằm trên màn hình chính, nên bé có thể vẽ tiếp bất cứ lúc nào.
 Dùng thử miễn phí, Gói trọn đời để mở mọi thứ
-Với bản miễn phí, bé có thể vẽ theo nét 3 bộ, lưu 3 tác phẩm, thêm 1 video, vẽ flipbook trắng tối đa 10 trang và ghi giọng nói tối đa 15 giây. Gói trọn đời mua một lần sẽ mở khóa mọi bộ vẽ theo nét, kể cả các bộ sắp ra mắt, cùng số lượng tác phẩm, video, trang và thời gian ghi âm không giới hạn, đồng thời bỏ thẻ Palang Book ở cuối video đã lưu. Đây không phải gói đăng ký và có thể dùng với Chia sẻ trong gia đình. Màn hình mua chỉ mở sau khi người lớn trả lời một câu hỏi nhanh.
+Với bản miễn phí, bé có thể vẽ theo nét 3 bộ, lưu 3 tác phẩm, thêm 1 video và ghi giọng nói tối đa 15 giây. Gói trọn đời mua một lần sẽ mở khóa mọi bộ vẽ theo nét, kể cả các bộ sắp ra mắt, cùng số lượng tác phẩm, video và thời gian ghi âm không giới hạn, đồng thời bỏ thẻ Palang Book ở cuối video đã lưu. Đây không phải gói đăng ký và có thể dùng với Chia sẻ trong gia đình. Màn hình mua chỉ mở sau khi người lớn trả lời một câu hỏi nhanh.
 
 ## cs
 
@@ -852,8 +852,8 @@ V Palang Book je každé tlačítko obrázek, takže si poradí i děti, které 
 Poskakující míč, skákající zajíček, létající ptáček, plavající rybka, rozkvétající květina, motýl, závodní auto, startující raketa, žába a větrník. Každá sada obsahuje asi 20 stránek s obrysy a obrázek z předchozí stránky slabě prosvítá, takže další kresbu snadno srovnáte.
 Kreslení přes vlastní videa
 Přidejte video, které jste natočili, video z aplikace Fotky nebo odkaz na videosoubor a obkreslujte přímo přes něj. Když pozadí skryjete, přehrají se jen scény, které dítě nakreslilo, jedna po druhé na čistě bílém papíru.
-Prázdné flipbooky
-Bez obrysů, volně na bílý papír – otáčejte stránku za stránkou a vytvořte si vlastní flipbook.
+Prázdný skicák
+Bez obrysů, volně na bílý papír. Hotový obrázek se uloží jako fotka.
 Razítka a barvy
 Ozdobte kresby razítky srdce, kruh, čtverec, trojúhelník, hvězda, květina, auto a ptáček. K dispozici jsou tři velikosti razítek, deset barev a tři tloušťky štětce. Najdete tu také gumu a tlačítko, které vymaže celou stránku najednou.
 Nahrávání hlasu
@@ -862,7 +862,7 @@ Uložení do Fotek
 Hotové animace se ukládají jako videa do aplikace Fotky a lze je snadno sdílet s rodinou.
 Všechna díla čekají na hlavní obrazovce, takže dítě může kdykoli pokračovat tam, kde skončilo.
 Zdarma na zkoušku, Doživotní přístup na všechno
-Zdarma můžete obkreslovat 3 sady, uložit 3 díla, přidat 1 video, kreslit prázdné flipbooky až na 10 stránek a nahrát hlas až na 15 sekund. Jednorázový Doživotní přístup odemkne všechny sady k obkreslování včetně budoucích, neomezený počet děl, videí, stránek i délku nahrávání a odstraní kartu Palang Book na konci uložených videí. Nejde o předplatné a funguje se Sdílením v rodině. Obrazovka nákupu se otevře, až když dospělý odpoví na krátkou otázku.
+Zdarma můžete obkreslovat 3 sady, uložit 3 díla, přidat 1 video a nahrát hlas až na 15 sekund. Jednorázový Doživotní přístup odemkne všechny sady k obkreslování včetně budoucích, neomezený počet děl i videí a neomezenou délku nahrávání a odstraní kartu Palang Book na konci uložených videí. Nejde o předplatné a funguje se Sdílením v rodině. Obrazovka nákupu se otevře, až když dospělý odpoví na krátkou otázku.
 
 ## da
 
@@ -903,8 +903,8 @@ Alle knapper i Palang Book er billeder, så selv børn, der endnu ikke kan læse
 En hoppende bold, en springende kanin, en flyvende fugl, en svømmende fisk, en blomst i fuldt flor, en sommerfugl, en racerbil, en raket på vej op, en frø og en vindmølle. Hvert sæt har omkring 20 sider med skabeloner, og forrige side skinner svagt igennem, så det er nemt at tegne den næste, så den passer.
 Tegn oven på dine egne videoer
 Hent en video, du selv har optaget, en fra appen Fotos eller et link til en videofil, og tegn direkte oven på den. Skjuler du baggrunden, afspilles kun de scener, barnet har tegnet, efter hinanden på rent hvidt papir.
-Tomme flipbøger
-Uden skabeloner kan barnet tegne frit på hvidt papir og bladre side for side for at lave sin helt egen flipbog.
+Tom skitsebog
+Uden skabeloner kan barnet tegne frit på et hvidt ark papir. Den færdige tegning gemmes som et foto.
 Stempler og farver
 Pynt med stempler som hjerte, cirkel, firkant, trekant, stjerne, blomst, bil og fugl. Der er tre stempelstørrelser, ti farver og tre penselstørrelser. Der er også et viskelæder og en knap, der rydder hele siden på én gang.
 Optag en stemme
@@ -913,7 +913,7 @@ Gem i Fotos
 Færdige animationer gemmes som videoer i appen Fotos, klar til at dele med familien.
 Alle værker venter på hovedskærmen, så barnet altid kan tegne videre, hvor det slap.
 Gratis at starte med, Livstidsadgang til alt
-Gratis kan barnet tegne efter 3 sæt, gemme 3 værker, hente 1 video, tegne tomme flipbøger på op til 10 sider og optage stemme i op til 15 sekunder. Et engangskøb af Livstidsadgang låser alle tegn efter-sæt op, også kommende, samt ubegrænsede værker, videoer, sider og optagetid, og fjerner Palang Book-kortet i slutningen af gemte videoer. Det er ikke et abonnement, og det virker med Familiedeling. Købsskærmen åbner først, når en voksen har besvaret et hurtigt spørgsmål.
+Gratis kan barnet tegne efter 3 sæt, gemme 3 værker, hente 1 video og optage stemme i op til 15 sekunder. Et engangskøb af Livstidsadgang låser alle tegn efter-sæt op, også kommende, samt ubegrænsede værker, videoer og optagetid, og fjerner Palang Book-kortet i slutningen af gemte videoer. Det er ikke et abonnement, og det virker med Familiedeling. Købsskærmen åbner først, når en voksen har besvaret et hurtigt spørgsmål.
 
 ## el
 
@@ -954,8 +954,8 @@ Palang Book: Παιδική ζωγραφική
 Μια μπάλα που αναπηδά, ένα λαγουδάκι που πηδά, ένα πουλί που πετά, ένα ψάρι που κολυμπά, ένα λουλούδι που ανθίζει, μια πεταλούδα, ένα αγωνιστικό αυτοκίνητο, ένας πύραυλος που απογειώνεται, ένας βάτραχος και ένας ανεμόμυλος. Κάθε σετ έχει περίπου 20 σελίδες με περιγράμματα και η προηγούμενη σελίδα διαφαίνεται αχνά, ώστε να ταιριάζει εύκολα η επόμενη ζωγραφιά.
 Ζωγράφισε πάνω στα δικά σου βίντεο
 Φέρτε ένα βίντεο που τραβήξατε, ένα από την εφαρμογή Φωτογραφίες ή έναν σύνδεσμο προς αρχείο βίντεο και ζωγραφίστε κατευθείαν πάνω του. Αν κρύψετε το φόντο, παίζονται μόνο οι σκηνές που ζωγράφισε το παιδί, η μία μετά την άλλη, σε καθαρό λευκό χαρτί.
-Λευκά flipbook
-Χωρίς περιγράμματα, ζωγραφίζει ελεύθερα σε λευκό χαρτί και γυρίζει σελίδα σελίδα για να φτιάξει το δικό του flipbook.
+Λευκό μπλοκ ζωγραφικής
+Χωρίς περιγράμματα, το παιδί ζωγραφίζει ελεύθερα σε ένα λευκό χαρτί. Η έτοιμη ζωγραφιά αποθηκεύεται ως φωτογραφία.
 Σφραγίδες και χρώματα
 Στολίστε με σφραγίδες καρδιάς, κύκλου, τετραγώνου, τριγώνου, αστεριού, λουλουδιού, αυτοκινήτου και πουλιού. Υπάρχουν τρία μεγέθη σφραγίδας, δέκα χρώματα και τρία πάχη πινέλου. Υπάρχουν ακόμη γόμα και ένα κουμπί που καθαρίζει όλη τη σελίδα με μία κίνηση.
 Εγγραφή φωνής
@@ -964,7 +964,7 @@ Palang Book: Παιδική ζωγραφική
 Οι έτοιμες κινούμενες εικόνες αποθηκεύονται ως βίντεο στην εφαρμογή Φωτογραφίες και μοιράζονται εύκολα με την οικογένεια.
 Όλα τα έργα περιμένουν στην αρχική οθόνη, ώστε το παιδί να συνεχίζει από εκεί που σταμάτησε.
 Δωρεάν για αρχή, Ισόβια πρόσβαση για όλα
-Δωρεάν, το παιδί μπορεί να ζωγραφίσει σε 3 σετ, να κρατήσει 3 έργα, να προσθέσει 1 βίντεο, να ζωγραφίσει λευκά flipbook έως 10 σελίδων και να ηχογραφήσει φωνή έως 15 δευτερόλεπτα. Η εφάπαξ Ισόβια πρόσβαση ξεκλειδώνει όλα τα σετ περιγραμμάτων, και τα μελλοντικά, καθώς και απεριόριστα έργα, βίντεο, σελίδες και χρόνο εγγραφής, και αφαιρεί την κάρτα Palang Book στο τέλος των αποθηκευμένων βίντεο. Δεν είναι συνδρομή και λειτουργεί με την Οικογενειακή κοινή χρήση. Η οθόνη αγοράς ανοίγει μόνο αφού ένας ενήλικας απαντήσει σε μια σύντομη ερώτηση.
+Δωρεάν, το παιδί μπορεί να ζωγραφίσει σε 3 σετ, να κρατήσει 3 έργα, να προσθέσει 1 βίντεο και να ηχογραφήσει φωνή έως 15 δευτερόλεπτα. Η εφάπαξ Ισόβια πρόσβαση ξεκλειδώνει όλα τα σετ περιγραμμάτων, και τα μελλοντικά, καθώς και απεριόριστα έργα, βίντεο και χρόνο εγγραφής, και αφαιρεί την κάρτα Palang Book στο τέλος των αποθηκευμένων βίντεο. Δεν είναι συνδρομή και λειτουργεί με την Οικογενειακή κοινή χρήση. Η οθόνη αγοράς ανοίγει μόνο αφού ένας ενήλικας απαντήσει σε μια σύντομη ερώτηση.
 
 ## fi
 
@@ -1005,8 +1005,8 @@ Palang Bookissa jokainen painike on kuva, joten pienikin pärjää, vaikka ei vi
 Pomppiva pallo, hyppivä pupu, lentävä lintu, uiva kala, puhkeava kukka, perhonen, kilpa-auto, taivaalle nouseva raketti, sammakko ja tuulimylly. Jokaisessa sarjassa on noin 20 sivua ääriviivoja, ja edellinen sivu häämöttää himmeänä, joten seuraavan kuvan saa helposti kohdalleen.
 Piirrä omien videoidesi päälle
 Tuo itse kuvattu video, video Kuvat-apista tai linkki videotiedostoon ja jäljennä suoraan sen päälle. Kun piilotat taustan, vain lapsen piirtämät kohtaukset toistuvat peräkkäin puhtaalla valkoisella paperilla.
-Tyhjät peukalokinot
-Ilman ääriviivoja voi piirtää vapaasti valkoiselle paperille ja kääntää sivu sivulta oman peukalokinon.
+Tyhjä luonnoskirja
+Ilman ääriviivoja voi piirtää vapaasti valkoiselle paperille. Valmis piirros tallentuu kuvana.
 Leimat ja värit
 Koristele leimoilla: sydän, ympyrä, neliö, kolmio, tähti, kukka, auto ja lintu. Leimoja on kolmea kokoa, värejä kymmenen ja siveltimiä kolmea paksuutta. Mukana ovat myös pyyhekumi ja painike, joka tyhjentää koko sivun kerralla.
 Äänen tallennus
@@ -1015,7 +1015,7 @@ Tallennus Kuviin
 Valmiit animaatiot tallentuvat videoina Kuvat-appiin, ja ne on helppo jakaa perheelle.
 Kaikki teokset odottavat päänäkymässä, joten lapsi voi jatkaa piirtämistä siitä, mihin jäi.
 Ilmainen alkuun, Elinikäinen käyttöoikeus kaikkeen
-Ilmaiseksi voi jäljentää 3 sarjaa, säilyttää 3 teosta, tuoda 1 videon, piirtää tyhjiä peukalokinoja enintään 10 sivun verran ja tallentaa ääntä enintään 15 sekuntia. Kertaostoksena tehtävä Elinikäinen käyttöoikeus avaa kaikki jäljennyssarjat tulevat mukaan lukien sekä rajattomasti teoksia, videoita, sivuja ja tallennusaikaa, ja poistaa Palang Book -kortin tallennettujen videoiden lopusta. Se ei ole tilaus, ja se toimii Perhejaon kanssa. Ostonäkymä aukeaa vasta, kun aikuinen on vastannut nopeaan kysymykseen.
+Ilmaiseksi voi jäljentää 3 sarjaa, säilyttää 3 teosta, tuoda 1 videon ja tallentaa ääntä enintään 15 sekuntia. Kertaostoksena tehtävä Elinikäinen käyttöoikeus avaa kaikki jäljennyssarjat tulevat mukaan lukien sekä rajattomasti teoksia, videoita ja tallennusaikaa, ja poistaa Palang Book -kortin tallennettujen videoiden lopusta. Se ei ole tilaus, ja se toimii Perhejaon kanssa. Ostonäkymä aukeaa vasta, kun aikuinen on vastannut nopeaan kysymykseen.
 
 ## id
 
@@ -1056,8 +1056,8 @@ Semua tombol di Palang Book berupa gambar, jadi anak yang belum bisa membaca pun
 Bola yang memantul, kelinci yang melompat, burung yang terbang, ikan yang berenang, bunga yang mekar, kupu-kupu, mobil balap, roket yang meluncur, katak, dan kincir angin. Setiap set berisi sekitar 20 halaman garis panduan, dan halaman sebelumnya tampak samar di bawahnya, sehingga gambar berikutnya mudah disejajarkan.
 Gambar di atas video Anda sendiri
 Masukkan video yang Anda rekam sendiri, video dari app Foto, atau tautan ke file video, lalu jiplak langsung di atasnya. Saat latar disembunyikan, hanya adegan yang digambar anak yang diputar berurutan di atas kertas putih bersih.
-Flipbook kosong
-Tanpa garis panduan, anak bebas menggambar di kertas putih lalu membalik halaman demi halaman untuk membuat flipbook buatannya sendiri.
+Buku sketsa kosong
+Tanpa garis panduan, anak bebas menggambar di selembar kertas putih. Gambar yang selesai disimpan sebagai foto.
 Stempel dan warna
 Hias dengan stempel hati, lingkaran, persegi, segitiga, bintang, bunga, mobil, dan burung. Ada tiga ukuran stempel, sepuluh warna, dan tiga ukuran kuas. Tersedia juga penghapus dan tombol untuk membersihkan seluruh halaman sekaligus.
 Rekam suara
@@ -1066,7 +1066,7 @@ Simpan ke Foto
 Animasi yang sudah jadi disimpan sebagai video di app Foto, siap dibagikan ke seluruh keluarga.
 Semua karya menunggu di layar utama, sehingga anak bisa melanjutkan menggambar kapan saja.
 Gratis untuk mulai, Akses Seumur Hidup untuk semuanya
-Gratis, anak bisa menjiplak 3 set, menyimpan 3 karya, memasukkan 1 video, menggambar flipbook kosong hingga 10 halaman, dan merekam suara hingga 15 detik. Akses Seumur Hidup sekali beli membuka semua set jiplakan, termasuk yang akan datang, plus karya, video, halaman, dan waktu rekam tanpa batas, serta menghapus kartu Palang Book di akhir video yang disimpan. Ini bukan langganan dan bisa dipakai dengan Berbagi Keluarga. Layar pembelian baru terbuka setelah orang dewasa menjawab pertanyaan singkat.
+Gratis, anak bisa menjiplak 3 set, menyimpan 3 karya, memasukkan 1 video, dan merekam suara hingga 15 detik. Akses Seumur Hidup sekali beli membuka semua set jiplakan, termasuk yang akan datang, plus karya, video, dan waktu rekam tanpa batas, serta menghapus kartu Palang Book di akhir video yang disimpan. Ini bukan langganan dan bisa dipakai dengan Berbagi Keluarga. Layar pembelian baru terbuka setelah orang dewasa menjawab pertanyaan singkat.
 
 ## nb
 
@@ -1107,8 +1107,8 @@ Alle knappene i Palang Book er bilder, så selv barn som ikke kan lese ennå, ko
 En sprettende ball, en hoppende kanin, en flygende fugl, en svømmende fisk, en blomst som springer ut, en sommerfugl, en racerbil, en rakett som tar av, en frosk og en vindmølle. Hvert sett har rundt 20 sider med skisser, og forrige side skinner svakt gjennom, så det er enkelt å få neste tegning til å passe.
 Tegn oppå dine egne videoer
 Hent inn en video du har tatt opp selv, en fra Bilder-appen eller en lenke til en videofil, og tegn rett oppå. Skjuler du bakgrunnen, spilles bare scenene barnet har tegnet av etter hverandre på rent hvitt papir.
-Tomme flipbooker
-Uten skisser kan barnet tegne fritt på hvitt papir og bla side for side for å lage sin helt egen flipbook.
+Tom skissebok
+Uten skisser kan barnet tegne fritt på et hvitt ark. Den ferdige tegningen lagres som et bilde.
 Stempler og farger
 Pynt med stempler som hjerte, sirkel, firkant, trekant, stjerne, blomst, bil og fugl. Det er tre stempelstørrelser, ti farger og tre penselstørrelser. Det finnes også viskelær og en knapp som tømmer hele siden på én gang.
 Ta opp stemme
@@ -1117,7 +1117,7 @@ Lagre i Bilder
 Ferdige animasjoner lagres som videoer i Bilder-appen, klare til å deles med familien.
 Alle verkene venter på hovedskjermen, så barnet kan fortsette å tegne der det slapp.
 Gratis å starte, Livstidstilgang til alt
-Gratis kan barnet tegne etter 3 sett, lagre 3 verk, hente inn 1 video, tegne tomme flipbooker på opptil 10 sider og ta opp stemme i opptil 15 sekunder. Livstidstilgang, et engangskjøp, låser opp alle tegn etter-sett, også kommende, pluss ubegrenset med verk, videoer, sider og opptakstid, og fjerner Palang Book-kortet på slutten av lagrede videoer. Det er ikke et abonnement, og det fungerer med Familiedeling. Kjøpsskjermen åpnes først når en voksen har svart på et raskt spørsmål.
+Gratis kan barnet tegne etter 3 sett, lagre 3 verk, hente inn 1 video og ta opp stemme i opptil 15 sekunder. Livstidstilgang, et engangskjøp, låser opp alle tegn etter-sett, også kommende, pluss ubegrenset med verk, videoer og opptakstid, og fjerner Palang Book-kortet på slutten av lagrede videoer. Det er ikke et abonnement, og det fungerer med Familiedeling. Kjøpsskjermen åpnes først når en voksen har svart på et raskt spørsmål.
 
 ## nl
 
@@ -1158,8 +1158,8 @@ Elke knop in Palang Book is een plaatje, dus ook kinderen die nog niet kunnen le
 Een stuiterende bal, een huppelend konijn, een vliegende vogel, een zwemmende vis, een bloeiende bloem, een vlinder, een racewagen, een raket die opstijgt, een kikker en een windmolen. Elke set heeft zo’n 20 voorbeeldpagina’s en de vorige pagina schemert zwak door, zodat de volgende tekening makkelijk aansluit.
 Teken over je eigen video’s
 Voeg een zelf opgenomen video toe, een video uit de Foto’s-app of een link naar een videobestand en trek er direct overheen. Verberg je de achtergrond, dan worden alleen de scènes die je kind tekende na elkaar afgespeeld op schoon wit papier.
-Lege flipboeken
-Zonder voorbeelden tekent je kind vrij op wit papier en bladert pagina voor pagina om een eigen flipboek te maken.
+Leeg schetsboek
+Zonder voorbeelden tekent je kind vrij op een wit vel papier. De tekening wordt als foto bewaard.
 Stempels en kleuren
 Versier met stempels van een hart, cirkel, vierkant, driehoek, ster, bloem, auto en vogel. Er zijn drie stempelformaten, tien kleuren en drie kwastdiktes. Ook zijn er een gum en een knop die de hele pagina in één keer wist.
 Stem opnemen
@@ -1168,7 +1168,7 @@ Bewaren in Foto’s
 Voltooide animaties worden als video bewaard in de Foto’s-app, klaar om met het hele gezin te delen.
 Elk kunstwerk wacht op het hoofdscherm, zodat je kind altijd verder kan tekenen waar het gebleven was.
 Gratis beginnen, Levenslange toegang voor alles
-Gratis kan je kind 3 sets overtrekken, 3 kunstwerken bewaren, 1 video toevoegen, lege flipboeken tekenen tot 10 pagina’s en stem opnemen tot 15 seconden. Eenmalige Levenslange toegang ontgrendelt alle overtreksets, ook toekomstige, plus onbeperkt kunstwerken, video’s, pagina’s en opnametijd, en haalt de Palang Book-kaart aan het eind van bewaarde video’s weg. Het is geen abonnement en werkt met Delen met gezin. Het aankoopscherm opent pas nadat een volwassene een korte vraag heeft beantwoord.
+Gratis kan je kind 3 sets overtrekken, 3 kunstwerken bewaren, 1 video toevoegen en stem opnemen tot 15 seconden. Eenmalige Levenslange toegang ontgrendelt alle overtreksets, ook toekomstige, plus onbeperkt kunstwerken, video’s en opnametijd, en haalt de Palang Book-kaart aan het eind van bewaarde video’s weg. Het is geen abonnement en werkt met Delen met gezin. Het aankoopscherm opent pas nadat een volwassene een korte vraag heeft beantwoord.
 
 ## pl
 
@@ -1209,8 +1209,8 @@ W Palang Book każdy przycisk jest obrazkiem, więc nawet dzieci, które jeszcze
 Podskakująca piłka, skaczący króliczek, lecący ptaszek, pływająca rybka, rozkwitający kwiat, motyl, samochód wyścigowy, startująca rakieta, żaba i wiatraczek. W każdym zestawie jest około 20 stron z konturami, a poprzednia strona delikatnie prześwituje, więc łatwo dopasować następny rysunek.
 Rysuj po własnych filmach
 Dodaj własnoręcznie nagrany film, film z aplikacji Zdjęcia albo link do pliku wideo i obrysowuj prosto po nim. Gdy ukryjesz tło, odtwarzane są tylko sceny narysowane przez dziecko, jedna po drugiej, na czystej białej kartce.
-Puste flipbooki
-Bez konturów dziecko rysuje swobodnie na białej kartce i przewraca strona po stronie, by stworzyć własny flipbook.
+Pusty szkicownik
+Bez konturów dziecko rysuje swobodnie na białej kartce. Gotowy rysunek zapisuje się jako zdjęcie.
 Pieczątki i kolory
 Ozdabiaj pieczątkami: serce, kółko, kwadrat, trójkąt, gwiazdka, kwiatek, auto i ptaszek. Są trzy rozmiary pieczątek, dziesięć kolorów i trzy grubości pędzla. Jest też gumka i przycisk, który czyści całą stronę naraz.
 Nagrywanie głosu
@@ -1219,7 +1219,7 @@ Zapis w Zdjęciach
 Gotowe animacje zapisują się jako filmy w aplikacji Zdjęcia, gotowe do pokazania całej rodzinie.
 Wszystkie prace czekają na ekranie głównym, więc dziecko zawsze może wrócić do rysowania tam, gdzie skończyło.
 Za darmo na start, Dostęp na zawsze do wszystkiego
-Za darmo dziecko może obrysowywać 3 zestawy, przechowywać 3 prace, dodać 1 film, rysować w pustych flipbookach do 10 stron i nagrywać głos do 15 sekund. Jednorazowy Dostęp na zawsze odblokowuje wszystkie zestawy do obrysowania, także przyszłe, oraz nielimitowane prace, filmy, strony i czas nagrywania, a także usuwa kartę Palang Book na końcu zapisanych filmów. To nie subskrypcja i działa z Rodziną. Ekran zakupu otwiera się dopiero po tym, jak dorosły odpowie na krótkie pytanie.
+Za darmo dziecko może obrysowywać 3 zestawy, przechowywać 3 prace, dodać 1 film i nagrywać głos do 15 sekund. Jednorazowy Dostęp na zawsze odblokowuje wszystkie zestawy do obrysowania, także przyszłe, oraz nielimitowane prace, filmy i czas nagrywania, a także usuwa kartę Palang Book na końcu zapisanych filmów. To nie subskrypcja i działa z Rodziną. Ekran zakupu otwiera się dopiero po tym, jak dorosły odpowie na krótkie pytanie.
 
 ## sv
 
@@ -1260,8 +1260,8 @@ I Palang Book är varje knapp en bild, så även barn som inte kan läsa än kom
 En studsande boll, en hoppande kanin, en flygande fågel, en simmande fisk, en blomma som slår ut, en fjäril, en racerbil, en raket som lyfter, en groda och en vindsnurra. Varje set har cirka 20 sidor med förlagor, och föregående sida skymtar svagt igenom, så det är lätt att få nästa teckning att passa.
 Rita ovanpå dina egna videor
 Hämta in en video du spelat in själv, en från appen Bilder eller en länk till en videofil och rita av direkt ovanpå. Döljer du bakgrunden spelas bara de scener barnet ritat upp efter varandra på rent vitt papper.
-Tomma flipbooks
-Utan förlagor ritar barnet fritt på vitt papper och bläddrar sida för sida för att skapa sin alldeles egna flipbook.
+Tomt skissblock
+Utan förlagor ritar barnet fritt på ett vitt papper. Den färdiga teckningen sparas som en bild.
 Stämplar och färger
 Dekorera med stämplar som hjärta, cirkel, fyrkant, triangel, stjärna, blomma, bil och fågel. Det finns tre stämpelstorlekar, tio färger och tre penselstorlekar. Det finns också suddgummi och en knapp som rensar hela sidan på en gång.
 Spela in röst
@@ -1270,7 +1270,7 @@ Spara i Bilder
 Färdiga animationer sparas som videor i appen Bilder, redo att delas med familjen.
 Alla verk väntar på startskärmen, så barnet kan alltid rita vidare där det slutade.
 Gratis att börja med, Livstidsåtkomst till allt
-Gratis kan barnet rita av 3 set, spara 3 verk, hämta in 1 video, rita tomma flipbooks på upp till 10 sidor och spela in röst i upp till 15 sekunder. Livstidsåtkomst, ett engångsköp, låser upp alla rita av-set, även kommande, samt obegränsat med verk, videor, sidor och inspelningstid, och tar bort Palang Book-kortet i slutet av sparade videor. Det är ingen prenumeration och fungerar med Familjedelning. Köpskärmen öppnas först när en vuxen har svarat på en snabb fråga.
+Gratis kan barnet rita av 3 set, spara 3 verk, hämta in 1 video och spela in röst i upp till 15 sekunder. Livstidsåtkomst, ett engångsköp, låser upp alla rita av-set, även kommande, samt obegränsat med verk, videor och inspelningstid, och tar bort Palang Book-kortet i slutet av sparade videor. Det är ingen prenumeration och fungerar med Familjedelning. Köpskärmen öppnas först när en vuxen har svarat på en snabb fråga.
 
 ## tr
 
@@ -1311,8 +1311,8 @@ Palang Book'ta her düğme bir resimdir; bu yüzden henüz okuma bilmeyen çocuk
 Zıplayan bir top, hoplayan bir tavşan, uçan bir kuş, yüzen bir balık, açan bir çiçek, bir kelebek, bir yarış arabası, havalanan bir roket, bir kurbağa ve bir rüzgâr gülü. Her sette yaklaşık 20 kılavuz sayfa bulunur; önceki sayfa hafifçe görünür, bu yüzden sıradaki çizimi hizalamak kolaydır.
 Kendi videolarınızın üzerine çizin
 Kendi çektiğiniz bir videoyu, Fotoğraflar uygulamasından bir videoyu veya bir video dosyasının bağlantısını getirin ve doğrudan üstünden çizin. Arka planı gizlerseniz yalnızca çocuğun çizdiği sahneler, temiz beyaz kâğıt üzerinde art arda oynatılır.
-Boş flipbook'lar
-Kılavuz olmadan beyaz kâğıda serbestçe çizilir, sayfa sayfa çevrilerek kendi flipbook'unu oluşturur.
+Boş eskiz defteri
+Kılavuz olmadan beyaz bir kâğıda serbestçe çizilir. Biten resim fotoğraf olarak kaydedilir.
 Damgalar ve renkler
 Kalp, daire, kare, üçgen, yıldız, çiçek, araba ve kuş damgalarıyla süsleyin. Üç damga boyutu, on renk ve üç fırça kalınlığı vardır. Ayrıca silgi ve tüm sayfayı tek seferde temizleyen bir düğme bulunur.
 Ses kaydı
@@ -1321,7 +1321,7 @@ Fotoğraflar'a kaydet
 Tamamlanan animasyonlar Fotoğraflar uygulamasına video olarak kaydedilir ve tüm aileyle paylaşılmaya hazırdır.
 Tüm çalışmalar ana ekranda bekler, böylece çocuk istediği zaman kaldığı yerden çizmeye devam edebilir.
 Başlamak ücretsiz, her şey için Ömür Boyu Erişim
-Ücretsiz olarak 3 set üzerinden çizilebilir, 3 çalışma saklanabilir, 1 video getirilebilir, boş flipbook'lara en fazla 10 sayfa çizilebilir ve en fazla 15 saniye ses kaydedilebilir. Tek seferlik Ömür Boyu Erişim, gelecekte çıkacaklar dâhil tüm üzerinden çizme setlerini ve sınırsız çalışma, video, sayfa ile kayıt süresini açar, ayrıca kaydedilen videoların sonundaki Palang Book kartını kaldırır. Abonelik değildir ve Aile Paylaşımı ile çalışır. Satın alma ekranı yalnızca bir yetişkin kısa bir soruyu yanıtladıktan sonra açılır.
+Ücretsiz olarak 3 set üzerinden çizilebilir, 3 çalışma saklanabilir, 1 video getirilebilir ve en fazla 15 saniye ses kaydedilebilir. Tek seferlik Ömür Boyu Erişim, gelecekte çıkacaklar dâhil tüm üzerinden çizme setlerini ve sınırsız çalışma, video ile kayıt süresini açar, ayrıca kaydedilen videoların sonundaki Palang Book kartını kaldırır. Abonelik değildir ve Aile Paylaşımı ile çalışır. Satın alma ekranı yalnızca bir yetişkin kısa bir soruyu yanıtladıktan sonra açılır.
 
 ## ar
 
@@ -1366,8 +1366,8 @@ Palang Book: رسم متحرك للأطفال
 ارسم فوق فيديوهاتك
 أحضر فيديو صوّرته، أو فيديو من تطبيق الصور، أو رابطًا لملف فيديو، وتتبّع فوقه مباشرة. أخفِ الخلفية فلا يُعرض إلا ما رسمه طفلك، مشهدًا بعد مشهد على ورق أبيض نظيف.
 
-دفاتر متحركة فارغة
-بلا خطوط جاهزة، يرسم طفلك بحرية على ورق أبيض ويقلب الصفحة تلو الأخرى ليصنع دفتره المتحرك الخاص.
+دفتر رسم فارغ
+بلا خطوط جاهزة، يرسم طفلك بحرية على ورقة بيضاء. وتُحفظ الرسمة المكتملة كصورة.
 
 الأختام والألوان
 زيّن الرسمة بأختام القلب والدائرة والمربع والمثلث والنجمة والزهرة والسيارة والطائر. ثلاثة أحجام للأختام، وعشرة ألوان، وثلاثة أحجام للفرشاة، مع ممحاة وزر يمسح الصفحة كلها دفعة واحدة.
@@ -1381,7 +1381,7 @@ Palang Book: رسم متحرك للأطفال
 كل الأعمال محفوظة في الشاشة الرئيسية، فيكمل طفلك من حيث توقف متى شاء.
 
 ابدأ مجانًا، والوصول الدائم يفتح كل شيء
-مجانًا: 3 مجموعات للتتبّع، والاحتفاظ بـ 3 أعمال، وإحضار فيديو واحد، ودفاتر فارغة حتى 10 صفحات، وتسجيل صوت حتى 15 ثانية. دفعة واحدة للوصول الدائم تفتح كل مجموعات التتبّع بما فيها القادمة، وأعمالًا وفيديوهات وصفحات ووقت تسجيل بلا حدود، وتزيل بطاقة Palang Book من نهاية الفيديوهات المحفوظة. ليس اشتراكًا، ويعمل مع المشاركة العائلية. لا تُفتح شاشة الشراء إلا بعد أن يجيب شخص كبير عن سؤال قصير.
+مجانًا: 3 مجموعات للتتبّع، والاحتفاظ بـ 3 أعمال، وإحضار فيديو واحد، وتسجيل صوت حتى 15 ثانية. دفعة واحدة للوصول الدائم تفتح كل مجموعات التتبّع بما فيها القادمة، وأعمالًا وفيديوهات ووقت تسجيل بلا حدود، وتزيل بطاقة Palang Book من نهاية الفيديوهات المحفوظة. ليس اشتراكًا، ويعمل مع المشاركة العائلية. لا تُفتح شاشة الشراء إلا بعد أن يجيب شخص كبير عن سؤال قصير.
 
 ## 손쉬운 사용
 

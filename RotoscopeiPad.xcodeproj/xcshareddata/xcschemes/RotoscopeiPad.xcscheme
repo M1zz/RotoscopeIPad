@@ -41,6 +41,16 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
+               BlueprintIdentifier = "E5A100000000000000000E40"
+               BuildableName = "RotoscopeiPadTests.xctest"
+               BlueprintName = "RotoscopeiPadTests"
+               ReferencedContainer = "container:RotoscopeiPad.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
                BlueprintIdentifier = "EC914B66FF7C0B9DED73E96A"
                BuildableName = "RotoscopeiPadUITests.xctest"
                BlueprintName = "RotoscopeiPadUITests"

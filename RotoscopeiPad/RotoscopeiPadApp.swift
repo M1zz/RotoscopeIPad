@@ -9,6 +9,10 @@ struct RotoscopeiPadApp: App {
     @Environment(\.scenePhase) private var scenePhase
 
     init() {
+        #if DEBUG
+        // UI tests: every test starts like a new install (`-UITestFresh`).
+        if ProcessInfo.processInfo.arguments.contains("-UITestFresh") { Self.eraseEverything() }
+        #endif
         // 실행 기록·크래시 진단·익명 사용 통계·원격 킬스위치를 한 번에 켠다 (registerLaunch 포함).
         LeeoKit.bootstrap(RotoscopeiPadSpec.self, flags: PalangFlag.self)
         // Before anything is created: works already on disk mean this iPad
@@ -39,6 +43,17 @@ struct RotoscopeiPadApp: App {
                 .environment(\.locale, .app)
         }
     }
+
+    #if DEBUG
+    private static func eraseEverything() {
+        let files = FileManager.default
+        let documents = files.urls(for: .documentDirectory, in: .userDomainMask)[0]
+        for item in (try? files.contentsOfDirectory(at: documents, includingPropertiesForKeys: nil)) ?? [] {
+            try? files.removeItem(at: item)
+        }
+        UserDefaults.standard.removePersistentDomain(forName: Bundle.main.bundleIdentifier!)
+    }
+    #endif
 
     private func onReturn(_: ScenePhase, to phase: ScenePhase) {
         if phase == .active { Task { await syncLatch() } }

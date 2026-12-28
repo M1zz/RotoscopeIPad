@@ -2,9 +2,9 @@ import AppIntents
 import SwiftUI
 import LeeoKit
 
-/// Icon-only home screen on the night stage, in three rows, each marked by
+/// Icon-only home screen on the night stage, in four rows, each marked by
 /// one picture instead of a word:
-/// my drawings (new paper first) · trace-along sets · draw over a video.
+/// my drawings (new paper first) · coloring · trace-along sets · draw over a video.
 /// The last two are flipbooks, which a grown-up opens in Settings.
 struct HomeView: View {
     @EnvironmentObject var project: RotoProject
@@ -16,15 +16,18 @@ struct HomeView: View {
     @State private var lock: LockReason?
     /// Off: just the sketchbook. A grown-up opens flipbooks in Settings.
     @AppStorage(Flipbooks.key) private var flipbooksOpen = true
+    /// 색칠 놀이: the picture being colored.
+    @State private var coloring: ColoringPicture?
 
     /// Sizes that follow the screen (iPad either way up, or a phone): the
-    /// three rows grow to fill the height, so everything is as big as a
+    /// rows grow to fill the height, so everything is as big as a
     /// small hand could want and no stage is left empty below.
     struct Metrics: Equatable {
         static let rowSpacing: CGFloat = 28
         static let markHeight: CGFloat = 34
         static let markSpacing: CGFloat = 12
         static let bottom: CGFloat = 24
+        static let coloring = CGSize(width: 160, height: 120)
 
         let pad: CGFloat
         let gap: CGFloat
@@ -50,8 +53,9 @@ struct HomeView: View {
                 let rows = CGFloat((sets + columns - 1) / columns)
                 return rows * w * 0.75 + max(rows - 1, 0) * g
             }
-            // Everything but the cards: three marks, the space between rows, the bottom.
-            let chrome = 3 * (Self.markHeight + Self.markSpacing) + 2 * Self.rowSpacing + Self.bottom
+            // Everything but the cards: four marks, the coloring row, the space between rows, the bottom.
+            let chrome = 4 * (Self.markHeight + Self.markSpacing) + 3 * Self.rowSpacing + Self.bottom
+                + Self.coloring.height
             // The fewest columns (the biggest cards) that still leave room for the other rows.
             let fallback = phone ? 3 : 5
             let columns = (2...fallback).first {
@@ -73,6 +77,7 @@ struct HomeView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: Metrics.rowSpacing) {
                     section("pencil.and.scribble", m) { mine(m) }
+                    section("paintpalette.fill", m) { coloringRow(m) }
                     if flipbooksOpen {
                         section("pencil.tip.crop.circle.badge.plus", m) { traceGrid(m) }
                         section("movieclapper.fill", m) { videoRow(m) }
@@ -93,6 +98,7 @@ struct HomeView: View {
         .sheet(item: $lock) { reason in
             UnlockSheet(reason: reason)
         }
+        .fullScreenCover(item: $coloring) { ColoringView(picture: $0) }
         .fullScreenCover(isPresented: $project.showCameraPicker) {
             CameraVideoPicker(isPresented: $project.showCameraPicker,
                               onPick: { url in project.load(url: url) })
@@ -182,6 +188,19 @@ struct HomeView: View {
         }
     }
 
+    /// Coloring: six pictures for the youngest, open even when flipbooks are closed.
+    private func coloringRow(_ m: Metrics) -> some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: m.gap) {
+                ForEach(ColoringPicture.all) { picture in
+                    coloringCard(picture)
+                        .frame(width: Metrics.coloring.width, height: Metrics.coloring.height)
+                }
+            }
+            .padding(.horizontal, m.pad)
+        }
+    }
+
     /// Trace along: every guide set. A locked one is dimmed and wears a lock.
     private func traceGrid(_ m: Metrics) -> some View {
         LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: m.gap), count: m.traceColumns),
@@ -226,6 +245,13 @@ struct HomeView: View {
         }
         .frame(height: m.pillHeight)
         .padding(.horizontal, m.pad)
+    }
+
+    private func coloringCard(_ picture: ColoringPicture) -> some View {
+        let locked = !store.gate.allows(FreeTier.coloringKey)
+        return ColoringCard(picture: picture, locked: locked) {
+            if locked { lock = .coloring } else { coloring = picture }
+        }
     }
 
     // MARK: - Free tier
@@ -309,8 +335,7 @@ struct HomeView: View {
                 if let thumb = preset.thumbnail {
                     Image(uiImage: thumb)
                         .resizable()
-                        .aspectRatio(contentMode: .fit)
-                        .padding(10)
+                        .aspectRatio(contentMode: .fill)
                 }
             }
             .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))

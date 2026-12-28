@@ -8,8 +8,10 @@ struct CameraVideoPicker: UIViewControllerRepresentable {
     @Binding var isPresented: Bool
     var onPick: (URL) -> Void
 
+    /// A camera that only takes photos doesn't count: asking it for a movie crashes.
     static var isAvailable: Bool {
         UIImagePickerController.isSourceTypeAvailable(.camera)
+            && UIImagePickerController.availableMediaTypes(for: .camera)?.contains(UTType.movie.identifier) == true
     }
 
     func makeCoordinator() -> Coordinator { Coordinator(self) }

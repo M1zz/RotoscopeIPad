@@ -18,6 +18,8 @@ struct LegacyHomeView: View {
     @State private var lock: LockReason?
     /// Off: just the sketchbook. A grown-up opens flipbooks in Settings.
     @AppStorage(Flipbooks.key) private var flipbooksOpen = true
+    /// 색칠 놀이: the picture being colored.
+    @State private var coloring: ColoringPicture?
 
     /// Everything shown on the home grid, in display order.
     private enum Item: Identifiable {
@@ -27,6 +29,7 @@ struct LegacyHomeView: View {
         case blank             // 빈 화면: empty white flipbook, no video
         case together          // 같이 그리기: join a work open on a nearby device
         case picture(URL)      // a grown-up's picture to draw over
+        case coloring(ColoringPicture)   // 색칠 놀이: tap to fill
         case preset(GuidePreset)
         case project(URL)
 
@@ -38,6 +41,7 @@ struct LegacyHomeView: View {
             case .blank: return "blank"
             case .together: return "together"
             case .picture(let url): return "picture-\(url.path)"
+            case .coloring(let p): return "coloring-\(p.id)"
             case .preset(let p): return "preset-\(p.id)"
             case .project(let url): return url.path
             }
@@ -46,11 +50,14 @@ struct LegacyHomeView: View {
 
     private var items: [Item] {
         var list: [Item] = [.blank, .together] + pictures.map { .picture($0) }
+        if !flipbooksOpen { list += ColoringPicture.all.map { .coloring($0) } }
         if flipbooksOpen {
             if CameraVideoPicker.isAvailable { list.append(.camera) }
             list.append(.video)
             // Remote kill switch: the link card can be hidden without an update.
             if LeeoRemoteFlags.isEnabled(PalangFlag.videoLinkImport) { list.append(.link) }
+            // For the youngest, so it comes before the sets to trace.
+            list += ColoringPicture.all.map { .coloring($0) }
             list += PresetLibrary.all.map { .preset($0) }
         }
         list += projects.map { .project($0) }
@@ -104,6 +111,7 @@ struct LegacyHomeView: View {
         .sheet(item: $lock) { reason in
             UnlockSheet(reason: reason)
         }
+        .fullScreenCover(item: $coloring) { ColoringView(picture: $0) }
         .fullScreenCover(isPresented: $project.showCameraPicker) {
             CameraVideoPicker(isPresented: $project.showCameraPicker,
                               onPick: { url in project.load(url: url) })
@@ -191,6 +199,8 @@ struct LegacyHomeView: View {
             }
             .buttonStyle(.plain)
             .accessibilityLabel(Text("그림 위에 그리기"))
+        case .coloring(let picture):
+            coloringCard(picture)
         case .preset(let preset):
             let locked = !FreeTier.isFree(preset) && !store.gate.allows(FreeTier.premiumPresetKey)
             Button {
@@ -220,6 +230,13 @@ struct LegacyHomeView: View {
                     Label("지우기", systemImage: "trash")
                 }
             }
+        }
+    }
+
+    private func coloringCard(_ picture: ColoringPicture) -> some View {
+        let locked = !store.gate.allows(FreeTier.coloringKey)
+        return ColoringCard(picture: picture, locked: locked) {
+            if locked { lock = .coloring } else { coloring = picture }
         }
     }
 
@@ -318,8 +335,7 @@ struct LegacyHomeView: View {
                     if let thumb = preset.thumbnail {
                         Image(uiImage: thumb)
                             .resizable()
-                            .aspectRatio(contentMode: .fit)
-                            .padding(10)
+                            .aspectRatio(contentMode: .fill)
                     }
                 }
             if locked {

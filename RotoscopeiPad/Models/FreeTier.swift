@@ -26,9 +26,11 @@ enum FreeTier {
     static let premiumPresetKey = "premiumPreset"
     /// Opening a room to draw together (joining one is free).
     static let togetherKey = "together"
+    /// 색칠 놀이: tap-to-fill pictures for the youngest.
+    static let coloringKey = "coloring"
 
     /// Guide sets anyone can trace. The rest show a lock.
-    static let freePresetIDs: Set<String> = ["01_ball", "02_bunny", "05_flower"]
+    static let freePresetIDs: Set<String> = ["01_ball_2", "02_bunny_2", "05_flower_2"]
 
     static func isFree(_ preset: GuidePreset) -> Bool {
         freePresetIDs.contains(preset.id)
@@ -103,7 +105,7 @@ enum FreeTier {
 
 /// Why the unlock sheet came up — picks the icon and the line the parent reads.
 enum LockReason: String, Identifiable {
-    case projects, presets, video, recording, together, general
+    case projects, presets, video, recording, together, coloring, general
 
     var id: String { rawValue }
 
@@ -115,6 +117,7 @@ enum LockReason: String, Identifiable {
         case .video:     return "video.fill"
         case .recording: return "mic.fill"
         case .together:  return "person.2.fill"
+        case .coloring:  return "paintpalette.fill"
         case .general:   return "star.fill"
         }
     }
@@ -133,7 +136,7 @@ enum LockReason: String, Identifiable {
             return String(localized: "무료로는 목소리를 \(limits[FreeTier.recordSecondsKey] ?? 0)초까지 녹음할 수 있어요.", locale: .app)
         case .together:
             return String(localized: "근처 기기와 같이 그리기는 이용권으로 열려요.")
-        case .general:
+        case .coloring, .general:
             return String(localized: "한 번 결제로 팔랑북의 모든 기능을 계속 쓸 수 있어요.")
         }
     }

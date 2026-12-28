@@ -86,7 +86,7 @@ final class PaletteAndFreeTierTests: XCTestCase {
     }
 
     func testEveryLockReasonHasAPictureAndAMessage() {
-        for reason in [LockReason.projects, .presets, .video, .recording, .general] {
+        for reason in [LockReason.projects, .presets, .video, .recording, .coloring, .general] {
             XCTAssertFalse(reason.icon.isEmpty)
             XCTAssertFalse(reason.message.isEmpty)
         }
@@ -98,6 +98,74 @@ final class PaletteAndFreeTierTests: XCTestCase {
 final class TraceSetShortcutTests: XCTestCase {
     func testEveryNameMatchesABundledSet() {
         let bundled = Set(PresetLibrary.all.map(\.id))
-        XCTAssertEqual(Set(TraceSet.allCases.map(\.rawValue)), bundled)
+        XCTAssertEqual(Set(TraceSet.allCases.map(\.presetID)), bundled)
+    }
+}
+
+/// 예전 그림으로 시작한 작품은 그 그림 위에서 계속 열린다.
+@MainActor
+final class RetiredPresetTests: XCTestCase {
+    func testWorksOnTheFirstEditionKeepTheirGuides() throws {
+        for set in TraceSet.allCases {
+            let old = try XCTUnwrap(PresetLibrary.preset(id: set.rawValue), set.rawValue)
+            let new = try XCTUnwrap(PresetLibrary.preset(id: set.presetID), set.presetID)
+            XCTAssertEqual(old.frameURLs.count, 20)
+            XCTAssertEqual(new.frameURLs.count, 20)
+            XCTAssertEqual(old.pageOpacity, 1)
+            XCTAssertLessThan(new.pageOpacity, 1)
+            XCTAssertFalse(PresetLibrary.all.contains { $0.id == set.rawValue })
+        }
+    }
+}
+
+/// 색칠 놀이
+@MainActor
+final class ColoringTests: XCTestCase {
+    private func shelf(_ name: String = #function) -> ColoringShelf {
+        let defaults = UserDefaults(suiteName: name)!
+        defaults.removePersistentDomain(forName: name)
+        return ColoringShelf(defaults: defaults)
+    }
+
+    func testColoringIsInThePass() {
+        XCTAssertFalse(LeeoGate(policy: RotoscopeiPadSpec.gate, hasPro: false, isTrialActive: false).allows(FreeTier.coloringKey))
+    }
+
+    /// Every area can be reached with a finger: none is buried under another.
+    func testEveryAreaCanBeTapped() {
+        XCTAssertEqual(ColoringPicture.all.count, 6)
+        for picture in ColoringPicture.all {
+            var reached = Set<Int>()
+            for x in stride(from: -50.0, to: 50, by: 1) {
+                for y in stride(from: -50.0, to: 50, by: 1) {
+                    if let i = picture.cell(at: CGPoint(x: x, y: y), forgiving: false) { reached.insert(i) }
+                }
+            }
+            XCTAssertEqual(reached, Set(picture.cells.indices), picture.id)
+        }
+    }
+
+    func testFillingEveryAreaWakesThePictureAndIsKept() {
+        let shelf = shelf(), picture = ColoringPicture.all[0]
+        let table = ColoringTable(picture: picture, shelf: shelf)
+        table.pick(3)
+        for i in picture.cells.indices {
+            XCTAssertFalse(table.isFinished)
+            table.fill(i, from: .zero)
+        }
+        XCTAssertTrue(table.isFinished)
+        XCTAssertTrue(shelf.isFinished(picture))
+        XCTAssertEqual(ColoringTable(picture: picture, shelf: shelf).paints.dropLast(), picture.cells.map { _ in 3 }[...])
+    }
+
+    func testNextSkipsFinishedPicturesAndStartsOverWhenAllAreDone() {
+        let shelf = shelf(), all = ColoringPicture.all
+        func finish(_ p: ColoringPicture) { shelf.save([Int?](repeating: 1, count: p.cells.count + 1), for: p) }
+        finish(all[0]); finish(all[1])
+        XCTAssertEqual(shelf.next(after: all[0]).id, all[2].id)
+        all.forEach(finish)
+        XCTAssertEqual(shelf.next(after: all[5]).id, all[0].id)
+        XCTAssertFalse(shelf.isFinished(all[0]))
+        XCTAssertTrue(shelf.isFinished(all[1]))
     }
 }

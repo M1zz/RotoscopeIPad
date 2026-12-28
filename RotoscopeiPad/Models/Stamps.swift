@@ -45,7 +45,7 @@ enum StampShape: String, CaseIterable, Identifiable {
     /// Settings key: the picked stamps' ids, comma-separated ("" = none).
     static let storageKey = "stamps"
     static let starterIDs = [StampShape.heart, .circle, .square, .triangle, .star,
-                             .flower, .cat, .car].map(\.rawValue).joined(separator: ",")
+                             .flower, .cat, .bird, .car].map(\.rawValue).joined(separator: ",")
 
     /// The picked stamps, in library order, never more than `limit`.
     static func chosen(_ ids: String) -> [StampShape] {

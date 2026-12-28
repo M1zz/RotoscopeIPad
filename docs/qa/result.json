@@ -1,39 +1,600 @@
 {
-  "date": "2026-12-15",
-  "commit": "0ea4425",
-  "verdict": "fail",
-  "passed": 15,
-  "failed": 2,
-  "device": "iPhone 16 Plus (실기기, 00008140-001143310113001C)",
-  "locales": ["ko", "en-US"],
+  "date": "2026-12-28",
+  "commit": "4d2af44",
+  "verdict": "pass",
+  "passed": 60,
+  "failed": 0,
+  "device": "iPhone 18 Pro 시뮬레이터 (iOS 27.0) · iPad (A16) 시뮬레이터 (iOS 27.0)",
+  "locales": [
+    "ko",
+    "en-US"
+  ],
   "bugs": [
-    {"id": "B1", "title": "처음 깐 홈에 따라 그리기 · 동영상 불러오기 · 움직이는 그림이 없다(설정 스위치가 꺼진 채 시작)", "severity": "high", "locale": "all", "test": "RotoscopeiPadUITests/QACoreTests/test09_FreshInstallShowsPromisedFeatures"},
-    {"id": "B2", "title": "그림판에 스토어가 약속한 되돌리기가 없다", "severity": "medium", "locale": "all", "test": "RotoscopeiPadUITests/QACoreTests/test10_UndoExists"},
-    {"id": "B3", "title": "사진 저장 · 녹음 권한을 거절하면 아무 안내가 없다", "severity": "medium", "locale": "ko", "test": "RotoscopeiPadUITests/QAProbeTests/testSaveMicVideoButtonsRespond"},
-    {"id": "B4", "title": "Siri 안내 카드가 그림판과 쪽 넘기기 막대를 가린다", "severity": "low", "locale": "ko", "test": "RotoscopeiPadUITests/QACoreTests/test02_TracingFlipbookPlaysAndSurvives"},
-    {"id": "B5", "title": "아이폰 그림판 도구 막대 양 끝(홈 · 사진 저장 · 자동차 도장)이 화면 밖으로 잘린다", "severity": "low", "locale": "all", "test": "RotoscopeiPadUITests/QALocaleTests/test_ko"}
+    {
+      "id": "B1",
+      "title": "아이폰에서 어른 확인 안내 문장 끝이 잘린다(보호자 확인: 아래 문제의 답을 눌러 주… / Grown-up check: enter the answer…)",
+      "severity": "low",
+      "locale": "ko, en-US",
+      "test": ""
+    },
+    {
+      "id": "B2",
+      "title": "README 영어 설명에 빈 종이 플립북 · 10장 · 장수 무제한 약속이 남아 있다(76 · 78 · 95번째 줄)",
+      "severity": "low",
+      "locale": "en-US",
+      "test": ""
+    },
+    {
+      "id": "B3",
+      "title": "소개 · 지원 페이지(docs/site, docs/index.html, docs/support.html, 웹 체험판)에 빈 종이 플립북 문구가 남아 있다(알려진 것, 이번 범위 밖)",
+      "severity": "low",
+      "locale": "all",
+      "test": ""
+    }
   ],
   "suspects": [
-    {"id": "S1", "title": "재생하면 그리지 않은 장도 빈 화면으로 같이 돌아 아이 그림이 잠깐만 보인다", "severity": "medium", "locale": "all", "test": "RotoscopeiPadUITests/QACoreTests/test02_TracingFlipbookPlaysAndSurvives"},
-    {"id": "S2", "title": "다시 연 작품이 1장이 아니라 재생을 멈춘 장에서 열린다", "severity": "low", "locale": "all", "test": "RotoscopeiPadUITests/QACoreTests/test02_TracingFlipbookPlaysAndSurvives"},
-    {"id": "S3", "title": "도장은 한 번 찍으면 붓으로 돌아간다", "severity": "low", "locale": "all", "test": "RotoscopeiPadUITests/QACoreTests/test06_StampThenClearPage"},
-    {"id": "S4", "title": "상품은 평생 이용권인데 설정에 'Pro 선물하기'가 있다", "severity": "low", "locale": "all", "test": "RotoscopeiPadUITests/QAButtonTests/test02_SettingsRows"},
-    {"id": "S5", "title": "스토어는 '새 도장'이라 했는데 그림판엔 고양이 도장이 있고 새 도장이 없다", "severity": "low", "locale": "all", "test": "RotoscopeiPadUITests/QAButtonTests/test01_CanvasButtons"}
+    {
+      "id": "S1",
+      "title": "안 그린 장도 재생과 저장된 동영상에 빈 화면으로 들어간다(지난 실행에서 봄, 이번엔 다시 안 봄)",
+      "severity": "medium",
+      "locale": "all",
+      "test": "RotoscopeiPadUITests/QACoreTests/test02_TracingFlipbookPlaysAndSurvives"
+    },
+    {
+      "id": "S2",
+      "title": "다시 연 작품이 1장이 아니라 재생을 멈춘 장에서 열린다(아이폰 2장, 아이패드 3장)",
+      "severity": "low",
+      "locale": "all",
+      "test": "RotoscopeiPadUITests/QACoreTests/test02_TracingFlipbookPlaysAndSurvives"
+    },
+    {
+      "id": "S3",
+      "title": "상품 이름은 평생 이용권인데 설정의 선물 줄은 Pro 선물하기라고 부른다",
+      "severity": "low",
+      "locale": "ko, en-US",
+      "test": "RotoscopeiPadUITests/QAButtonTests/test02_SettingsRows"
+    },
+    {
+      "id": "S4",
+      "title": "도장을 10개 고르면 아이폰 도장 줄이 꽉 찬다(눌리기는 함, 단추가 9개일 때보다 좁아짐)",
+      "severity": "low",
+      "locale": "all",
+      "test": "RotoscopeiPadUITests/QACoreTests/test13_StampPickerChoiceSurvivesRelaunch"
+    }
   ],
+  "failures": [],
   "notChecked": [
-    "사진 앱에 실제 저장(권한 거절함) · 저장 영상 끝 카드",
-    "목소리 녹음 실제 녹음 · 무료 15초 제한",
-    "카메라 촬영 · 사진의 동영상 불러오기 · 실제 동영상 링크 · 배경 가리기",
-    "같이 그리기(두 번째 기기 필요)",
+    "동영상 찍기(카메라)",
+    "사진의 실제 동영상과 실제 링크로 그리기",
+    "목소리 녹음과 무료 15초 제한",
     "결제 · 구매 복원 · 선물 · 가족 공유",
-    "Siri 음성 명령",
-    "백업 및 복원 실제 동작 · 휴지통에서 되살리기",
-    "무료 제한: 빈 플립북 10장 · 동영상 1회",
-    "ko · en-US 외 23개 언어(ar 오른쪽에서 왼쪽 배치 포함)",
-    "iPad"
+    "두 기기로 같이 그리기",
+    "Siri 음성 명령(화면의 이름만 봄)",
+    "백업과 복원 실행",
+    "ko · en-US 를 뺀 23개 언어 화면과 ar 의 오른쪽에서 왼쪽 배치",
+    "단축어 이름의 다른 언어 번역",
+    "실기기"
   ],
-  "failures": [
-    {"feature": "처음 쓰는 사람의 따라 그리기 · 동영상으로 그리기", "what": "앱을 새로 깔고 켰더니 홈에 따라 그리기와 동영상 불러오기가 없고 설정 안쪽 스위치를 켜야 나온다", "test": "RotoscopeiPadUITests/QACoreTests/test09_FreshInstallShowsPromisedFeatures", "locale": "ko"},
-    {"feature": "그림 되돌리기", "what": "선을 그은 뒤 되돌리려 했는데 그림판에 되돌리기 버튼이 없다", "test": "RotoscopeiPadUITests/QACoreTests/test10_UndoExists", "locale": "ko"}
+  "checks": [
+    {
+      "area": "핵심 기능",
+      "feature": "앱 켜기 (아이폰)",
+      "what": "앱을 켜니 화면이 떴다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/LaunchSmokeTests/testAppLaunches"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "앱 켜기 (아이패드)",
+      "what": "앱을 켜니 화면이 떴다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/LaunchSmokeTests/testAppLaunches"
+    },
+    {
+      "area": "버튼",
+      "feature": "그림판 도구 막대 (아이폰)",
+      "what": "붓 · 색 · 도장 9개(새 포함)를 하나씩 누르니 모두 선택됐고, 같이 그리기 창과 재생 막대도 닫고 다시 꺼낼 수 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QAButtonTests/test01_CanvasButtons"
+    },
+    {
+      "area": "버튼",
+      "feature": "그림판 도구 막대 (아이패드)",
+      "what": "붓 · 색 · 도장 9개(새 포함)를 하나씩 누르니 모두 선택됐고, 같이 그리기 창과 재생 막대도 닫고 다시 꺼낼 수 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QAButtonTests/test01_CanvasButtons"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정의 줄들 (아이폰)",
+      "what": "설정의 11개 줄을 하나씩 여니 모두 화면이 열렸고 설정으로 돌아올 수 있었다(결제 · 바깥 링크는 안 누름)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QAButtonTests/test02_SettingsRows"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정의 줄들 (아이패드)",
+      "what": "설정의 11개 줄을 하나씩 여니 모두 화면이 열렸고 설정으로 돌아올 수 있었다(결제 · 바깥 링크는 안 누름)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QAButtonTests/test02_SettingsRows"
+    },
+    {
+      "area": "버튼",
+      "feature": "동영상 링크 열기 (아이폰)",
+      "what": "주소가 비면 열기가 잠겨 있고, 엉뚱한 주소를 넣으니 열지 못했다고 알려 줬다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QAButtonTests/test03_VideoLinkBadURL"
+    },
+    {
+      "area": "버튼",
+      "feature": "동영상 링크 열기 (아이패드)",
+      "what": "주소가 비면 열기가 잠겨 있고, 엉뚱한 주소를 넣으니 열지 못했다고 알려 줬다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QAButtonTests/test03_VideoLinkBadURL"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "동영상 찍기 (아이폰)",
+      "what": "시뮬레이터는 동영상을 못 찍어 칸이 없다 — 사람이 실기기에서 본다",
+      "result": "skip",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACameraProbeTests/testCameraButton"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "동영상 찍기 (아이패드)",
+      "what": "시뮬레이터는 동영상을 못 찍어 칸이 없다 — 사람이 실기기에서 본다",
+      "result": "skip",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACameraProbeTests/testCameraButton"
+    },
+    {
+      "area": "저장",
+      "feature": "빈 종이 그림 저장 (아이폰)",
+      "what": "빈 종이에 선을 긋고 강제로 껐다 켰더니 홈에 작품이 있고 선도 그대로였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test01_BlankSketchbookSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "빈 종이 그림 저장 (아이패드)",
+      "what": "빈 종이에 선을 긋고 강제로 껐다 켰더니 홈에 작품이 있고 선도 그대로였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test01_BlankSketchbookSurvivesRelaunch"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "따라 그리기와 재생 (아이폰)",
+      "what": "두 장을 따라 그려 재생하니 그림이 움직였고, 껐다 켠 뒤에도 1장과 2장에 그림이 남아 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test02_TracingFlipbookPlaysAndSurvives"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "따라 그리기와 재생 (아이패드)",
+      "what": "두 장을 따라 그려 재생하니 그림이 움직였고, 껐다 켠 뒤에도 1장과 2장에 그림이 남아 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test02_TracingFlipbookPlaysAndSurvives"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "무료 작품 3개 한도 (아이폰)",
+      "what": "네 번째 작품을 만들려 하니 어른 확인이 떴고 작품은 3개 그대로였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test03_FreeArtworkLimitIsThree"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "무료 작품 3개 한도 (아이패드)",
+      "what": "네 번째 작품을 만들려 하니 어른 확인이 떴고 작품은 3개 그대로였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test03_FreeArtworkLimitIsThree"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "잠긴 세트와 결제 화면 (아이폰)",
+      "what": "잠긴 따라 그리기를 누르니 어른 확인 문제가 떴고, 풀고 나니 결제 화면이 열렸다(결제는 안 함)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test04_LockedSetShowsGateThenPaywall"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "잠긴 세트와 결제 화면 (아이패드)",
+      "what": "잠긴 따라 그리기를 누르니 어른 확인 문제가 떴고, 풀고 나니 결제 화면이 열렸다(결제는 안 함)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test04_LockedSetShowsGateThenPaywall"
+    },
+    {
+      "area": "저장",
+      "feature": "작품 지우기 (아이폰)",
+      "what": "작품을 지우고 다시 켜도 홈에 없었고 휴지통에 1개가 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test05_DeleteArtworkSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "작품 지우기 (아이패드)",
+      "what": "작품을 지우고 다시 켜도 홈에 없었고 휴지통에 1개가 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test05_DeleteArtworkSurvivesRelaunch"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "도장 찍기와 한 번에 지우기 (아이폰)",
+      "what": "하트 도장을 찍으니 그림판에 나타났고, 모두 지우기를 누르니 다 지워졌다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test06_StampThenClearPage"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "도장 찍기와 한 번에 지우기 (아이패드)",
+      "what": "하트 도장을 찍으니 그림판에 나타났고, 모두 지우기를 누르니 다 지워졌다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test06_StampThenClearPage"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "지우개 (아이폰)",
+      "what": "그은 선을 지우개로 문지르니 선이 줄었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test07_Eraser"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "지우개 (아이패드)",
+      "what": "그은 선을 지우개로 문지르니 선이 줄었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test07_Eraser"
+    },
+    {
+      "area": "저장",
+      "feature": "움직이는 그림 만들기 설정 (아이폰)",
+      "what": "설정을 끄고 켠 것이 앱을 껐다 켜도 남았고, 끄면 빈 종이와 색칠 놀이만 보였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test08_SettingSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "움직이는 그림 만들기 설정 (아이패드)",
+      "what": "설정을 끄고 켠 것이 앱을 껐다 켜도 남았고, 끄면 빈 종이와 색칠 놀이만 보였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test08_SettingSurvivesRelaunch"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "처음 깐 홈 (아이폰)",
+      "what": "처음 켠 홈에 따라 그리기 10가지와 동영상 가져오기 · 링크 칸이 모두 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test09_FreshInstallShowsPromisedFeatures"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "처음 깐 홈 (아이패드)",
+      "what": "처음 켠 홈에 따라 그리기 10가지와 동영상 가져오기 · 링크 칸이 모두 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test09_FreshInstallShowsPromisedFeatures"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "도장 8가지 · 색 10가지 · 붓 3가지 (아이폰)",
+      "what": "스토어가 말한 도장 8가지(새 포함)와 색 · 붓 · 지우개가 처음 그림판에 다 있고, 도장 9개(고양이 포함)가 화면 안에서 겹치지 않고 눌렸다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test10_PromisedDrawingToolsExist"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "도장 8가지 · 색 10가지 · 붓 3가지 (아이패드)",
+      "what": "스토어가 말한 도장 8가지(새 포함)와 색 · 붓 · 지우개가 처음 그림판에 다 있고, 도장 9개(고양이 포함)가 화면 안에서 겹치지 않고 눌렸다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test10_PromisedDrawingToolsExist"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "빈 종이 스케치북을 사진으로 저장 (아이폰)",
+      "what": "빈 종이에 그리고 저장을 눌러 권한을 허용하니 사진 앱에 사진이 한 장 늘었고(동영상은 안 늘음) 그림판의 그림도 그대로였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test11_BlankSketchbookSavesAsPhoto"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "빈 종이 스케치북을 사진으로 저장 (아이패드)",
+      "what": "빈 종이에 그리고 저장을 눌러 권한을 허용하니 사진 앱에 사진이 한 장 늘었고(동영상은 안 늘음) 그림판의 그림도 그대로였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test11_BlankSketchbookSavesAsPhoto"
+    },
+    {
+      "area": "저장",
+      "feature": "색칠 놀이 (아이폰)",
+      "what": "칠한 색이 앱을 껐다 켜도 그대로였다(이용권이 있는 집으로 켬)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test12_ColoringSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "색칠 놀이 (아이패드)",
+      "what": "칠한 색이 앱을 껐다 켜도 그대로였다(이용권이 있는 집으로 켬)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test12_ColoringSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "도장 고르기 (아이폰)",
+      "what": "처음엔 없는 토끼 도장을 설정에서 고르고 껐다 켜니 그림판에 10번째 도장으로 나왔고, 눌러서 찍혔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test13_StampPickerChoiceSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "도장 고르기 (아이패드)",
+      "what": "처음엔 없는 토끼 도장을 설정에서 고르고 껐다 켜니 그림판에 10번째 도장으로 나왔고, 눌러서 찍혔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test13_StampPickerChoiceSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "휴지통에서 되살리기 (아이폰)",
+      "what": "지운 작품을 휴지통에서 되살리고 껐다 켜니 홈에 다시 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test14_RestoreFromTrashSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "휴지통에서 되살리기 (아이패드)",
+      "what": "지운 작품을 휴지통에서 되살리고 껐다 켜니 홈에 다시 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test14_RestoreFromTrashSurvivesRelaunch"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "Siri와 단축어 화면의 이름 (아이폰)",
+      "what": "단축어 화면이 빈 종이 스케치북과 따라 그리기를 보여 주고 플립북이라는 말은 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test15_ShortcutsScreenCallsBlankPaperASketchbook"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "Siri와 단축어 화면의 이름 (아이패드)",
+      "what": "단축어 화면이 빈 종이 스케치북과 따라 그리기를 보여 주고 플립북이라는 말은 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QACoreTests/test15_ShortcutsScreenCallsBlankPaperASketchbook"
+    },
+    {
+      "area": "다국어",
+      "feature": "한국어 화면 돌기 (아이폰)",
+      "what": "홈 · 빈 종이 · 지우기 확인 · 작품 메뉴 · 어른 확인 · 설정 · 따라 그리기 · 결제 화면 · 색칠 놀이를 돌았고 번역 안 된 글과 키가 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QALocaleTests/test_ko"
+    },
+    {
+      "area": "다국어",
+      "feature": "한국어 화면 돌기 (아이패드)",
+      "what": "홈 · 빈 종이 · 지우기 확인 · 작품 메뉴 · 어른 확인 · 설정 · 따라 그리기 · 결제 화면 · 색칠 놀이를 돌았고 번역 안 된 글과 키가 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QALocaleTests/test_ko"
+    },
+    {
+      "area": "다국어",
+      "feature": "영어 화면 돌기 (아이폰)",
+      "what": "같은 화면들을 영어로 돌았고 한글이나 키가 그대로 보이는 곳이 없었다",
+      "result": "pass",
+      "locale": "en-US",
+      "test": "RotoscopeiPadUITests/QALocaleTests/test_enUS"
+    },
+    {
+      "area": "다국어",
+      "feature": "영어 화면 돌기 (아이패드)",
+      "what": "같은 화면들을 영어로 돌았고 한글이나 키가 그대로 보이는 곳이 없었다",
+      "result": "pass",
+      "locale": "en-US",
+      "test": "RotoscopeiPadUITests/QALocaleTests/test_enUS"
+    },
+    {
+      "area": "버튼",
+      "feature": "권한 거절 안내와 동영상 불러오기 입구 (아이폰)",
+      "what": "사진 저장 · 녹음 권한을 거절하니 어른에게 보여 주세요 안내와 설정 열기가 떴고, 동영상 가져오기 · 링크 화면은 열리고 닫혔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QAProbeTests/testSaveMicVideoButtonsRespond"
+    },
+    {
+      "area": "버튼",
+      "feature": "권한 거절 안내와 동영상 불러오기 입구 (아이패드)",
+      "what": "사진 저장 · 녹음 권한을 거절하니 어른에게 보여 주세요 안내와 설정 열기가 떴고, 동영상 가져오기 · 링크 화면은 열리고 닫혔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QAProbeTests/testSaveMicVideoButtonsRespond"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "애니메이션을 사진 앱에 저장 (아이폰)",
+      "what": "따라 그린 것을 저장하고 권한을 허용하니 사진 앱에 동영상이 하나 늘었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QASaveTests/testAllowedSaveFinishes"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "애니메이션을 사진 앱에 저장 (아이패드)",
+      "what": "따라 그린 것을 저장하고 권한을 허용하니 사진 앱에 동영상이 하나 늘었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/QASaveTests/testAllowedSaveFinishes"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "동영상 찍기(죽지 않기) (아이폰)",
+      "what": "시뮬레이터에는 동영상 찍기 칸이 없어 못 봤다",
+      "result": "skip",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testCameraNeverCrashes"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "동영상 찍기(죽지 않기) (아이패드)",
+      "what": "시뮬레이터에는 동영상 찍기 칸이 없어 못 봤다",
+      "result": "skip",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testCameraNeverCrashes"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "색칠 놀이는 이용권 기능 (아이폰)",
+      "what": "이용권 없이 색칠 놀이를 누르니 색칠 화면 대신 어른 확인이 떴다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testColoringAsksForThePass"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "색칠 놀이는 이용권 기능 (아이패드)",
+      "what": "이용권 없이 색칠 놀이를 누르니 색칠 화면 대신 어른 확인이 떴다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testColoringAsksForThePass"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "색칠 놀이 한 장 다 칠하기 (아이폰)",
+      "what": "여덟 칸을 다 칠하니 다음 그림 화살표가 나왔고 다음 그림으로 넘어갔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testColoringAWholePicture"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "색칠 놀이 한 장 다 칠하기 (아이패드)",
+      "what": "여덟 칸을 다 칠하니 다음 그림 화살표가 나왔고 다음 그림으로 넘어갔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testColoringAWholePicture"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "미리 써 보기 새 홈 (아이폰)",
+      "what": "새 홈에서도 색칠 놀이 칸이 눌리는 자리에 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testColoringIsOnTheNewHome"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "미리 써 보기 새 홈 (아이패드)",
+      "what": "새 홈에서도 색칠 놀이 칸이 눌리는 자리에 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testColoringIsOnTheNewHome"
+    },
+    {
+      "area": "버튼",
+      "feature": "눕힌 화면의 색칠 놀이 (아이폰)",
+      "what": "눕혀도 물감 여섯 개와 홈 단추가 화면 안에 있었다(아이폰은 세로만이라 건너뜀)",
+      "result": "skip",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testColoringTurnsWithTheScreen"
+    },
+    {
+      "area": "버튼",
+      "feature": "눕힌 화면의 색칠 놀이 (아이패드)",
+      "what": "눕혀도 물감 여섯 개와 홈 단추가 화면 안에 있었다(아이폰은 세로만이라 건너뜀)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testColoringTurnsWithTheScreen"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "권한 거절 뒤 안내(허용 저장 시험 뒤에 돌림) (아이폰)",
+      "what": "허용으로 저장하는 시험이 먼저 돈 뒤에도 권한 창이 다시 떴고, 거절하니 설정 열기 안내가 나왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testDeniedPermissionShowsTheWayToSettings"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "권한 거절 뒤 안내(허용 저장 시험 뒤에 돌림) (아이패드)",
+      "what": "허용으로 저장하는 시험이 먼저 돈 뒤에도 권한 창이 다시 떴고, 거절하니 설정 열기 안내가 나왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testDeniedPermissionShowsTheWayToSettings"
+    },
+    {
+      "area": "버튼",
+      "feature": "도구 막대가 화면 안에 (아이폰)",
+      "what": "도구 막대의 단추와 도장이 모두 화면 안에 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testToolbarStaysOnScreen"
+    },
+    {
+      "area": "버튼",
+      "feature": "도구 막대가 화면 안에 (아이패드)",
+      "what": "도구 막대의 단추와 도장이 모두 화면 안에 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testToolbarStaysOnScreen"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "따라 그리기 그림판 열기 (아이폰)",
+      "what": "따라 그리기 1을 열어 선을 그을 수 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testTracingPage"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "따라 그리기 그림판 열기 (아이패드)",
+      "what": "따라 그리기 1을 열어 선을 그을 수 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RotoscopeiPadUITests/RegressionTests/testTracingPage"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "스토어 문구 25개 언어의 빈 종이 약속",
+      "what": "APPSTORE.md 25개 언어 설명을 모두 읽었고 빈 종이 플립북 · 다음 장 · 장수 한도 약속이 남지 않았다(한 장에 그리고 사진으로 저장)",
+      "result": "pass",
+      "locale": "all",
+      "test": ""
+    }
   ]
 }

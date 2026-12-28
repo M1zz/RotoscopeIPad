@@ -14,6 +14,9 @@ enum PaywallShowcases {
             LeeoShowcase(id: LockReason.presets.rawValue,
                          title: String(localized: "따라 그리기 \(PresetLibrary.all.count)세트 전부, 앞으로 나올 세트도", locale: .app),
                          detail: "") { Fitted { PresetsArt() } },
+            LeeoShowcase(id: LockReason.coloring.rawValue,
+                         title: String(localized: "톡톡 눌러 칠하는 색칠 놀이 \(ColoringPicture.all.count)장", locale: .app),
+                         detail: "") { Fitted { ColoringShowArt() } },
             LeeoShowcase(id: LockReason.projects.rawValue,
                          title: String(localized: "작품을 개수 제한 없이 보관"),
                          detail: "") { Fitted { ProjectsArt() } },
@@ -48,13 +51,9 @@ private struct Fitted<Art: View>: View {
     }
 }
 
-private let crayons: [Color] = [.orange, .pink, .blue, .green, .purple, .red]
-
-/// A guide drawing on white paper — as the guide (blue-grey) or, given a
-/// color, as if a kid had drawn it in crayon.
+/// A guide drawing on white paper.
 private struct Sheet: View {
     let preset: Int
-    var crayon: Color?
     var width: CGFloat = 96
 
     var body: some View {
@@ -69,11 +68,7 @@ private struct Sheet: View {
     private var drawing: some View {
         let all = PresetLibrary.all
         if !all.isEmpty, let ui = all[preset % all.count].thumbnail {
-            if let crayon {
-                Image(uiImage: ui).resizable().renderingMode(.template).scaledToFit().foregroundStyle(crayon)
-            } else {
-                Image(uiImage: ui).resizable().scaledToFit()
-            }
+            Image(uiImage: ui).resizable().scaledToFit()
         }
     }
 }
@@ -105,6 +100,23 @@ private struct PresetsArt: View {
     }
 }
 
+/// Three coloring pages: just started, half done, finished.
+private struct ColoringShowArt: View {
+    var body: some View {
+        HStack(spacing: 14) {
+            ForEach(Array([(0, 2), (4, 6), (2, 9)].enumerated()), id: \.offset) { _, page in
+                let picture = ColoringPicture.all[page.0]
+                ColoringThumb(picture: picture, paints: (0...picture.cells.count).map { i in
+                    i < min(page.1, picture.cells.count) ? (i * 5 + page.0 * 2 + 1) % 6 : nil
+                })
+                .frame(width: 136, height: 136)
+                .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+                .shadow(color: .black.opacity(0.1), radius: 4, y: 2)
+            }
+        }
+    }
+}
+
 /// A shelf of colorful works, and ∞.
 private struct ProjectsArt: View {
     var body: some View {
@@ -113,7 +125,7 @@ private struct ProjectsArt: View {
                 GridRow {
                     ForEach(0..<3, id: \.self) { col in
                         let i = row * 3 + col
-                        Sheet(preset: i + 2, crayon: crayons[i], width: 112)
+                        Sheet(preset: i + 2, width: 112)
                     }
                 }
             }
@@ -190,7 +202,7 @@ private struct RecordingArt: View {
 private struct EndCardArt: View {
     var body: some View {
         HStack(spacing: 8) {
-            ForEach(0..<3, id: \.self) { i in Sheet(preset: 2, crayon: crayons[i], width: 100) }
+            ForEach(0..<3, id: \.self) { i in Sheet(preset: 2, width: 100) }
             RoundedRectangle(cornerRadius: 10, style: .continuous)
                 .fill(Color.accentColor.opacity(0.15))
                 .frame(width: 100, height: 75)
@@ -217,6 +229,7 @@ extension LeeoPlan {
     /// The same benefits the purchase screen draws, as a list.
     @MainActor static var flipbookPass: LeeoPlan {
         let icons = [LockReason.presets.rawValue: LockReason.presets.icon,
+                     LockReason.coloring.rawValue: LockReason.coloring.icon,
                      LockReason.projects.rawValue: LockReason.projects.icon,
                      LockReason.video.rawValue: LockReason.video.icon,
                      LockReason.recording.rawValue: LockReason.recording.icon]

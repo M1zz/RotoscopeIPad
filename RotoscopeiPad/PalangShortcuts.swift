@@ -17,11 +17,12 @@ final class ShortcutRouter: ObservableObject {
     @Published var pending: Request?
 }
 
-/// "Hey Siri, new flipbook in Palang Book" — opens straight onto a fresh
+/// "Hey Siri, start a blank sketchbook in Palang Book" — opens straight onto a fresh
 /// blank page, ready to draw.
+/// 사용자가 만든 단축어에 저장되는 이름이라 타입 이름은 바꾸지 않는다.
 struct NewBlankFlipbookIntent: AppIntent {
-    static let title: LocalizedStringResource = "빈 종이 플립북 만들기"
-    static let description = IntentDescription("팔랑북을 열고 새 빈 종이 플립북을 바로 시작해요.")
+    static let title: LocalizedStringResource = "빈 종이 스케치북 만들기"
+    static let description = IntentDescription("팔랑북을 열고 새 빈 종이 스케치북을 바로 시작해요.")
     static let openAppWhenRun = true
 
     @MainActor
@@ -33,10 +34,14 @@ struct NewBlankFlipbookIntent: AppIntent {
 
 // MARK: - 따라 그리기
 
-/// Siri 가 이름으로 고르는 따라 그리기 세트. 값은 Presets 폴더 이름이다.
+/// Siri 가 이름으로 고르는 따라 그리기 세트. 값은 사용자가 만든 단축어에 저장되므로
+/// 바꾸지 않는다 — 지금 그림의 폴더 이름은 `presetID` 가 안다.
 enum TraceSet: String, AppEnum {
     case ball = "01_ball", bunny = "02_bunny", bird = "03_bird", fish = "04_fish", flower = "05_flower"
     case butterfly = "06_butterfly", car = "07_car", rocket = "08_rocket", frog = "09_frog", pinwheel = "10_pinwheel"
+
+    /// The current art of this set under Presets/ (second edition).
+    var presetID: String { rawValue + "_2" }
 
     static let typeDisplayRepresentation = TypeDisplayRepresentation(
         name: LocalizedStringResource("따라 그리기", comment: "Siri: a trace-along guide set")
@@ -76,7 +81,7 @@ struct TraceAlongIntent: AppIntent {
     @MainActor
     func perform() async throws -> some IntentResult {
         guard UserDefaults.standard.bool(forKey: Flipbooks.key) else { throw TraceIntentError.flipbooksClosed }
-        ShortcutRouter.shared.pending = .trace(drawing.rawValue)
+        ShortcutRouter.shared.pending = .trace(drawing.presetID)
         return .result()
     }
 }
@@ -94,11 +99,11 @@ struct PalangShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: NewBlankFlipbookIntent(),
             phrases: [
-                "\(.applicationName)에서 빈 종이 플립북 열어 줘",
+                "\(.applicationName)에서 빈 종이 스케치북 열어 줘",
                 "\(.applicationName)에서 새 플립북 만들기",
                 "\(.applicationName)으로 그림 그리기"
             ],
-            shortTitle: "빈 종이 플립북",
+            shortTitle: "빈 종이 스케치북",
             systemImageName: "pencil.and.outline")
         AppShortcut(
             intent: TraceAlongIntent(),
