@@ -461,7 +461,7 @@
 			};
 			buildConfigurationList = B1000061 /* Build configuration list for PBXProject "RotoscopeiPad" */;
 			compatibilityVersion = "Xcode 14.0";
-			developmentRegion = ko;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				ko,
