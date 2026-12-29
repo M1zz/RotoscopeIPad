@@ -122,6 +122,11 @@ enum LockReason: String, Identifiable {
         }
     }
 
+    /// 사지 않고도 계속 쓰는 길. 한도가 "지우면 풀리는" 것일 때만 있다.
+    var freeWay: String? {
+        self == .projects ? String(localized: "작품을 지우면 무료로도 새로 만들 수 있어요.", locale: .app) : nil
+    }
+
     /// The parent-facing reason on the purchase screen.
     var message: String {
         let limits = RotoscopeiPadSpec.gate.freeLimits
