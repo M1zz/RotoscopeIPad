@@ -9860,6 +9860,154 @@
         }
       }
     },
+    "작품을 지우면 무료로도 새로 만들 수 있어요.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "احذف عملًا لتصنع عملًا جديدًا مجانًا."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Když některé dílo smažete, můžete zdarma vytvořit nové."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slet et værk, så kan du lave et nyt gratis."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lösche ein Werk, dann kannst du kostenlos ein neues anlegen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αν διαγράψετε ένα έργο, μπορείτε να φτιάξετε νέο δωρεάν."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete an artwork and you can make a new one for free."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete an artwork and you can make a new one for free."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si borras una obra, puedes crear otra gratis."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kun poistat teoksen, voit tehdä uuden ilmaiseksi."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimez une œuvre pour en créer une nouvelle gratuitement."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus satu karya untuk membuat yang baru secara gratis."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina una creazione per farne una nuova gratis."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作品を削除すれば、無料でも新しく作れます。"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slett et verk, så kan du lage et nytt gratis."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwijder een kunstwerk en je kunt gratis een nieuw maken."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuń pracę, aby za darmo stworzyć nową."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apague uma criação para fazer outra de graça."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалите работу, и можно бесплатно создать новую."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Radera ett verk så kan du göra ett nytt gratis."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ลบผลงานหนึ่งชิ้นเพื่อสร้างชิ้นใหม่ได้ฟรี"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir çalışmayı silerseniz ücretsiz olarak yenisini yapabilirsiniz."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa một tác phẩm để tạo tác phẩm mới miễn phí."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除一件作品后，免费版也能再创建新的。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除一件作品後，免費版也能再建立新的。"
+          }
+        }
+      }
+    },
     "별 도장": {
       "comment": "VoiceOver: stamp shape",
       "localizations": {
