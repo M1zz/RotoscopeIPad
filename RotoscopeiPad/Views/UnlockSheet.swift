@@ -175,13 +175,18 @@ private struct PurchaseView: View {
     var body: some View {
         // Pictures sell it (LeeoKit `LeeoShowcasePaywall`, as in 클립키보드):
         // the benefits as swipeable drawings, the buy button always in view.
-        LeeoShowcasePaywall(showcases: PaywallShowcases.all(first: reason)) {
+        LeeoShowcasePaywall(showcases: PaywallShowcases.all(first: reason), reason: reason.rawValue) {
             VStack(spacing: 8) {
                 Text("팔랑북 평생 이용권")
                     .font(.title.bold())
                 Text(reason.message)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
+                if let freeWay = reason.freeWay {
+                    Text(freeWay)
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
+                }
             }
             .padding(.top, 48)   // clear of the sheet's close button
         } plans: {
