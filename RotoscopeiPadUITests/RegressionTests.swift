@@ -55,6 +55,12 @@ final class RegressionTests: XCTestCase {
         XCTAssertFalse(app.otherElements["coloringPage"].waitForExistence(timeout: 3))
         XCTAssertTrue(app.buttons["닫기"].exists)
         keep(app, "coloring-locked")
+        // 안내 문장과 번호판이 밀어 올리지 않아도 한 화면에 다 보인다.
+        let screen = app.windows.firstMatch.frame
+        XCTAssertTrue(screen.contains(app.staticTexts["보호자 확인: 아래 문제의 답을 눌러 주세요."].frame))
+        for key in ["1", "5", "0", "한 칸 지우기", "확인"] {
+            XCTAssertTrue(screen.contains(app.buttons[key].firstMatch.frame), "\(key) 단추가 화면 밖으로 나갔다")
+        }
     }
 
     /// 물고기의 여덟 칸을 톡톡 다 칠하면 다음 그림으로 가는 화살표가 나온다.

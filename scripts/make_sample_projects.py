@@ -117,7 +117,7 @@ WORKS = [
     dict(name="bunny", preset="02_bunny_2", frame=5, colors=("FF9500", "FF2D55", "000000"),
          stamps=[("heart", 260, 230, .09, "FF2D55"), ("star", 1350, 220, .09, "FFCC00"),
                  ("flower", 1300, 820, .07, "AF52DE")]),
-    dict(name="rocket", preset="08_rocket_2", frame=6, colors=("007AFF", "FF3B30", "FF9500"),
+    dict(name="rocket", preset="08_rocket_2", frame=6, colors=("007AFF", "FF9500", "000000"),
          stamps=[("star", 300, 230, .07, "FFCC00"), ("star", 1310, 350, .05, "FFCC00"),
                  ("circle", 380, 760, .05, "AF52DE")]),
     dict(name="fish", preset="04_fish_2", frame=4, colors=("007AFF", "00C7BE", "000000"),

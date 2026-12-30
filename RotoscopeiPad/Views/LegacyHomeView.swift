@@ -19,7 +19,7 @@ struct LegacyHomeView: View {
     /// Off: just the sketchbook. A grown-up opens flipbooks in Settings.
     @AppStorage(Flipbooks.key) private var flipbooksOpen = true
     /// 색칠 놀이: the picture being colored.
-    @State private var coloring: ColoringPicture?
+    @State private var coloring: ColoringPicture? = Screenshot.coloring
 
     /// Everything shown on the home grid, in display order.
     private enum Item: Identifiable {
