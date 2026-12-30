@@ -19,7 +19,7 @@
     "stop": "Stopp",
     "prev": "Forrige side",
     "next": "Neste side",
-    "note": "Dette fungerer som den tomme flipbooken i appen, med 8 sider i sekundet. I appen kan barnet også tegne etter skisser, bruke stempler, ta opp stemmen sin og lagre det hele som video."
+    "note": "Sidene blar med 8 i sekundet, akkurat som animasjonene i appen. I appen kan barnet også tegne etter skisser, bruke stempler, ta opp stemmen sin og lagre det hele som video."
   },
   "problem": {
     "title": "Synd at en fin tegning bare skal stå stille, ikke sant?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Oppå egne videoer eller på blankt papir",
-      "text": "Hent inn en video du har tatt opp selv eller en fra Bilder, og tegn oppå. Skjul bakgrunnen, så spilles bare scenene dere har tegnet, av etter hverandre på hvitt papir. Det finnes også en tom flipbook helt uten skisser.\nTrykk på mikrofonen for å ta opp barnets stemme samtidig, og lagre det ferdige verket som video i Bilder for å dele det med familien.",
+      "text": "Hent inn en video du har tatt opp selv eller en fra Bilder, og tegn oppå. Skjul bakgrunnen, så spilles bare scenene dere har tegnet, av etter hverandre på hvitt papir. Det finnes også en tom skissebok til å tegne fritt i, helt uten maler.\nTrykk på mikrofonen for å ta opp barnets stemme samtidig, og lagre det ferdige verket som video i Bilder for å dele det med familien.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Hva knappene gjør",
     "rows": [
       ["Oransje stiplet kort", "Start et tegn etter-sett"],
-      ["Grått stiplet kort", "Tom flipbook"],
+      ["Grått stiplet kort", "Tom skissebok"],
       ["Blått kamera", "Tegn oppå en video du tar opp"],
       ["Grønn video", "Hent inn en video fra Bilder"],
       ["Indigo lenke", "Lim inn en lenke til en videofil"],
@@ -84,7 +84,6 @@
         "3 tegn etter-sett (ball, kanin, blomst)",
         "Lagre 3 verk",
         "Hent inn 1 video",
-        "Tomme flipbooker på opptil 10 sider",
         "Stemmeopptak på opptil 15 sekunder",
         "Stempler, farger, pensler og lagring i Bilder"
       ]
@@ -93,7 +92,7 @@
       "name": "Livstidstilgang",
       "items": [
         "Alle tegn etter-sett, også kommende",
-        "Ingen grenser for verk, sider, videoer eller opptakstid",
+        "Ingen grenser for verk, videoer eller opptakstid",
         "Ikke noe Palang Book-kort på slutten av lagrede videoer"
       ],
       "note": "Et engangskjøp, ikke et abonnement. Med Familiedeling fungerer det på alle iPadene i familien."

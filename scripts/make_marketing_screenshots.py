@@ -41,6 +41,8 @@ SHOTS = {
          "하트, 별, 꽃 도장을<br>콕 찍어 꾸며요", "글을 몰라도 그림 버튼만 누르면 돼요"),
         ("04-home.png", "hero", "내 동영상으로도",
          "찍은 영상 위에<br>따라 그려도 돼요", "그린 작품은 홈에 모여 언제든 이어 그려요"),
+        ("05-coloring.png", "tilt-right", "색칠 놀이",
+         "콕 누르면<br>색이 가득", "아주 어린 아이도 혼자 할 수 있어요"),
     ],
 }
 
@@ -53,6 +55,8 @@ SHOTS["en-US"] = [
      "Tap on hearts,<br>stars and flowers", "No reading needed, just tap the pictures"),
     ("04-home.png", "hero", "Your own videos too",
      "Trace over videos<br>you filmed", "Every artwork waits on the home screen"),
+    ("05-coloring.png", "tilt-right", "Coloring pages",
+     "One tap fills it<br>with color", "Easy enough for the littlest artists"),
 ]
 SHOTS["ja"] = [
     ("01-trace-bunny.png", "hero", "なぞり描き",
@@ -63,6 +67,8 @@ SHOTS["ja"] = [
      "ハートや星を<br>ポンと押して飾ろう", "字が読めなくても絵のボタンでOK"),
     ("04-home.png", "hero", "自分の動画でも",
      "撮った動画の上に<br>なぞって描ける", "作品はホームに並んで、いつでも続きから"),
+    ("05-coloring.png", "tilt-right", "ぬりえ",
+     "ポンと押すだけで<br>色がひろがる", "小さなお子さまもひとりで楽しめます"),
 ]
 SHOTS["zh-Hans"] = [
     ("01-trace-bunny.png", "hero", "描画",
@@ -73,6 +79,8 @@ SHOTS["zh-Hans"] = [
      "爱心、星星、花朵<br>一按就印上", "不识字也没关系，点图标就行"),
     ("04-home.png", "hero", "也能用自己的视频",
      "在拍好的视频上<br>描着画", "作品都在首页，随时接着画"),
+    ("05-coloring.png", "tilt-right", "涂色画",
+     "点一下<br>颜色就填满", "很小的孩子也能自己玩"),
 ]
 SHOTS["zh-Hant"] = [
     ("01-trace-bunny.png", "hero", "描畫",
@@ -83,6 +91,8 @@ SHOTS["zh-Hant"] = [
      "愛心、星星、花朵<br>一按就蓋上", "不識字也沒關係，點圖示就好"),
     ("04-home.png", "hero", "也能用自己的影片",
      "在拍好的影片上<br>描著畫", "作品都在首頁，隨時接著畫"),
+    ("05-coloring.png", "tilt-right", "著色畫",
+     "點一下<br>顏色就填滿", "年紀很小的孩子也能自己玩"),
 ]
 SHOTS["es-MX"] = [
     ("01-trace-bunny.png", "hero", "Calca y anima",
@@ -93,6 +103,8 @@ SHOTS["es-MX"] = [
      "Decora con corazones,<br>estrellas y flores", "Sin leer: solo toca los dibujos"),
     ("04-home.png", "hero", "También con tus videos",
      "Calca sobre<br>tus propios videos", "Todas sus obras esperan en el inicio"),
+    ("05-coloring.png", "tilt-right", "Dibujos para colorear",
+     "Un toque y se llena<br>de color", "Fácil hasta para los más pequeños"),
 ]
 SHOTS["de-DE"] = [
     ("01-trace-bunny.png", "hero", "Nachzeichnen",
@@ -103,6 +115,8 @@ SHOTS["de-DE"] = [
      "Herzen, Sterne<br>und Blumen stempeln", "Ohne Lesen: einfach auf Bilder tippen"),
     ("04-home.png", "hero", "Auch mit eigenen Videos",
      "Über eigene<br>Videos malen", "Alle Werke warten auf dem Startbildschirm"),
+    ("05-coloring.png", "tilt-right", "Ausmalbilder",
+     "Einmal tippen,<br>schon ist es bunt", "Ganz leicht, auch für die Kleinsten"),
 ]
 SHOTS["fr-FR"] = [
     ("01-trace-bunny.png", "hero", "Décalquer",
@@ -113,6 +127,8 @@ SHOTS["fr-FR"] = [
      "Des cœurs, des étoiles,<br>des fleurs à tamponner", "Pas besoin de lire : on touche les images"),
     ("04-home.png", "hero", "Avec vos vidéos aussi",
      "Dessiner sur<br>vos propres vidéos", "Toutes les œuvres attendent sur l'accueil"),
+    ("05-coloring.png", "tilt-right", "Coloriages",
+     "Un doigt suffit<br>pour colorier", "Tout simple, même pour les plus petits"),
 ]
 SHOTS["pt-BR"] = [
     ("01-trace-bunny.png", "hero", "Contorne e anime",
@@ -123,6 +139,8 @@ SHOTS["pt-BR"] = [
      "Carimbe corações,<br>estrelas e flores", "Não precisa ler: é só tocar nas figuras"),
     ("04-home.png", "hero", "Com seus vídeos também",
      "Desenhe sobre<br>seus próprios vídeos", "Todas as obras ficam na tela inicial"),
+    ("05-coloring.png", "tilt-right", "Desenhos para colorir",
+     "Um toque e tudo<br>ganha cor", "Fácil até para os bem pequenos"),
 ]
 SHOTS["it"] = [
     ("01-trace-bunny.png", "hero", "Ricalca e anima",
@@ -133,6 +151,8 @@ SHOTS["it"] = [
      "Cuori, stelle e fiori<br>da timbrare", "Non serve leggere: basta toccare le figure"),
     ("04-home.png", "hero", "Anche con i tuoi video",
      "Disegna sopra<br>i tuoi video", "Tutte le opere restano nella schermata iniziale"),
+    ("05-coloring.png", "tilt-right", "Disegni da colorare",
+     "Un tocco e<br>si riempie di colore", "Facile anche per i più piccoli"),
 ]
 SHOTS["en-GB"] = [
     ("01-trace-bunny.png", "hero", "Trace and animate",
@@ -143,6 +163,8 @@ SHOTS["en-GB"] = [
      "Tap on hearts,<br>stars and flowers", "No reading needed, just tap the pictures"),
     ("04-home.png", "hero", "Your own videos too",
      "Trace over videos<br>you filmed", "Every artwork waits on the home screen"),
+    ("05-coloring.png", "tilt-right", "Colouring pages",
+     "One tap fills it<br>with colour", "Easy enough for the littlest artists"),
 ]
 SHOTS["ru"] = [
     ("01-trace-bunny.png", "hero", "Обводи и оживляй",
@@ -153,6 +175,8 @@ SHOTS["ru"] = [
      "Сердца, звёзды и цветы<br>одним касанием", "Читать не нужно — просто нажимайте на картинки"),
     ("04-home.png", "hero", "И с вашими видео",
      "Рисуйте поверх<br>снятых видео", "Все работы ждут на главном экране"),
+    ("05-coloring.png", "tilt-right", "Раскраски",
+     "Одно касание,<br>и всё в цвете", "Справятся даже самые маленькие"),
 ]
 SHOTS["th"] = [
     ("01-trace-bunny.png", "hero", "วาดตามเส้นแล้วขยับ",
@@ -163,6 +187,8 @@ SHOTS["th"] = [
      "ประทับหัวใจ ดาว<br>และดอกไม้", "ไม่ต้องอ่านออกก็ใช้ได้ แค่แตะรูปภาพ"),
     ("04-home.png", "hero", "วิดีโอของคุณเองก็ได้",
      "วาดทับวิดีโอ<br>ที่ถ่ายเอง", "ผลงานทุกชิ้นรออยู่ที่หน้าหลัก"),
+    ("05-coloring.png", "tilt-right", "ภาพระบายสี",
+     "แตะครั้งเดียว<br>สีก็เต็มภาพ", "ง่ายจนเด็กเล็กก็เล่นเองได้"),
 ]
 SHOTS["vi"] = [
     ("01-trace-bunny.png", "hero", "Vẽ theo và chuyển động",
@@ -173,6 +199,8 @@ SHOTS["vi"] = [
      "Đóng dấu trái tim,<br>ngôi sao và bông hoa", "Không cần biết đọc, chỉ cần chạm vào hình"),
     ("04-home.png", "hero", "Cả video của riêng bạn",
      "Vẽ lên những video<br>bạn tự quay", "Mọi tác phẩm chờ sẵn ở màn hình chính"),
+    ("05-coloring.png", "tilt-right", "Tranh tô màu",
+     "Chạm một cái<br>là đầy màu", "Dễ đến mức bé nhỏ cũng tự tô được"),
 ]
 SHOTS["cs"] = [
     ("01-trace-bunny.png", "hero", "Obkresli a rozpohybuj",
@@ -183,6 +211,8 @@ SHOTS["cs"] = [
      "Srdce, hvězdy a květy<br>jedním klepnutím", "Číst není třeba, stačí klepat na obrázky"),
     ("04-home.png", "hero", "I s vlastními videi",
      "Kreslete přes videa,<br>která jste natočili", "Všechna díla čekají na hlavní obrazovce"),
+    ("05-coloring.png", "tilt-right", "Omalovánky",
+     "Stačí klepnout<br>a je vybarveno", "Zvládnou to i ti nejmenší"),
 ]
 SHOTS["da"] = [
     ("01-trace-bunny.png", "hero", "Tegn efter og animér",
@@ -193,6 +223,8 @@ SHOTS["da"] = [
      "Tryk hjerter, stjerner<br>og blomster på", "Ingen læsning nødvendig, bare tryk på billederne"),
     ("04-home.png", "hero", "Også dine egne videoer",
      "Tegn oven på videoer,<br>du selv har optaget", "Alle værker venter på hjemmeskærmen"),
+    ("05-coloring.png", "tilt-right", "Malebilleder",
+     "Ét tryk, og feltet<br>får farve", "Så let, at selv de mindste kan være med"),
 ]
 SHOTS["el"] = [
     ("01-trace-bunny.png", "hero", "Ζωγράφισε και κίνησε",
@@ -203,6 +235,8 @@ SHOTS["el"] = [
      "Σφράγισε καρδιές,<br>αστέρια και λουλούδια", "Δεν χρειάζεται ανάγνωση, πατάς απλώς τις εικόνες"),
     ("04-home.png", "hero", "Και με δικά σου βίντεο",
      "Ζωγράφισε πάνω στα βίντεο<br>που τράβηξες", "Όλα τα έργα περιμένουν στην αρχική οθόνη"),
+    ("05-coloring.png", "tilt-right", "Ζωγραφιές για χρωμάτισμα",
+     "Ένα άγγιγμα<br>και γεμίζει χρώμα", "Εύκολο ακόμα και για τα πιο μικρά"),
 ]
 SHOTS["fi"] = [
     ("01-trace-bunny.png", "hero", "Jäljennä ja animoi",
@@ -213,6 +247,8 @@ SHOTS["fi"] = [
      "Leimaa sydämiä,<br>tähtiä ja kukkia", "Lukutaitoa ei tarvita, napauta vain kuvia"),
     ("04-home.png", "hero", "Myös omilla videoilla",
      "Piirrä omien<br>videoidesi päälle", "Kaikki teokset odottavat aloitusnäytössä"),
+    ("05-coloring.png", "tilt-right", "Värityskuvat",
+     "Yksi napautus<br>ja kuva saa värin", "Onnistuu ihan pienimmiltäkin"),
 ]
 SHOTS["id"] = [
     ("01-trace-bunny.png", "hero", "Jiplak dan animasikan",
@@ -223,6 +259,8 @@ SHOTS["id"] = [
      "Cap hati, bintang,<br>dan bunga", "Tak perlu bisa membaca, cukup ketuk gambarnya"),
     ("04-home.png", "hero", "Bisa juga dengan videomu",
      "Gambar di atas video<br>yang kamu rekam", "Semua karya menunggu di layar utama"),
+    ("05-coloring.png", "tilt-right", "Gambar mewarnai",
+     "Sekali ketuk,<br>warna langsung penuh", "Mudah, bahkan untuk si kecil"),
 ]
 SHOTS["nb"] = [
     ("01-trace-bunny.png", "hero", "Tegn etter og animer",
@@ -233,6 +271,8 @@ SHOTS["nb"] = [
      "Trykk på hjerter,<br>stjerner og blomster", "Ingen lesing nødvendig, bare trykk på bildene"),
     ("04-home.png", "hero", "Også dine egne videoer",
      "Tegn oppå videoer<br>du har tatt opp selv", "Alle verkene venter på startskjermen"),
+    ("05-coloring.png", "tilt-right", "Fargeleggingsbilder",
+     "Ett trykk,<br>og feltet får farge", "Så enkelt at selv de minste får det til"),
 ]
 SHOTS["nl"] = [
     ("01-trace-bunny.png", "hero", "Overtrekken en animeren",
@@ -243,6 +283,8 @@ SHOTS["nl"] = [
      "Stempel harten,<br>sterren en bloemen", "Lezen hoeft niet, tik gewoon op de plaatjes"),
     ("04-home.png", "hero", "Ook met je eigen video’s",
      "Teken over video’s<br>die je zelf opnam", "Elk kunstwerk wacht op het beginscherm"),
+    ("05-coloring.png", "tilt-right", "Kleurplaten",
+     "Eén tik en het<br>is ingekleurd", "Makkelijk, ook voor de allerkleinsten"),
 ]
 SHOTS["pl"] = [
     ("01-trace-bunny.png", "hero", "Obrysuj i animuj",
@@ -253,6 +295,8 @@ SHOTS["pl"] = [
      "Przybijaj serca,<br>gwiazdki i kwiatki", "Nie trzeba czytać, wystarczy dotykać obrazków"),
     ("04-home.png", "hero", "Także z własnymi filmami",
      "Rysuj po filmach,<br>które sam nagrasz", "Wszystkie prace czekają na ekranie głównym"),
+    ("05-coloring.png", "tilt-right", "Kolorowanki",
+     "Jedno dotknięcie<br>i jest kolorowo", "Poradzą sobie nawet najmłodsi"),
 ]
 SHOTS["sv"] = [
     ("01-trace-bunny.png", "hero", "Rita av och animera",
@@ -263,6 +307,8 @@ SHOTS["sv"] = [
      "Stämpla hjärtan,<br>stjärnor och blommor", "Ingen läsning behövs, bara tryck på bilderna"),
     ("04-home.png", "hero", "Även med dina egna videor",
      "Rita ovanpå videor<br>du spelat in själv", "Alla verk väntar på startskärmen"),
+    ("05-coloring.png", "tilt-right", "Målarbilder",
+     "Ett tryck<br>så blir det färg", "Så enkelt att även de minsta klarar det"),
 ]
 SHOTS["tr"] = [
     ("01-trace-bunny.png", "hero", "Üstünden çiz ve canlandır",
@@ -273,6 +319,8 @@ SHOTS["tr"] = [
      "Kalp, yıldız ve çiçek<br>damgalarını bas", "Okumak gerekmez, resimlere dokunmak yeter"),
     ("04-home.png", "hero", "Kendi videolarınla da",
      "Çektiğin videoların<br>üstüne çiz", "Tüm çalışmalar ana ekranda bekler"),
+    ("05-coloring.png", "tilt-right", "Boyama sayfaları",
+     "Bir dokunuşla<br>renkle dolsun", "En küçükler bile kolayca yapar"),
 ]
 SHOTS["ar"] = [
     ("01-trace-bunny.png", "hero", "تتبّع وحرّك",
@@ -283,6 +331,8 @@ SHOTS["ar"] = [
      "قلوب ونجوم وزهور<br>بلمسة واحدة", "لا حاجة إلى القراءة، يكفي لمس الصور"),
     ("04-home.png", "hero", "وفيديوهاتك أيضًا",
      "ارسم فوق<br>فيديو صوّرته", "كل الأعمال تنتظرك في الشاشة الرئيسية"),
+    ("05-coloring.png", "tilt-right", "صور للتلوين",
+     "لمسة واحدة<br>وتمتلئ بالألوان", "سهلة حتى لأصغر الأطفال"),
 ]
 
 CSS = """

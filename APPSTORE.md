@@ -46,6 +46,9 @@ https://m1zz.github.io/RotoscopeIPad/
 빈 종이 스케치북
 밑그림 없이 하얀 종이 한 장에 마음대로 그려요. 완성한 그림은 사진으로 저장돼요.
 
+색칠 놀이
+물감을 고르고 칸을 톡 누르면 색이 채워져요. 아주 어린 아이도 할 수 있는 그림 6장이 평생 이용권에 들어 있어요.
+
 도장과 색
 하트, 동그라미, 네모, 세모, 별, 꽃, 자동차, 새 도장을 콕 찍어 꾸며요. 도장 크기는 세 가지, 색은 열 가지, 붓 굵기도 세 가지예요. 지우개와 한 번에 지우기도 있어요.
 
@@ -105,6 +108,9 @@ Bring in a video you filmed, one from the Photos app, or a link to a video file,
 
 Blank sketchbook
 Skip the outlines and draw anything they like on a clean white page. The finished picture is saved as a photo.
+
+Coloring pages
+Pick a paint, tap a space and it fills with color. Six pictures simple enough for the littlest artists, included in the Lifetime Pass.
 
 Stamps and colors
 Decorate with heart, circle, square, triangle, star, flower, car and bird stamps. Pick from three stamp sizes, ten colors and three brush sizes. There's an eraser and a button that clears the whole page at once.
@@ -166,6 +172,9 @@ Palang Book: パラパラ漫画お絵かき
 白紙のスケッチブック
 下絵なしで、白い紙1枚に自由に描けます。できあがった絵は写真として保存されます。
 
+ぬりえ
+色を選んでマスをタップすると、色がつきます。小さなお子さまでも楽しめる絵が6枚、買い切りプランに入っています。
+
 スタンプと色
 ハート、まる、しかく、さんかく、星、花、車、鳥のスタンプをポンと押して飾れます。スタンプの大きさは3種類、色は10色、筆の太さも3種類。消しゴムと、ページをまとめて消す機能もあります。
 
@@ -225,6 +234,9 @@ Palang Book: 儿童翻页动画绘画
 
 空白画本
 不用底稿，在一张白纸上随意画。画好后会存成照片。
+
+涂色画
+选好颜料，点一下格子就能上色。6 张图画，很小的孩子也能玩，包含在终身解锁中。
 
 印章和颜色
 爱心、圆形、方形、三角形、星星、花朵、汽车、小鸟印章，轻轻一点就能盖上。印章有三种大小，颜色有十种，画笔粗细也有三种。还有橡皮擦和一键清空整页。
@@ -286,6 +298,9 @@ Palang Book: 小朋友的翻頁動畫
 空白畫本
 不用底圖，在一張白紙上自由地畫。畫好後會存成照片。
 
+著色畫
+選好顏料，點一下格子就能上色。6 張圖畫，年紀很小的孩子也能玩，包含在終身解鎖中。
+
 印章和顏色
 愛心、圓形、方形、三角形、星星、花朵、車子、小鳥印章，輕輕一點就能蓋上去。印章有三種大小、十種顏色，筆刷粗細也有三種。另外還有橡皮擦和一鍵清除整頁。
 
@@ -345,6 +360,9 @@ Abre un video que grabaste, uno de la app Fotos o el enlace de un archivo de vid
 
 Cuaderno en blanco
 Sin guía, dibuja libremente en una hoja blanca. El dibujo terminado se guarda como foto.
+
+Dibujos para colorear
+Elige una pintura, toca un espacio y se llena de color. Son 6 dibujos sencillos, ideales para los más pequeños, incluidos en el Acceso de por vida.
 
 Sellos y colores
 Decora con sellos de corazón, círculo, cuadrado, triángulo, estrella, flor, carro y pájaro. Hay tres tamaños de sello, diez colores y tres grosores de pincel. También tiene borrador y un botón para borrar toda la hoja de una vez.
@@ -406,6 +424,9 @@ Laden Sie ein selbst gedrehtes Video, ein Video aus der Fotos App oder den Link 
 Leeres Skizzenbuch
 Ganz ohne Vorlage frei auf ein weißes Blatt malen. Das fertige Bild wird als Foto gesichert.
 
+Ausmalbilder
+Farbe wählen, auf ein Feld tippen, und schon ist es ausgemalt. 6 einfache Bilder, auch für die Kleinsten, enthalten im lebenslangen Zugang.
+
 Stempel und Farben
 Herz, Kreis, Quadrat, Dreieck, Stern, Blume, Auto und Vogel lassen sich einfach aufstempeln. Es gibt drei Stempelgrößen, zehn Farben und drei Pinselstärken, dazu einen Radiergummi und eine Taste, die die ganze Seite auf einmal löscht.
 
@@ -465,6 +486,9 @@ Importez une vidéo que vous avez filmée, une vidéo de l'app Photos ou le lien
 
 Carnet vierge
 Sans modèle, votre enfant dessine librement sur une feuille blanche. Le dessin terminé est enregistré en photo.
+
+Coloriages
+Choisissez une couleur, touchez une zone et elle se remplit. 6 dessins tout simples, même pour les plus petits, inclus dans l'Accès à vie.
 
 Tampons et couleurs
 Cœur, rond, carré, triangle, étoile, fleur, voiture et oiseau : il suffit de toucher pour tamponner. Trois tailles de tampon, dix couleurs et trois épaisseurs de pinceau, avec une gomme et un bouton pour effacer toute la page d'un coup.
@@ -526,6 +550,9 @@ Abra um vídeo que você gravou, um vídeo do app Fotos ou o link de um arquivo 
 Caderno em branco
 Sem guia, a criança desenha livremente em uma folha branca. O desenho pronto é salvo como foto.
 
+Desenhos para colorir
+Escolha uma tinta, toque em um espaço e ele se enche de cor. São 6 desenhos simples, até para os bem pequenos, incluídos no Acesso vitalício.
+
 Carimbos e cores
 Coração, círculo, quadrado, triângulo, estrela, flor, carro e passarinho: é só tocar para carimbar. São três tamanhos de carimbo, dez cores e três espessuras de pincel, além de borracha e um botão que apaga a página inteira de uma vez.
 
@@ -585,6 +612,9 @@ Apri un video girato da te, uno dall'app Foto o il link a un file video e ricalc
 
 Album da disegno vuoto
 Senza guida, si disegna liberamente su un foglio bianco. Il disegno finito viene salvato come foto.
+
+Disegni da colorare
+Scegli un colore, tocca uno spazio e si riempie. 6 disegni semplici, adatti anche ai più piccoli, inclusi nell'Accesso a vita.
 
 Timbri e colori
 Cuore, cerchio, quadrato, triangolo, stella, fiore, auto e uccellino: basta un tocco per timbrare. Tre misure di timbro, dieci colori e tre spessori di pennello, con gomma e un pulsante per cancellare tutta la pagina in un colpo.
@@ -646,6 +676,9 @@ Bring in a video you filmed, one from the Photos app, or a link to a video file,
 Blank sketchbook
 Skip the outlines and draw anything they like on a clean white page. The finished picture is saved as a photo.
 
+Colouring pages
+Pick a paint, tap a space and it fills with colour. Six pictures simple enough for the littlest artists, included in the Lifetime Pass.
+
 Stamps and colours
 Decorate with heart, circle, square, triangle, star, flower, car and bird stamps. Pick from three stamp sizes, ten colours and three brush sizes. There's an eraser and a button that clears the whole page at once.
 
@@ -701,6 +734,8 @@ Palang Book: рисуем мультики
 Снимите видео, выберите ролик из приложения «Фото» или откройте ссылку на видеофайл — и обводите прямо по нему. Если скрыть фон, на белом листе будут по порядку проигрываться только те кадры, которые нарисовал ребёнок.
 Чистый альбом
 Без контуров: рисуйте что угодно на белом листе. Готовый рисунок сохраняется как фото.
+Раскраски
+Выберите краску, коснитесь участка, и он заполнится цветом. 6 простых картинок, с которыми справятся даже малыши, входят в «Пожизненный доступ».
 Штампы и цвета
 Украшайте штампами: сердце, круг, квадрат, треугольник, звезда, цветок, машинка и птичка. Три размера штампов, десять цветов и три толщины кисти. Есть ластик и кнопка, которая стирает всю страницу сразу.
 Запись голоса
@@ -752,6 +787,8 @@ Palang Book: วาดการ์ตูนเด็ก
 นำเข้าวิดีโอที่ถ่ายเอง วิดีโอจากแอปรูปภาพ หรือลิงก์ไปยังไฟล์วิดีโอ แล้ววาดตามเส้นทับลงไปได้เลย เมื่อซ่อนพื้นหลัง จะเล่นเฉพาะฉากที่ลูกวาดต่อกันไปบนกระดาษขาวสะอาด
 สมุดวาดเขียนเปล่า
 ไม่ต้องมีเส้นนำ วาดอะไรก็ได้ตามใจบนกระดาษขาวหนึ่งแผ่น ภาพที่วาดเสร็จจะบันทึกเป็นรูปถ่าย
+ภาพระบายสี
+เลือกสีแล้วแตะที่ช่อง สีก็จะเติมเต็มทันที มีภาพง่ายๆ 6 ภาพที่เด็กเล็กก็เล่นได้ รวมอยู่ในสิทธิ์ใช้งานตลอดชีพ
 ตราประทับและสี
 ตกแต่งด้วยตราประทับรูปหัวใจ วงกลม สี่เหลี่ยม สามเหลี่ยม ดาว ดอกไม้ รถ และนก เลือกขนาดตราประทับได้ 3 ขนาด สี 10 สี และขนาดพู่กัน 3 ขนาด มียางลบและปุ่มล้างทั้งหน้าในครั้งเดียว
 บันทึกเสียง
@@ -803,6 +840,8 @@ Vẽ lên video của riêng bạn
 Thêm video bạn tự quay, video trong ứng dụng Ảnh hoặc liên kết tới một tệp video, rồi vẽ theo ngay trên đó. Khi ẩn nền, chỉ những cảnh bé đã vẽ mới được phát lần lượt trên nền giấy trắng sạch.
 Sổ vẽ trống
 Không cần nét mẫu, bé tự do vẽ trên một trang giấy trắng. Tranh vẽ xong được lưu thành ảnh.
+Tranh tô màu
+Chọn màu, chạm vào một ô là màu phủ kín. 6 bức tranh đơn giản mà bé nhỏ cũng tô được, có trong Gói trọn đời.
 Con dấu và màu sắc
 Trang trí bằng con dấu hình trái tim, hình tròn, hình vuông, hình tam giác, ngôi sao, bông hoa, ô tô và chú chim. Có ba cỡ con dấu, mười màu và ba cỡ cọ. Có cả cục tẩy và nút xóa sạch cả trang cùng lúc.
 Ghi giọng nói
@@ -854,6 +893,8 @@ Kreslení přes vlastní videa
 Přidejte video, které jste natočili, video z aplikace Fotky nebo odkaz na videosoubor a obkreslujte přímo přes něj. Když pozadí skryjete, přehrají se jen scény, které dítě nakreslilo, jedna po druhé na čistě bílém papíru.
 Prázdný skicák
 Bez obrysů, volně na bílý papír. Hotový obrázek se uloží jako fotka.
+Omalovánky
+Vyberte barvu, klepněte na políčko a to se vybarví. 6 jednoduchých obrázků, které zvládnou i ti nejmenší, je součástí Doživotního přístupu.
 Razítka a barvy
 Ozdobte kresby razítky srdce, kruh, čtverec, trojúhelník, hvězda, květina, auto a ptáček. K dispozici jsou tři velikosti razítek, deset barev a tři tloušťky štětce. Najdete tu také gumu a tlačítko, které vymaže celou stránku najednou.
 Nahrávání hlasu
@@ -905,6 +946,8 @@ Tegn oven på dine egne videoer
 Hent en video, du selv har optaget, en fra appen Fotos eller et link til en videofil, og tegn direkte oven på den. Skjuler du baggrunden, afspilles kun de scener, barnet har tegnet, efter hinanden på rent hvidt papir.
 Tom skitsebog
 Uden skabeloner kan barnet tegne frit på et hvidt ark papir. Den færdige tegning gemmes som et foto.
+Malebilleder
+Vælg en farve, tryk på et felt, og det bliver farvet. 6 enkle billeder, som selv de mindste kan være med til, følger med i Livstidsadgang.
 Stempler og farver
 Pynt med stempler som hjerte, cirkel, firkant, trekant, stjerne, blomst, bil og fugl. Der er tre stempelstørrelser, ti farver og tre penselstørrelser. Der er også et viskelæder og en knap, der rydder hele siden på én gang.
 Optag en stemme
@@ -956,6 +999,8 @@ Palang Book: Παιδική ζωγραφική
 Φέρτε ένα βίντεο που τραβήξατε, ένα από την εφαρμογή Φωτογραφίες ή έναν σύνδεσμο προς αρχείο βίντεο και ζωγραφίστε κατευθείαν πάνω του. Αν κρύψετε το φόντο, παίζονται μόνο οι σκηνές που ζωγράφισε το παιδί, η μία μετά την άλλη, σε καθαρό λευκό χαρτί.
 Λευκό μπλοκ ζωγραφικής
 Χωρίς περιγράμματα, το παιδί ζωγραφίζει ελεύθερα σε ένα λευκό χαρτί. Η έτοιμη ζωγραφιά αποθηκεύεται ως φωτογραφία.
+Ζωγραφιές για χρωμάτισμα
+Διαλέξτε χρώμα, αγγίξτε ένα σημείο και γεμίζει. 6 απλές ζωγραφιές, κατάλληλες και για τα πιο μικρά παιδιά, περιλαμβάνονται στην Ισόβια πρόσβαση.
 Σφραγίδες και χρώματα
 Στολίστε με σφραγίδες καρδιάς, κύκλου, τετραγώνου, τριγώνου, αστεριού, λουλουδιού, αυτοκινήτου και πουλιού. Υπάρχουν τρία μεγέθη σφραγίδας, δέκα χρώματα και τρία πάχη πινέλου. Υπάρχουν ακόμη γόμα και ένα κουμπί που καθαρίζει όλη τη σελίδα με μία κίνηση.
 Εγγραφή φωνής
@@ -1007,6 +1052,8 @@ Piirrä omien videoidesi päälle
 Tuo itse kuvattu video, video Kuvat-apista tai linkki videotiedostoon ja jäljennä suoraan sen päälle. Kun piilotat taustan, vain lapsen piirtämät kohtaukset toistuvat peräkkäin puhtaalla valkoisella paperilla.
 Tyhjä luonnoskirja
 Ilman ääriviivoja voi piirtää vapaasti valkoiselle paperille. Valmis piirros tallentuu kuvana.
+Värityskuvat
+Valitse väri ja napauta aluetta, niin se täyttyy värillä. 6 helppoa kuvaa, jotka onnistuvat pienimmiltäkin, sisältyvät Elinikäiseen käyttöoikeuteen.
 Leimat ja värit
 Koristele leimoilla: sydän, ympyrä, neliö, kolmio, tähti, kukka, auto ja lintu. Leimoja on kolmea kokoa, värejä kymmenen ja siveltimiä kolmea paksuutta. Mukana ovat myös pyyhekumi ja painike, joka tyhjentää koko sivun kerralla.
 Äänen tallennus
@@ -1058,6 +1105,8 @@ Gambar di atas video Anda sendiri
 Masukkan video yang Anda rekam sendiri, video dari app Foto, atau tautan ke file video, lalu jiplak langsung di atasnya. Saat latar disembunyikan, hanya adegan yang digambar anak yang diputar berurutan di atas kertas putih bersih.
 Buku sketsa kosong
 Tanpa garis panduan, anak bebas menggambar di selembar kertas putih. Gambar yang selesai disimpan sebagai foto.
+Gambar mewarnai
+Pilih warna, ketuk satu bagian, dan warnanya langsung terisi. Ada 6 gambar sederhana yang cocok untuk si kecil, termasuk dalam Akses Seumur Hidup.
 Stempel dan warna
 Hias dengan stempel hati, lingkaran, persegi, segitiga, bintang, bunga, mobil, dan burung. Ada tiga ukuran stempel, sepuluh warna, dan tiga ukuran kuas. Tersedia juga penghapus dan tombol untuk membersihkan seluruh halaman sekaligus.
 Rekam suara
@@ -1109,6 +1158,8 @@ Tegn oppå dine egne videoer
 Hent inn en video du har tatt opp selv, en fra Bilder-appen eller en lenke til en videofil, og tegn rett oppå. Skjuler du bakgrunnen, spilles bare scenene barnet har tegnet av etter hverandre på rent hvitt papir.
 Tom skissebok
 Uten skisser kan barnet tegne fritt på et hvitt ark. Den ferdige tegningen lagres som et bilde.
+Fargeleggingsbilder
+Velg en farge, trykk på et felt, og det fylles med farge. 6 enkle bilder som selv de minste får til, er med i Livstidstilgang.
 Stempler og farger
 Pynt med stempler som hjerte, sirkel, firkant, trekant, stjerne, blomst, bil og fugl. Det er tre stempelstørrelser, ti farger og tre penselstørrelser. Det finnes også viskelær og en knapp som tømmer hele siden på én gang.
 Ta opp stemme
@@ -1160,6 +1211,8 @@ Teken over je eigen video’s
 Voeg een zelf opgenomen video toe, een video uit de Foto’s-app of een link naar een videobestand en trek er direct overheen. Verberg je de achtergrond, dan worden alleen de scènes die je kind tekende na elkaar afgespeeld op schoon wit papier.
 Leeg schetsboek
 Zonder voorbeelden tekent je kind vrij op een wit vel papier. De tekening wordt als foto bewaard.
+Kleurplaten
+Kies een kleur, tik op een vlak en het wordt ingekleurd. 6 eenvoudige platen die ook de allerkleinsten aankunnen, inbegrepen bij Levenslange toegang.
 Stempels en kleuren
 Versier met stempels van een hart, cirkel, vierkant, driehoek, ster, bloem, auto en vogel. Er zijn drie stempelformaten, tien kleuren en drie kwastdiktes. Ook zijn er een gum en een knop die de hele pagina in één keer wist.
 Stem opnemen
@@ -1211,6 +1264,8 @@ Rysuj po własnych filmach
 Dodaj własnoręcznie nagrany film, film z aplikacji Zdjęcia albo link do pliku wideo i obrysowuj prosto po nim. Gdy ukryjesz tło, odtwarzane są tylko sceny narysowane przez dziecko, jedna po drugiej, na czystej białej kartce.
 Pusty szkicownik
 Bez konturów dziecko rysuje swobodnie na białej kartce. Gotowy rysunek zapisuje się jako zdjęcie.
+Kolorowanki
+Wybierz farbę, dotknij pola, a wypełni się kolorem. 6 prostych obrazków, z którymi poradzą sobie nawet maluchy, znajdziesz w Dostępie na zawsze.
 Pieczątki i kolory
 Ozdabiaj pieczątkami: serce, kółko, kwadrat, trójkąt, gwiazdka, kwiatek, auto i ptaszek. Są trzy rozmiary pieczątek, dziesięć kolorów i trzy grubości pędzla. Jest też gumka i przycisk, który czyści całą stronę naraz.
 Nagrywanie głosu
@@ -1262,6 +1317,8 @@ Rita ovanpå dina egna videor
 Hämta in en video du spelat in själv, en från appen Bilder eller en länk till en videofil och rita av direkt ovanpå. Döljer du bakgrunden spelas bara de scener barnet ritat upp efter varandra på rent vitt papper.
 Tomt skissblock
 Utan förlagor ritar barnet fritt på ett vitt papper. Den färdiga teckningen sparas som en bild.
+Målarbilder
+Välj en färg, tryck på ett fält så fylls det med färg. 6 enkla bilder som även de allra minsta klarar ingår i Livstidsåtkomst.
 Stämplar och färger
 Dekorera med stämplar som hjärta, cirkel, fyrkant, triangel, stjärna, blomma, bil och fågel. Det finns tre stämpelstorlekar, tio färger och tre penselstorlekar. Det finns också suddgummi och en knapp som rensar hela sidan på en gång.
 Spela in röst
@@ -1313,6 +1370,8 @@ Kendi videolarınızın üzerine çizin
 Kendi çektiğiniz bir videoyu, Fotoğraflar uygulamasından bir videoyu veya bir video dosyasının bağlantısını getirin ve doğrudan üstünden çizin. Arka planı gizlerseniz yalnızca çocuğun çizdiği sahneler, temiz beyaz kâğıt üzerinde art arda oynatılır.
 Boş eskiz defteri
 Kılavuz olmadan beyaz bir kâğıda serbestçe çizilir. Biten resim fotoğraf olarak kaydedilir.
+Boyama sayfaları
+Bir renk seçin, bir alana dokunun, alan renkle dolsun. En küçüklerin bile yapabileceği 6 basit resim Ömür Boyu Erişim’e dâhildir.
 Damgalar ve renkler
 Kalp, daire, kare, üçgen, yıldız, çiçek, araba ve kuş damgalarıyla süsleyin. Üç damga boyutu, on renk ve üç fırça kalınlığı vardır. Ayrıca silgi ve tüm sayfayı tek seferde temizleyen bir düğme bulunur.
 Ses kaydı
@@ -1368,6 +1427,9 @@ Palang Book: رسم متحرك للأطفال
 
 دفتر رسم فارغ
 بلا خطوط جاهزة، يرسم طفلك بحرية على ورقة بيضاء. وتُحفظ الرسمة المكتملة كصورة.
+
+صور للتلوين
+اختر لونًا والمس مساحة فتمتلئ باللون. 6 صور بسيطة تناسب حتى أصغر الأطفال، ضمن الوصول الدائم.
 
 الأختام والألوان
 زيّن الرسمة بأختام القلب والدائرة والمربع والمثلث والنجمة والزهرة والسيارة والطائر. ثلاثة أحجام للأختام، وعشرة ألوان، وثلاثة أحجام للفرشاة، مع ممحاة وزر يمسح الصفحة كلها دفعة واحدة.

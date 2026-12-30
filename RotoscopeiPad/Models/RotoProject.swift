@@ -295,12 +295,15 @@ final class RotoProject: ObservableObject {
     @Published var trouble: Trouble?
 
     enum Trouble: Equatable {
+        case cameraDenied
         case microphoneDenied
         case photosDenied
         case saveFailed(String)
 
         var message: String {
             switch self {
+            case .cameraDenied:
+                return String(localized: "동영상을 찍으려면 설정에서 카메라를 허용해 주세요.")
             case .microphoneDenied:
                 return String(localized: "목소리를 녹음하려면 설정에서 마이크를 허용해 주세요.")
             case .photosDenied:
@@ -312,7 +315,7 @@ final class RotoProject: ObservableObject {
 
         /// Turned off in the system's Settings, so that's where the way out is.
         var isPermission: Bool {
-            self == .microphoneDenied || self == .photosDenied
+            self == .cameraDenied || self == .microphoneDenied || self == .photosDenied
         }
 
         init(savingFailed error: Error) {
@@ -328,6 +331,16 @@ final class RotoProject: ObservableObject {
     @Published var showVideoPicker = false
     @Published var showPhotoPicker = false
     @Published var showCameraPicker = false
+
+    /// Asks before the camera opens: without access it would only be a black screen.
+    func shootVideo() {
+        AVCaptureDevice.requestAccess(for: .video) { [weak self] granted in
+            DispatchQueue.main.async {
+                if granted { self?.showCameraPicker = true } else { self?.trouble = .cameraDenied }
+            }
+        }
+    }
+
     @Published var showLinkImport = false
     @Published var exportedFolderURL: URL?
     @Published var showExportDoneSheet = false

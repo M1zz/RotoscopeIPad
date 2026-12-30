@@ -19,7 +19,7 @@
     "stop": "Stop",
     "prev": "Pagina precedente",
     "next": "Pagina successiva",
-    "note": "Funziona come il flipbook su foglio bianco dell'app, a 8 pagine al secondo. Nell'app puoi anche ricalcare i disegni guida, aggiungere timbri, registrare la voce e salvare un video."
+    "note": "Le pagine scorrono a 8 al secondo, proprio come le animazioni nell'app. Nell'app puoi anche ricalcare i disegni guida, aggiungere timbri, registrare la voce e salvare un video."
   },
   "problem": {
     "title": "Un bel disegno merita di non restare fermo, vero?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Sui tuoi video o su un foglio bianco",
-      "text": "Apri un video girato da te o uno dall'app Foto e ricalca direttamente sopra. Nascondendo lo sfondo, scorrono solo le scene disegnate, una dopo l'altra su un foglio bianco. C'è anche il flipbook su foglio bianco, senza nessuna guida.\nTocca il microfono per registrare la voce di tuo figlio insieme all'animazione, poi salva il lavoro finito come video in Foto e condividilo con la famiglia.",
+      "text": "Apri un video girato da te o uno dall'app Foto e ricalca direttamente sopra. Nascondendo lo sfondo, scorrono solo le scene disegnate, una dopo l'altra su un foglio bianco. C'è anche un album da disegno vuoto per disegnare liberamente, senza nessuna guida.\nTocca il microfono per registrare la voce di tuo figlio insieme all'animazione, poi salva il lavoro finito come video in Foto e condividilo con la famiglia.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "A cosa servono i pulsanti",
     "rows": [
       ["Scheda arancione tratteggiata", "Inizia a ricalcare un disegno guida"],
-      ["Scheda grigia tratteggiata", "Flipbook su foglio bianco"],
+      ["Scheda grigia tratteggiata", "Album da disegno vuoto"],
       ["Fotocamera blu", "Disegna su un video che giri tu"],
       ["Video verde", "Apri un video dall'app Foto"],
       ["Link indaco", "Incolla il link a un file video"],
@@ -84,7 +84,6 @@
         "3 serie da ricalcare (palla, coniglietto, fiore)",
         "Fino a 3 lavori conservati",
         "1 video importato",
-        "Flipbook su foglio bianco fino a 10 pagine",
         "Registrazione della voce fino a 15 secondi",
         "Timbri, colori, pennelli e salvataggio in Foto"
       ]
@@ -93,7 +92,7 @@
       "name": "Accesso a vita",
       "items": [
         "Tutte le serie da ricalcare, comprese quelle future",
-        "Nessun limite a lavori, pagine, video e tempo di registrazione",
+        "Nessun limite a lavori, video e tempo di registrazione",
         "Niente scheda di Palang Book alla fine dei video salvati"
       ],
       "note": "Un solo acquisto, non un abbonamento. Con In famiglia funziona su tutti gli iPad di casa."

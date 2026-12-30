@@ -19,7 +19,7 @@
     "stop": "Stop",
     "prev": "Vorige pagina",
     "next": "Volgende pagina",
-    "note": "Dit werkt net als het lege flipboek in de app, met 8 pagina’s per seconde. In de app kun je ook voorbeelden overtrekken, stempels zetten, stemmen opnemen en alles als video bewaren."
+    "note": "De pagina’s slaan om met 8 per seconde, net als de animaties in de app. In de app kun je ook voorbeelden overtrekken, stempels zetten, stemmen opnemen en alles als video bewaren."
   },
   "problem": {
     "title": "Zonde als zo’n mooie tekening stil blijft staan, toch?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Over je eigen video’s, of op wit papier",
-      "text": "Voeg een zelf gefilmde video toe of een uit Foto’s en trek eroverheen. Verberg de achtergrond en alleen de getekende scènes spelen na elkaar af op wit papier. Er is ook een leeg flipboek helemaal zonder voorbeeld.\nTik op de microfoon om de stem van je kind erbij op te nemen en bewaar het resultaat als video in Foto’s, om met de familie te delen.",
+      "text": "Voeg een zelf gefilmde video toe of een uit Foto’s en trek eroverheen. Verberg de achtergrond en alleen de getekende scènes spelen na elkaar af op wit papier. Er is ook een leeg schetsboek om vrij in te tekenen, helemaal zonder voorbeeld.\nTik op de microfoon om de stem van je kind erbij op te nemen en bewaar het resultaat als video in Foto’s, om met de familie te delen.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Wat de knoppen doen",
     "rows": [
       ["Kaart met oranje stippellijn", "Begin met overtrekken"],
-      ["Kaart met grijze stippellijn", "Leeg flipboek"],
+      ["Kaart met grijze stippellijn", "Leeg schetsboek"],
       ["Blauwe camera", "Teken over een video die je opneemt"],
       ["Groene video", "Voeg een video uit Foto’s toe"],
       ["Indigo link", "Plak een link naar een videobestand"],
@@ -84,7 +84,6 @@
         "3 overtreksets (bal, konijn, bloem)",
         "3 kunstwerken bewaren",
         "1 video toevoegen",
-        "Lege flipboeken tot 10 pagina’s",
         "Stem opnemen tot 15 seconden",
         "Stempels, kleuren, kwasten en bewaren in Foto’s"
       ]
@@ -93,7 +92,7 @@
       "name": "Levenslange toegang",
       "items": [
         "Alle overtreksets, ook toekomstige",
-        "Geen limiet op kunstwerken, pagina’s, video’s of opnametijd",
+        "Geen limiet op kunstwerken, video’s of opnametijd",
         "Geen Palang Book-kaart aan het eind van bewaarde video’s"
       ],
       "note": "Eenmalige aankoop, geen abonnement. Werkt met Delen met gezin op elke iPad in het gezin."

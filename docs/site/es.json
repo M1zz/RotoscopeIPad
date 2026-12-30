@@ -19,7 +19,7 @@
     "stop": "Detener",
     "prev": "Hoja anterior",
     "next": "Hoja siguiente",
-    "note": "Funciona como el libro animado en blanco de la app, a 8 hojas por segundo. En la app también puedes calcar guías, poner sellos, grabar voces y guardar un video."
+    "note": "Las hojas pasan a 8 por segundo, igual que las animaciones de la app. En la app también puedes calcar guías, poner sellos, grabar voces y guardar un video."
   },
   "problem": {
     "title": "¿No es una pena que un dibujo tan bonito se quede quieto?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Sobre tus propios videos o en hojas en blanco",
-      "text": "Abre un video que grabaste o uno de la app Fotos y calca encima. Si ocultas el fondo, solo se reproducen las escenas que se dibujaron, una tras otra, sobre papel blanco. También hay un libro animado en blanco, sin guía.\nToca el micrófono para grabar la voz de tu peque junto con la animación, y guarda la obra terminada como video en Fotos para compartirla con la familia.",
+      "text": "Abre un video que grabaste o uno de la app Fotos y calca encima. Si ocultas el fondo, solo se reproducen las escenas que se dibujaron, una tras otra, sobre papel blanco. También hay un cuaderno en blanco para dibujar libremente, sin guía.\nToca el micrófono para grabar la voz de tu peque junto con la animación, y guarda la obra terminada como video en Fotos para compartirla con la familia.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Para qué sirve cada botón",
     "rows": [
       ["Tarjeta naranja punteada", "Empezar un set para calcar"],
-      ["Tarjeta gris punteada", "Libro animado en blanco"],
+      ["Tarjeta gris punteada", "Cuaderno en blanco"],
       ["Cámara azul", "Dibujar sobre un video que grabes"],
       ["Video verde", "Abrir un video de Fotos"],
       ["Enlace índigo", "Pegar el enlace de un archivo de video"],
@@ -84,7 +84,6 @@
         "3 sets para calcar (pelota, conejo y flor)",
         "Guarda 3 obras",
         "Abre 1 video",
-        "Libros animados en blanco de hasta 10 hojas",
         "Grabación de voz de hasta 15 segundos",
         "Sellos, colores, pinceles y guardar en Fotos"
       ]
@@ -93,7 +92,7 @@
       "name": "Acceso de por vida",
       "items": [
         "Todos los sets para calcar, incluidos los que vengan",
-        "Obras, hojas, videos y tiempo de grabación sin límite",
+        "Obras, videos y tiempo de grabación sin límite",
         "Sin la tarjeta de Palang Book al final de los videos"
       ],
       "note": "Un solo pago, no una suscripción. Funciona con Compartir en familia en todos los iPad de la casa."

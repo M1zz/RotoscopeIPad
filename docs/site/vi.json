@@ -19,7 +19,7 @@
     "stop": "Dừng",
     "prev": "Trang trước",
     "next": "Trang sau",
-    "note": "Cách này giống flipbook trắng trong ứng dụng, chạy 8 trang mỗi giây. Trong ứng dụng, bé còn có thể vẽ theo nét mẫu, đóng con dấu, ghi giọng nói và lưu thành video."
+    "note": "Các trang lật 8 trang mỗi giây, giống như hoạt hình trong ứng dụng. Trong ứng dụng, bé còn có thể vẽ theo nét mẫu, đóng con dấu, ghi giọng nói và lưu thành video."
   },
   "problem": {
     "title": "Bức tranh đẹp thế mà cứ đứng yên thì tiếc lắm, phải không?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Trên video của bạn hoặc trên giấy trắng",
-      "text": "Thêm video bạn tự quay hoặc video trong Ảnh rồi vẽ theo ngay trên đó. Khi ẩn nền, chỉ những cảnh đã vẽ được phát lần lượt trên giấy trắng. Còn có flipbook trắng hoàn toàn không có nét mẫu.\nChạm micrô để ghi giọng của bé đi kèm, rồi lưu tác phẩm thành video vào Ảnh để khoe với cả nhà.",
+      "text": "Thêm video bạn tự quay hoặc video trong Ảnh rồi vẽ theo ngay trên đó. Khi ẩn nền, chỉ những cảnh đã vẽ được phát lần lượt trên giấy trắng. Còn có sổ vẽ trống để bé vẽ tự do, hoàn toàn không có nét mẫu.\nChạm micrô để ghi giọng của bé đi kèm, rồi lưu tác phẩm thành video vào Ảnh để khoe với cả nhà.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Các nút dùng để làm gì",
     "rows": [
       ["Thẻ viền đứt nét màu cam", "Bắt đầu vẽ theo nét"],
-      ["Thẻ viền đứt nét màu xám", "Flipbook trắng"],
+      ["Thẻ viền đứt nét màu xám", "Sổ vẽ trống"],
       ["Camera xanh dương", "Vẽ lên video bạn tự quay"],
       ["Video xanh lá", "Thêm video từ Ảnh"],
       ["Liên kết màu chàm", "Dán liên kết tới tệp video"],
@@ -84,7 +84,6 @@
         "3 bộ vẽ theo nét (quả bóng, chú thỏ, bông hoa)",
         "Lưu giữ 3 tác phẩm",
         "Thêm 1 video",
-        "Flipbook trắng tối đa 10 trang",
         "Ghi giọng nói tối đa 15 giây",
         "Con dấu, màu, cọ và lưu vào Ảnh"
       ]
@@ -93,7 +92,7 @@
       "name": "Gói trọn đời",
       "items": [
         "Mọi bộ vẽ theo nét, kể cả các bộ sắp ra mắt",
-        "Không giới hạn tác phẩm, số trang, video và thời gian ghi âm",
+        "Không giới hạn tác phẩm, video và thời gian ghi âm",
         "Bỏ thẻ Palang Book ở cuối video đã lưu"
       ],
       "note": "Mua một lần, không phải gói đăng ký. Dùng được trên mọi iPad trong nhà qua Chia sẻ trong gia đình."

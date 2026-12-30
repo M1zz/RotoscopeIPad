@@ -19,7 +19,7 @@
     "stop": "Zastavit",
     "prev": "Předchozí stránka",
     "next": "Další stránka",
-    "note": "Funguje to stejně jako prázdný flipbook v aplikaci, 8 stránek za sekundu. V aplikaci můžete navíc obkreslovat obrysy, přidávat razítka, nahrávat hlas a ukládat video."
+    "note": "Stránky se střídají rychlostí 8 za sekundu, stejně jako animace v aplikaci. V aplikaci můžete navíc obkreslovat obrysy, přidávat razítka, nahrávat hlas a ukládat video."
   },
   "problem": {
     "title": "Škoda, aby povedená kresba jen tak stála, ne?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Na vlastní videa i na prázdný papír",
-      "text": "Přidejte video, které jste natočili, nebo video z Fotek a obkreslujte přímo přes něj. Když skryjete pozadí, přehrají se jen nakreslené scény, jedna po druhé na bílém papíru. Je tu i prázdný flipbook úplně bez obrysů.\nKlepnutím na mikrofon nahrajete k animaci hlas dítěte a hotové dílo uložíte do Fotek jako video, které můžete poslat rodině.",
+      "text": "Přidejte video, které jste natočili, nebo video z Fotek a obkreslujte přímo přes něj. Když skryjete pozadí, přehrají se jen nakreslené scény, jedna po druhé na bílém papíru. Je tu i prázdný skicák na volné kreslení, úplně bez obrysů.\nKlepnutím na mikrofon nahrajete k animaci hlas dítěte a hotové dílo uložíte do Fotek jako video, které můžete poslat rodině.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Co dělají tlačítka",
     "rows": [
       ["Oranžová čárkovaná karta", "Začít obkreslovat"],
-      ["Šedá čárkovaná karta", "Prázdný flipbook"],
+      ["Šedá čárkovaná karta", "Prázdný skicák"],
       ["Modrá kamera", "Kreslit přes video, které natočíte"],
       ["Zelené video", "Přidat video z Fotek"],
       ["Indigový odkaz", "Vložit odkaz na videosoubor"],
@@ -84,7 +84,6 @@
         "3 sady k obkreslování (míč, zajíček, květina)",
         "Uložení 3 děl",
         "Přidání 1 videa",
-        "Prázdné flipbooky až na 10 stránek",
         "Nahrávání hlasu až 15 sekund",
         "Razítka, barvy, štětce a ukládání do Fotek"
       ]
@@ -93,7 +92,7 @@
       "name": "Doživotní přístup",
       "items": [
         "Všechny sady k obkreslování včetně budoucích",
-        "Bez omezení počtu děl, stránek, videí i délky nahrávání",
+        "Bez omezení počtu děl, videí i délky nahrávání",
         "Bez karty Palang Book na konci uložených videí"
       ],
       "note": "Jednorázový nákup, žádné předplatné. Díky Sdílení v rodině funguje na všech iPadech v rodině."
