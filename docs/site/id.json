@@ -19,7 +19,7 @@
     "stop": "Berhenti",
     "prev": "Halaman sebelumnya",
     "next": "Halaman berikutnya",
-    "note": "Cara kerjanya sama seperti flipbook kosong di app, 8 halaman per detik. Di app, anak juga bisa menjiplak garis panduan, menambah stempel, merekam suara, dan menyimpan hasilnya sebagai video."
+    "note": "Halaman berganti 8 kali per detik, sama seperti animasi di app. Di app, anak juga bisa menjiplak garis panduan, menambah stempel, merekam suara, dan menyimpan hasilnya sebagai video."
   },
   "problem": {
     "title": "Sayang, kan, kalau gambar sebagus itu cuma diam?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Di atas video sendiri, atau di kertas kosong",
-      "text": "Masukkan video yang Anda rekam sendiri atau video dari app Foto, lalu jiplak di atasnya. Sembunyikan latarnya, dan hanya adegan yang digambar yang diputar berurutan di atas kertas putih. Ada juga flipbook kosong tanpa garis panduan sama sekali.\nKetuk mikrofon untuk ikut merekam suara si kecil, lalu simpan karyanya sebagai video di app Foto untuk dibagikan ke keluarga.",
+      "text": "Masukkan video yang Anda rekam sendiri atau video dari app Foto, lalu jiplak di atasnya. Sembunyikan latarnya, dan hanya adegan yang digambar yang diputar berurutan di atas kertas putih. Ada juga buku sketsa kosong untuk menggambar bebas, tanpa garis panduan sama sekali.\nKetuk mikrofon untuk ikut merekam suara si kecil, lalu simpan karyanya sebagai video di app Foto untuk dibagikan ke keluarga.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Fungsi tiap tombol",
     "rows": [
       ["Kartu putus-putus oranye", "Mulai menjiplak"],
-      ["Kartu putus-putus abu-abu", "Flipbook kosong"],
+      ["Kartu putus-putus abu-abu", "Buku sketsa kosong"],
       ["Kamera biru", "Gambar di atas video yang Anda rekam"],
       ["Video hijau", "Masukkan video dari app Foto"],
       ["Tautan indigo", "Tempel tautan ke file video"],
@@ -84,7 +84,6 @@
         "3 set jiplakan (bola, kelinci, bunga)",
         "Simpan 3 karya",
         "Masukkan 1 video",
-        "Flipbook kosong hingga 10 halaman",
         "Rekam suara hingga 15 detik",
         "Stempel, warna, kuas, dan simpan ke Foto"
       ]
@@ -93,7 +92,7 @@
       "name": "Akses Seumur Hidup",
       "items": [
         "Semua set jiplakan, termasuk yang akan datang",
-        "Karya, halaman, video, dan waktu rekam tanpa batas",
+        "Karya, video, dan waktu rekam tanpa batas",
         "Tanpa kartu Palang Book di akhir video yang disimpan"
       ],
       "note": "Sekali beli, bukan langganan. Lewat Berbagi Keluarga, bisa dipakai di semua iPad keluarga."

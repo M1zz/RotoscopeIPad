@@ -1,7 +1,7 @@
-// 팔랑북 웹 데모: 앱의 '빈 종이 플립북' 을 브라우저에서 그대로 해 본다.
+// 팔랑북 웹 데모: 여러 장을 그려 넘기는 플립북을 브라우저에서 해 본다.
 // 규칙은 앱과 같다 — 종이 4:3 (RotoProject.blankCanvasSize), 재생 8장/초 (blankFPS),
 // 앞 장이 흐리게 비친다 (showOnionSkin), 붓 굵기 M = 종이 폭의 0.016, 색은 앱 팔레트,
-// 무료 빈 종이 플립북은 10장까지 (freeLimits.blankPage).
+// 데모는 10장까지다.
 (() => {
   const root = document.getElementById("demo");
   if (!root) return;

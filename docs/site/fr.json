@@ -19,7 +19,7 @@
     "stop": "Arrêter",
     "prev": "Page précédente",
     "next": "Page suivante",
-    "note": "C’est le même principe que le folioscope vierge de l’app, à 8 pages par seconde. Dans l’app, on peut aussi décalquer des modèles, tamponner, enregistrer sa voix et sauvegarder une vidéo."
+    "note": "Les pages défilent à 8 par seconde, comme les animations de l’app. Dans l’app, on peut aussi décalquer des modèles, tamponner, enregistrer sa voix et sauvegarder une vidéo."
   },
   "problem": {
     "title": "Dommage qu’un si joli dessin reste immobile, non ?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Sur vos propres vidéos, ou sur une page blanche",
-      "text": "Importez une vidéo que vous avez filmée ou une vidéo de l’app Photos, et décalquez par-dessus. En masquant le fond, seules les scènes dessinées s’enchaînent sur une feuille blanche. Il existe aussi un folioscope vierge, sans aucun modèle.\nTouchez le micro pour enregistrer la voix de votre enfant avec l’animation, puis enregistrez l’œuvre terminée en vidéo dans Photos pour la partager en famille.",
+      "text": "Importez une vidéo que vous avez filmée ou une vidéo de l’app Photos, et décalquez par-dessus. En masquant le fond, seules les scènes dessinées s’enchaînent sur une feuille blanche. Il existe aussi un carnet vierge pour dessiner librement, sans aucun modèle.\nTouchez le micro pour enregistrer la voix de votre enfant avec l’animation, puis enregistrez l’œuvre terminée en vidéo dans Photos pour la partager en famille.",
       "shot": "04-home"
     }
   ],
@@ -68,7 +68,7 @@
       ],
       [
         "Carte grise en pointillés",
-        "Folioscope vierge"
+        "Carnet vierge"
       ],
       [
         "Caméra bleue",
@@ -117,7 +117,6 @@
         "3 modèles à décalquer (balle, lapin, fleur)",
         "3 œuvres conservées",
         "1 vidéo importée",
-        "Folioscopes vierges jusqu’à 10 pages",
         "Enregistrement vocal jusqu’à 15 secondes",
         "Tampons, couleurs, pinceaux et enregistrement dans Photos"
       ]
@@ -126,7 +125,7 @@
       "name": "Accès à vie",
       "items": [
         "Tous les modèles à décalquer, y compris les prochains",
-        "Œuvres, pages, vidéos et temps d’enregistrement illimités",
+        "Œuvres, vidéos et temps d’enregistrement illimités",
         "Plus de carte Palang Book à la fin des vidéos"
       ],
       "note": "Un achat unique, pas un abonnement. Compatible avec le Partage familial, sur tous les iPad de la famille."

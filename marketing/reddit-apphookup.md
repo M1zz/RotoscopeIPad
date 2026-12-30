@@ -38,12 +38,12 @@ Purchases and settings only open after an adult answers a quick question.
 **Also included**
 
 Trace over your own videos from the camera, Photos or a video link.
-Blank flipbooks, stamps, and voice recording while the animation loops.
+A blank sketchbook, stamps, and voice recording while the animation loops.
 Saves to Photos as a video. Finger or Apple Pencil.
 
 **Free vs Lifetime Pass**
 
-Free: 3 tracing sets, 3 saved artworks, 1 video import, blank flipbooks up to 10 pages and 15 seconds of voice.
-Lifetime Pass: every tracing set (including future ones), unlimited artworks, videos, pages and recording time, and no Palang Book card at the end of saved videos.
+Free: 3 tracing sets, 3 saved artworks, 1 video import and 15 seconds of voice.
+Lifetime Pass: every tracing set (including future ones), unlimited artworks, videos and recording time, and no Palang Book card at the end of saved videos.
 
 If your kid is around 2 to 4, I'd love to hear what they got stuck on. Happy to answer anything in the comments.

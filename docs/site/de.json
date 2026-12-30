@@ -19,7 +19,7 @@
     "stop": "Stopp",
     "prev": "Vorige Seite",
     "next": "Nächste Seite",
-    "note": "Das funktioniert wie das leere Daumenkino in der App, mit 8 Seiten pro Sekunde. In der App kann Ihr Kind außerdem Vorlagen nachzeichnen, stempeln, seine Stimme aufnehmen und ein Video sichern."
+    "note": "Die Seiten blättern mit 8 Bildern pro Sekunde, genau wie die Animationen in der App. In der App kann Ihr Kind außerdem Vorlagen nachzeichnen, stempeln, seine Stimme aufnehmen und ein Video sichern."
   },
   "problem": {
     "title": "Schade, wenn ein tolles Bild einfach stillsteht, oder?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Über eigene Videos oder auf leerem Papier",
-      "text": "Laden Sie ein selbst gedrehtes Video oder eines aus der Fotos App und zeichnen Sie darüber. Wird der Hintergrund ausgeblendet, laufen nur die bemalten Szenen nacheinander auf weißem Papier ab. Außerdem gibt es ein leeres Daumenkino ganz ohne Vorlage.\nEin Tipp aufs Mikrofon, und die Stimme Ihres Kindes wird mit aufgenommen. Das fertige Werk sichern Sie als Video in Fotos und teilen es mit der Familie.",
+      "text": "Laden Sie ein selbst gedrehtes Video oder eines aus der Fotos App und zeichnen Sie darüber. Wird der Hintergrund ausgeblendet, laufen nur die bemalten Szenen nacheinander auf weißem Papier ab. Außerdem gibt es ein leeres Skizzenbuch zum freien Malen, ganz ohne Vorlage.\nEin Tipp aufs Mikrofon, und die Stimme Ihres Kindes wird mit aufgenommen. Das fertige Werk sichern Sie als Video in Fotos und teilen es mit der Familie.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Was die Tasten bewirken",
     "rows": [
       ["Orange gepunktete Karte", "Vorlage nachzeichnen"],
-      ["Grau gepunktete Karte", "Leeres Daumenkino"],
+      ["Grau gepunktete Karte", "Leeres Skizzenbuch"],
       ["Blaue Kamera", "Über ein selbst gedrehtes Video malen"],
       ["Grünes Video", "Video aus Fotos laden"],
       ["Indigoblauer Link", "Link zu einer Videodatei einfügen"],
@@ -84,7 +84,6 @@
         "3 Vorlagen (Ball, Hase, Blume)",
         "3 gespeicherte Werke",
         "1 Video laden",
-        "Leere Daumenkinos mit bis zu 10 Seiten",
         "Sprachaufnahme bis 15 Sekunden",
         "Stempel, Farben, Pinsel und Sichern in Fotos"
       ]
@@ -93,7 +92,7 @@
       "name": "Lebenslanger Zugang",
       "items": [
         "Alle Vorlagen, auch künftige",
-        "Unbegrenzt Werke, Seiten, Videos und Aufnahmezeit",
+        "Unbegrenzt Werke, Videos und Aufnahmezeit",
         "Keine Palang Book Karte am Ende gesicherter Videos"
       ],
       "note": "Einmal kaufen, kein Abo. Mit Familienfreigabe auf jedem iPad der Familie."
