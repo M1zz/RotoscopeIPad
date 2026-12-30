@@ -226,6 +226,7 @@ extension DrawingModelTests {
         XCTAssertEqual(RotoProject.Trouble(savingFailed: Exporter.ExportError.photosAccessDenied), .photosDenied)
         XCTAssertTrue(RotoProject.Trouble.photosDenied.isPermission)
         XCTAssertTrue(RotoProject.Trouble.microphoneDenied.isPermission)
+        XCTAssertTrue(RotoProject.Trouble.cameraDenied.isPermission)
 
         let other = RotoProject.Trouble(savingFailed: Exporter.ExportError.encodeFailed)
         XCTAssertFalse(other.isPermission)

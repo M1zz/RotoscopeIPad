@@ -230,7 +230,7 @@ struct HomeView: View {
         HStack(spacing: m.gap) {
             if CameraVideoPicker.isAvailable {
                 videoPill("camera.fill", label: "동영상 찍기") {
-                    startVideo { project.showCameraPicker = true }
+                    startVideo { project.shootVideo() }
                 }
             }
             videoPill("video.fill", label: "사진에서 동영상 가져오기") {
