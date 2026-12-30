@@ -88,6 +88,8 @@ struct HomeView: View {
         }
         // Room for the settings gear (top right) so it never sits on a card.
         .padding(.top, 64)
+        // 피사계 심도: 창이 뜬 동안 홈이 뒤로 물러난다.
+        .leeoDepth(lock != nil || project.showLinkImport)
         .onAppear(perform: reload)
         .onReceive(NotificationCenter.default.publisher(for: RotoProject.projectsDidChange)) { _ in
             reload()

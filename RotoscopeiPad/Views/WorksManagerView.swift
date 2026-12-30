@@ -37,6 +37,8 @@ struct WorksManagerView: View {
                     }
                     .padding(16)
                 }
+                // 물러나기: 정리하고 나면 남은 작품 전체를 한 번 보여 준다.
+                .leeoPullOut(trigger: works.count)
             }
         }
         .navigationTitle(place == .shelf ? Text("작품 정리") : Text("휴지통"))
