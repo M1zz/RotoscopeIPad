@@ -55,6 +55,12 @@ final class RegressionTests: XCTestCase {
         XCTAssertFalse(app.otherElements["coloringPage"].waitForExistence(timeout: 3))
         XCTAssertTrue(app.buttons["닫기"].exists)
         keep(app, "coloring-locked")
+        // 안내 문장과 번호판이 밀어 올리지 않아도 한 화면에 다 보인다.
+        let screen = app.windows.firstMatch.frame
+        XCTAssertTrue(screen.contains(app.staticTexts["보호자 확인: 아래 문제의 답을 눌러 주세요."].frame))
+        for key in ["1", "5", "0", "한 칸 지우기", "확인"] {
+            XCTAssertTrue(screen.contains(app.buttons[key].firstMatch.frame), "\(key) 단추가 화면 밖으로 나갔다")
+        }
     }
 
     /// 물고기의 여덟 칸을 톡톡 다 칠하면 다음 그림으로 가는 화살표가 나온다.
@@ -136,6 +142,22 @@ final class RegressionTests: XCTestCase {
         camera.tap()
         sleep(5)
         XCTAssertEqual(app.state, .runningForeground, "동영상 찍기를 누르니 앱이 죽었다")
+    }
+
+    /// 카메라를 허용하면 촬영 화면이 홈을 덮고, 못 쓴다는 안내는 뜨지 않는다.
+    func testAllowedCameraOpens() throws {
+        XCUIApplication().resetAuthorizationStatus(for: .camera)
+        let app = openHome(pass: true)
+        let camera = app.buttons["동영상 찍기"]
+        try XCTSkipUnless(camera.exists, "동영상을 찍을 수 없는 기기")
+        camera.tap()
+        let allow = springboard.alerts.firstMatch.buttons.matching(NSPredicate(format: "label IN {'허용', 'Allow', 'OK', '확인'}")).firstMatch
+        XCTAssertTrue(allow.waitForExistence(timeout: 10), "카메라 권한 창이 안 떴다")
+        allow.tap()
+        XCTAssertTrue(camera.waitForNonExistence(timeout: 10) || !camera.isHittable, "허용했는데 촬영 화면이 안 열렸다")
+        XCTAssertFalse(app.alerts["어른에게 보여 주세요"].exists, "허용했는데 못 쓴다고 안내한다")
+        XCTAssertEqual(app.state, .runningForeground)
+        keep(app, "camera")
     }
 
     /// 도구 막대의 단추가 하나도 화면 밖으로 나가지 않는다.

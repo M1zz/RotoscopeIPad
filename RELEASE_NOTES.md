@@ -1,5 +1,182 @@
 # 팔랑북 릴리즈 노트
 
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+톡톡 눌러 칠하는 색칠 놀이가 평생 이용권에 들어왔어요
+따라 그리기 10세트의 그림을 모두 새로 그렸어요
+동영상 찍기가 더 안정적이에요
+아이폰에서 어른 확인 화면이 더 잘 보여요
+
+### App Store (English)
+
+Tap-to-fill coloring, in the Lifetime Pass
+New drawings in all 10 tracing sets
+Shooting a video is more reliable
+The grown-up check is clearer on iPhone
+
+### App Store (Japanese, ja)
+
+タップでぬれるぬりえが買い切りプランに登場
+なぞり描き10セットの絵を描き直しました
+動画の撮影がより安定しました
+iPhoneで保護者の確認が見やすくなりました
+
+### App Store (Chinese Simplified, zh-Hans)
+
+终身解锁新增点一点就上色的涂色画
+10 套描画底稿全部重新绘制
+拍摄视频更稳定
+iPhone 上的家长验证更清楚
+
+### App Store (Chinese Traditional, zh-Hant)
+
+終身解鎖新增點一點就上色的著色畫
+10 組描圖底稿全部重新繪製
+拍攝影片更穩定
+iPhone 上的家長驗證更清楚
+
+### App Store (Spanish, es-MX)
+
+Colorea con un toque en Acceso de por vida
+Dibujos nuevos en los 10 sets para calcar
+Grabar videos es más confiable
+Verificación para adultos más clara
+
+### App Store (German, de-DE)
+
+Ausmalbilder im lebenslangen Zugang
+Alle 10 Vorlagen neu gezeichnet
+Videos aufnehmen läuft zuverlässiger
+Elternkontrolle auf dem iPhone klarer
+
+### App Store (French, fr-FR)
+
+Des coloriages inclus dans l’Accès à vie
+Les 10 modèles à décalquer redessinés
+Filmer une vidéo est plus fiable
+Vérification parentale plus lisible
+
+### App Store (Portuguese, pt-BR)
+
+Desenhos para colorir no Acesso vitalício
+Os 10 conjuntos têm desenhos novos
+Gravar vídeos ficou mais confiável
+Verificação dos pais mais clara no iPhone
+
+### App Store (Italian, it)
+
+Disegni da colorare nell'Accesso a vita
+Nuovi disegni in tutte le 10 serie
+Girare un video è più affidabile
+Verifica per adulti più chiara su iPhone
+
+### App Store (en-GB)
+
+Tap-to-fill colouring, in the Lifetime Pass
+New drawings in all 10 tracing sets
+Shooting a video is more reliable
+The grown-up check is clearer on iPhone
+
+### App Store (Russian, ru)
+
+Раскраски в пожизненном доступе
+Новые рисунки во всех 10 наборах
+Съёмка видео стала надёжнее
+Проверка для взрослых стала понятнее
+
+### App Store (Thai, th)
+
+ภาพระบายสีแค่แตะ ในสิทธิ์ใช้งานตลอดชีพ
+วาดภาพใหม่ครบทั้ง 10 ชุดวาดตามเส้น
+ถ่ายวิดีโอได้เสถียรขึ้น
+หน้ายืนยันผู้ปกครองบน iPhone ชัดขึ้น
+
+### App Store (Vietnamese, vi)
+
+Tranh tô màu chỉ cần chạm trong Gói trọn đời
+Vẽ mới toàn bộ 10 bộ vẽ theo nét
+Quay video ổn định hơn
+Màn hình xác nhận người lớn dễ đọc hơn
+
+### App Store (Czech, cs)
+
+Omalovánky v Doživotním přístupu
+Nové kresby ve všech 10 sadách
+Natáčení videa je spolehlivější
+Ověření pro dospělé je na iPhonu čitelnější
+
+### App Store (Danish, da)
+
+Malebilleder i Livstidsadgang
+Nye tegninger i alle 10 tegn efter-sæt
+Det er mere stabilt at optage video
+Voksentjekket er tydeligere på iPhone
+
+### App Store (Greek, el)
+
+Ζωγραφιές για χρωμάτισμα με ένα άγγιγμα
+Νέα σχέδια και στα 10 σετ περιγραμμάτων
+Πιο αξιόπιστη λήψη βίντεο
+Πιο ευανάγνωστη επιβεβαίωση ενηλίκου
+
+### App Store (Finnish, fi)
+
+Värityskuvat Elinikäisessä käyttöoikeudessa
+Kaikissa 10 jäljennyssarjassa uudet kuvat
+Videon kuvaaminen toimii varmemmin
+Aikuisen varmistus näkyy selkeämmin
+
+### App Store (Indonesian, id)
+
+Gambar mewarnai di Akses Seumur Hidup
+Gambar baru di semua 10 set jiplakan
+Merekam video kini lebih stabil
+Verifikasi orang dewasa lebih jelas
+
+### App Store (Norwegian, nb)
+
+Fargeleggingsbilder i Livstidstilgang
+Nye tegninger i alle 10 tegn etter-sett
+Videoopptak er mer stabilt
+Voksensjekken er tydeligere på iPhone
+
+### App Store (Dutch, nl-NL)
+
+Kleurplaten bij Levenslange toegang
+Nieuwe tekeningen in alle 10 overtreksets
+Video’s opnemen gaat betrouwbaarder
+Controle voor volwassenen is duidelijker
+
+### App Store (Polish, pl)
+
+Kolorowanki w Dostępie na zawsze
+Nowe rysunki we wszystkich 10 zestawach
+Nagrywanie filmów działa stabilniej
+Czytelniejsza weryfikacja dorosłego
+
+### App Store (Swedish, sv)
+
+Målarbilder i Livstidsåtkomst
+Nya teckningar i alla 10 rita av-set
+Det är stabilare att filma
+Vuxenkontrollen är tydligare på iPhone
+
+### App Store (Turkish, tr)
+
+Ömür Boyu Erişim’de boyama sayfaları
+10 çizim setinin tüm resimleri yenilendi
+Video çekmek artık daha kararlı
+Yetişkin kontrolü iPhone’da daha okunaklı
+
+### App Store (Arabic, ar-SA)
+
+صور تلوين بلمسة واحدة في الوصول الدائم
+رسومات جديدة في مجموعات التتبّع العشر
+تصوير الفيديو أصبح أكثر ثباتًا
+تأكيد ولي الأمر أوضح على iPhone
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)

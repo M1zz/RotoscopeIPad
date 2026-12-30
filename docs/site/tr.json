@@ -19,7 +19,7 @@
     "stop": "Durdur",
     "prev": "Önceki sayfa",
     "next": "Sonraki sayfa",
-    "note": "Bu, uygulamadaki boş flipbook gibi saniyede 8 sayfa çalışır. Uygulamada ayrıca kılavuzların üstünden çizebilir, damga ekleyebilir, ses kaydedebilir ve hepsini video olarak saklayabilirsiniz."
+    "note": "Sayfalar, uygulamadaki animasyonlar gibi saniyede 8 kez değişir. Uygulamada ayrıca kılavuzların üstünden çizebilir, damga ekleyebilir, ses kaydedebilir ve hepsini video olarak saklayabilirsiniz."
   },
   "problem": {
     "title": "Bu güzel çizimin öylece durması yazık olmaz mı?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Kendi videolarınızın üstüne ya da boş kâğıda",
-      "text": "Kendi çektiğiniz bir videoyu veya Fotoğraflar'dan bir videoyu getirip üstünden çizin. Arka planı gizleyince yalnızca çizilen sahneler beyaz kâğıt üzerinde art arda oynatılır. Hiç kılavuz olmayan boş bir flipbook da var.\nMikrofona dokunup çocuğunuzun sesini de kaydedin, bitmiş eseri video olarak Fotoğraflar'a kaydedip ailenizle paylaşın.",
+      "text": "Kendi çektiğiniz bir videoyu veya Fotoğraflar'dan bir videoyu getirip üstünden çizin. Arka planı gizleyince yalnızca çizilen sahneler beyaz kâğıt üzerinde art arda oynatılır. Hiç kılavuz olmadan özgürce çizmek için boş bir eskiz defteri de var.\nMikrofona dokunup çocuğunuzun sesini de kaydedin, bitmiş eseri video olarak Fotoğraflar'a kaydedip ailenizle paylaşın.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Düğmeler ne işe yarar",
     "rows": [
       ["Turuncu kesik çizgili kart", "Üzerinden çizmeye başla"],
-      ["Gri kesik çizgili kart", "Boş flipbook"],
+      ["Gri kesik çizgili kart", "Boş eskiz defteri"],
       ["Mavi kamera", "Video çek, üstüne çiz"],
       ["Yeşil video", "Fotoğraflar'dan video getir"],
       ["Çivit mavisi bağlantı", "Bir video dosyasının bağlantısını yapıştır"],
@@ -84,7 +84,6 @@
         "3 üzerinden çizme seti (top, tavşan, çiçek)",
         "3 çalışma saklama",
         "1 video getirme",
-        "10 sayfaya kadar boş flipbook",
         "15 saniyeye kadar ses kaydı",
         "Damgalar, renkler, fırçalar ve Fotoğraflar'a kaydetme"
       ]
@@ -93,7 +92,7 @@
       "name": "Ömür Boyu Erişim",
       "items": [
         "Gelecekte çıkacaklar dâhil tüm üzerinden çizme setleri",
-        "Çalışma, sayfa, video ve kayıt süresinde sınır yok",
+        "Çalışma, video ve kayıt süresinde sınır yok",
         "Kaydedilen videoların sonunda Palang Book kartı yok"
       ],
       "note": "Abonelik değil, tek seferlik satın alma. Aile Paylaşımı ile ailedeki her iPad'de çalışır."

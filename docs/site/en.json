@@ -19,7 +19,7 @@
     "stop": "Stop",
     "prev": "Previous page",
     "next": "Next page",
-    "note": "This works like the app's blank-paper flipbook, at 8 pages a second. In the app you can also trace guides, add stamps, record voices and save a video."
+    "note": "Pages flip at 8 a second, just like animations in the app. In the app you can also trace guides, add stamps, record voices and save a video."
   },
   "problem": {
     "title": "Shame for a great drawing to stay still, isn't it?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Over your own videos, or on blank paper",
-      "text": "Bring in a video you shot or one from Photos and trace over it. Hide the background and only the scenes you drew play back, one after another on white paper. There's also a blank-paper flipbook with no guide at all.\nTap the mic to record your child's voice along with it, then save the finished piece to Photos as a video to share with family.",
+      "text": "Bring in a video you shot or one from Photos and trace over it. Hide the background and only the scenes you drew play back, one after another on white paper. There's also a blank sketchbook page for drawing freely, with no guide at all.\nTap the mic to record your child's voice along with it, then save the finished piece to Photos as a video to share with family.",
       "shot": "04-home"
     }
   ],
@@ -68,7 +68,7 @@
       ],
       [
         "Gray dotted card",
-        "Blank-paper flipbook"
+        "Blank sketchbook"
       ],
       [
         "Blue camera",
@@ -117,7 +117,6 @@
         "3 trace-along sets (ball, bunny, flower)",
         "Keep 3 works",
         "Bring in 1 video",
-        "Blank flipbooks up to 10 pages",
         "Voice recording up to 15 seconds",
         "Stamps, colors, brushes and saving to Photos"
       ]
@@ -126,7 +125,7 @@
       "name": "Lifetime Pass",
       "items": [
         "Every trace-along set, including future ones",
-        "No limits on works, pages, videos or recording time",
+        "No limits on works, videos or recording time",
         "No Palang Book card at the end of saved videos"
       ],
       "note": "A one-time purchase, not a subscription. Works with Family Sharing on every family iPad."

@@ -19,7 +19,7 @@
     "stop": "Stoppa",
     "prev": "Föregående sida",
     "next": "Nästa sida",
-    "note": "Det fungerar som appens tomma flipbook, med 8 sidor i sekunden. I appen kan barnet också rita av förlagor, stämpla, spela in röster och spara alltihop som video."
+    "note": "Sidorna bläddras med 8 i sekunden, precis som animationerna i appen. I appen kan barnet också rita av förlagor, stämpla, spela in röster och spara alltihop som video."
   },
   "problem": {
     "title": "Synd att en fin teckning bara ska stå still, eller hur?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Ovanpå egna videor, eller på tomt papper",
-      "text": "Hämta in en video du spelat in själv eller en från Bilder och rita av ovanpå. Dölj bakgrunden så spelas bara de ritade scenerna upp efter varandra på vitt papper. Det finns också en tom flipbook helt utan förlaga.\nTryck på mikrofonen för att spela in barnets röst till animationen, och spara sedan verket som video i Bilder för att dela med familjen.",
+      "text": "Hämta in en video du spelat in själv eller en från Bilder och rita av ovanpå. Dölj bakgrunden så spelas bara de ritade scenerna upp efter varandra på vitt papper. Det finns också ett tomt skissblock att rita fritt i, helt utan förlaga.\nTryck på mikrofonen för att spela in barnets röst till animationen, och spara sedan verket som video i Bilder för att dela med familjen.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Vad knapparna gör",
     "rows": [
       ["Orange streckat kort", "Börja rita av"],
-      ["Grått streckat kort", "Tom flipbook"],
+      ["Grått streckat kort", "Tomt skissblock"],
       ["Blå kamera", "Rita ovanpå en video du spelar in"],
       ["Grön video", "Hämta in en video från Bilder"],
       ["Indigo länk", "Klistra in en länk till en videofil"],
@@ -84,7 +84,6 @@
         "3 rita av-set (boll, kanin, blomma)",
         "Spara 3 verk",
         "Hämta in 1 video",
-        "Tomma flipbooks på upp till 10 sidor",
         "Röstinspelning i upp till 15 sekunder",
         "Stämplar, färger, penslar och sparande i Bilder"
       ]
@@ -93,7 +92,7 @@
       "name": "Livstidsåtkomst",
       "items": [
         "Alla rita av-set, även kommande",
-        "Inga gränser för verk, sidor, videor eller inspelningstid",
+        "Inga gränser för verk, videor eller inspelningstid",
         "Inget Palang Book-kort i slutet av sparade videor"
       ],
       "note": "Ett engångsköp, ingen prenumeration. Med Familjedelning fungerar det på alla familjens iPads."

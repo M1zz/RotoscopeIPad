@@ -33,7 +33,9 @@ DOCS=$(xcrun simctl get_app_container $U $APP data)/Documents/Projects
 xcrun simctl status_bar $U override --time 9:41 --batteryState charged --batteryLevel 100 \
   --wifiMode active --wifiBars 3 --cellularMode active --cellularBars 4
 
-SCENES=(01-trace-bunny:bunny 02-trace-rocket:rocket 03-stamps-fish:fish 04-home:home)
+SCENES=(01-trace-bunny:bunny 02-trace-rocket:rocket 03-stamps-fish:fish 04-home:home 05-coloring:coloring)
+# 색칠 화면: 반쯤 칠한 물고기 (ColoringShelf 가 저장하는 JSON 그대로, 자리마다 물감 번호)
+COLORED="<$(printf %s '{"fish":[1,4,4,0,1,0,null,null,null],"butterfly":[5,5,4,4,1,1,3,1,null],"flower":[2,2,2,5,5,5,5,5,5,1,null]}' | xxd -p | tr -d '\n')>"
 project_dir() { python3 -c "import uuid;print(str(uuid.uuid5(uuid.NAMESPACE_URL,'palangbook-sample-$1')).upper())"; }
 wait_s() { until false; do sleep $1; break; done; }
 
@@ -41,7 +43,9 @@ for scene in $SCENES; do
   name=${scene%%:*}; work=${scene##*:}
   xcrun simctl terminate $U $APP 2>/dev/null || true
   if [[ $work == home ]]; then
-    xcrun simctl launch $U $APP -LeeoSaleOff YES -ScreenshotHome >/dev/null
+    xcrun simctl launch $U $APP -LeeoSaleOff YES -ScreenshotHome -coloringPages "$COLORED" >/dev/null
+  elif [[ $work == coloring ]]; then
+    xcrun simctl launch $U $APP -LeeoSaleOff YES -ScreenshotHome -ScreenshotColoring fish -coloringPages "$COLORED" >/dev/null
   else
     touch $DOCS/$(project_dir $work)/project.json
     xcrun simctl launch $U $APP -LeeoSaleOff YES >/dev/null

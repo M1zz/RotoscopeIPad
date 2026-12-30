@@ -68,7 +68,16 @@ struct ParentGateView: View {
     @State private var shake = 0
 
     var body: some View {
-        VStack(spacing: 28) {
+        // Scrolls only when it has to: in a fixed height, an iPhone squeezed
+        // the instruction to one line and cut off its end.
+        ScrollView {
+            question
+        }
+        .scrollBounceBehavior(.basedOnSize)
+    }
+
+    private var question: some View {
+        VStack(spacing: 24) {
             ZStack(alignment: .bottomTrailing) {
                 Image(systemName: icon)
                     .font(.system(size: 72))
@@ -81,13 +90,14 @@ struct ParentGateView: View {
                     .padding(12)
                     .background(Circle().fill(Stage.stage))
             }
-            .padding(.top, 40)
+            .padding(.top, 16)
 
             VStack(spacing: 8) {
                 Text("어른에게 보여 주세요")
                     .font(.title2.bold())
                 Text("보호자 확인: 아래 문제의 답을 눌러 주세요.")
                     .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
             }
 
             HStack(spacing: 16) {
@@ -103,7 +113,6 @@ struct ParentGateView: View {
             keypad
                 // A number pad is laid out 1 2 3 in every language.
                 .environment(\.layoutDirection, .leftToRight)
-            Spacer(minLength: 0)
         }
         .padding(24)
         .frame(maxWidth: .infinity)
@@ -319,6 +328,16 @@ enum Screenshot {
         ProcessInfo.processInfo.arguments.contains("-ScreenshotSettings")
         #else
         false
+        #endif
+    }
+
+    /// `-ScreenshotColoring fish` opens that coloring page straight away.
+    static var coloring: ColoringPicture? {
+        #if DEBUG
+        let id = UserDefaults.standard.string(forKey: "ScreenshotColoring")
+        return ColoringPicture.all.first { $0.id == id }
+        #else
+        nil
         #endif
     }
 }

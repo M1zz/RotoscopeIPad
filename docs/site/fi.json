@@ -19,7 +19,7 @@
     "stop": "Pysäytä",
     "prev": "Edellinen sivu",
     "next": "Seuraava sivu",
-    "note": "Tämä toimii kuten apin tyhjä peukalokino, 8 sivua sekunnissa. Apissa voi lisäksi jäljentää ääriviivoja, lisätä leimoja, äänittää ja tallentaa valmiin työn videona."
+    "note": "Sivut vaihtuvat 8 sivun sekuntivauhtia, aivan kuten apin animaatioissa. Apissa voi lisäksi jäljentää ääriviivoja, lisätä leimoja, äänittää ja tallentaa valmiin työn videona."
   },
   "problem": {
     "title": "Eikö olisi sääli, jos hieno piirros jäisi paikalleen?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Omien videoiden päälle tai tyhjälle paperille",
-      "text": "Tuo itse kuvaamasi video tai video Kuvat-apista ja jäljennä sen päälle. Kun piilotat taustan, vain piirretyt kohtaukset toistuvat peräkkäin valkoisella paperilla. Mukana on myös tyhjä peukalokino kokonaan ilman ääriviivoja.\nNapauta mikrofonia, niin lapsen ääni tallentuu mukaan. Valmiin teoksen voi tallentaa videona Kuviin ja jakaa perheelle.",
+      "text": "Tuo itse kuvaamasi video tai video Kuvat-apista ja jäljennä sen päälle. Kun piilotat taustan, vain piirretyt kohtaukset toistuvat peräkkäin valkoisella paperilla. Mukana on myös tyhjä luonnoskirja vapaaseen piirtämiseen, kokonaan ilman ääriviivoja.\nNapauta mikrofonia, niin lapsen ääni tallentuu mukaan. Valmiin teoksen voi tallentaa videona Kuviin ja jakaa perheelle.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Mitä painikkeet tekevät",
     "rows": [
       ["Oranssi katkoviivakortti", "Aloita jäljentäminen"],
-      ["Harmaa katkoviivakortti", "Tyhjä peukalokino"],
+      ["Harmaa katkoviivakortti", "Tyhjä luonnoskirja"],
       ["Sininen kamera", "Piirrä itse kuvaamasi videon päälle"],
       ["Vihreä video", "Tuo video Kuvat-apista"],
       ["Indigonsininen linkki", "Liitä linkki videotiedostoon"],
@@ -84,7 +84,6 @@
         "3 jäljennyssarjaa (pallo, pupu, kukka)",
         "3 teosta tallessa",
         "1 tuotu video",
-        "Tyhjät peukalokinot enintään 10 sivua",
         "Äänitys enintään 15 sekuntia",
         "Leimat, värit, siveltimet ja tallennus Kuviin"
       ]
@@ -93,7 +92,7 @@
       "name": "Elinikäinen käyttöoikeus",
       "items": [
         "Kaikki jäljennyssarjat, myös tulevat",
-        "Ei rajoja teoksille, sivuille, videoille eikä äänitysajalle",
+        "Ei rajoja teoksille, videoille eikä äänitysajalle",
         "Ei Palang Book -korttia tallennettujen videoiden lopussa"
       ],
       "note": "Kertaostos, ei tilaus. Perhejaon ansiosta se toimii jokaisella perheen iPadilla."

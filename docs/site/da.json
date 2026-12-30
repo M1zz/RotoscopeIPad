@@ -19,7 +19,7 @@
     "stop": "Stop",
     "prev": "Forrige side",
     "next": "Næste side",
-    "note": "Det virker ligesom appens tomme flipbog, med 8 sider i sekundet. I appen kan man også tegne efter skabeloner, sætte stempler, optage stemmer og gemme en video."
+    "note": "Siderne bladrer med 8 i sekundet, ligesom animationerne i appen. I appen kan man også tegne efter skabeloner, sætte stempler, optage stemmer og gemme en video."
   },
   "problem": {
     "title": "Synd at en god tegning bare skal stå stille, ikke?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Oven på dine egne videoer eller på hvidt papir",
-      "text": "Hent en video, du selv har optaget, eller en fra Fotos, og tegn direkte oven på den. Skjuler du baggrunden, afspilles kun de tegnede scener efter hinanden på hvidt papir. Der er også en tom flipbog helt uden skabelon.\nTryk på mikrofonen for at optage barnets stemme til, og gem det færdige værk som video i Fotos, så resten af familien kan se det.",
+      "text": "Hent en video, du selv har optaget, eller en fra Fotos, og tegn direkte oven på den. Skjuler du baggrunden, afspilles kun de tegnede scener efter hinanden på hvidt papir. Der er også en tom skitsebog til at tegne frit i, helt uden skabelon.\nTryk på mikrofonen for at optage barnets stemme til, og gem det færdige værk som video i Fotos, så resten af familien kan se det.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Hvad knapperne gør",
     "rows": [
       ["Orange stiplet kort", "Start et tegn efter-sæt"],
-      ["Gråt stiplet kort", "Tom flipbog"],
+      ["Gråt stiplet kort", "Tom skitsebog"],
       ["Blåt kamera", "Tegn oven på en video, du optager"],
       ["Grøn video", "Hent en video fra Fotos"],
       ["Indigo link", "Indsæt et link til en videofil"],
@@ -84,7 +84,6 @@
         "3 tegn efter-sæt (bold, kanin, blomst)",
         "Gem 3 værker",
         "Hent 1 video",
-        "Tomme flipbøger på op til 10 sider",
         "Stemmeoptagelse på op til 15 sekunder",
         "Stempler, farver, pensler og gem i Fotos"
       ]
@@ -93,7 +92,7 @@
       "name": "Livstidsadgang",
       "items": [
         "Alle tegn efter-sæt, også dem der kommer",
-        "Ingen grænser for værker, sider, videoer og optagetid",
+        "Ingen grænser for værker, videoer og optagetid",
         "Intet Palang Book-kort til sidst i gemte videoer"
       ],
       "note": "Et engangskøb, ikke et abonnement. Virker med Familiedeling på alle familiens iPads."

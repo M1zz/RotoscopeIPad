@@ -19,7 +19,7 @@
     "stop": "Zatrzymaj",
     "prev": "Poprzednia strona",
     "next": "Następna strona",
-    "note": "Działa to jak pusty flipbook w aplikacji, 8 stron na sekundę. W aplikacji można też obrysowywać kontury, dodawać pieczątki, nagrywać głos i zapisać całość jako film."
+    "note": "Strony zmieniają się 8 razy na sekundę, tak jak animacje w aplikacji. W aplikacji można też obrysowywać kontury, dodawać pieczątki, nagrywać głos i zapisać całość jako film."
   },
   "problem": {
     "title": "Szkoda, żeby taki piękny rysunek tylko stał w miejscu, prawda?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Na własnych filmach albo na pustej kartce",
-      "text": "Dodaj film nagrany samodzielnie albo z aplikacji Zdjęcia i rysuj po nim. Gdy ukryjesz tło, odtwarzane są tylko narysowane sceny, jedna po drugiej, na białej kartce. Jest też pusty flipbook zupełnie bez konturów.\nDotknij mikrofonu, by nagrać przy tym głos dziecka, a gotowe dzieło zapisz jako film w Zdjęciach i pokaż rodzinie.",
+      "text": "Dodaj film nagrany samodzielnie albo z aplikacji Zdjęcia i rysuj po nim. Gdy ukryjesz tło, odtwarzane są tylko narysowane sceny, jedna po drugiej, na białej kartce. Jest też pusty szkicownik do swobodnego rysowania, zupełnie bez konturów.\nDotknij mikrofonu, by nagrać przy tym głos dziecka, a gotowe dzieło zapisz jako film w Zdjęciach i pokaż rodzinie.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "Do czego służą przyciski",
     "rows": [
       ["Pomarańczowa przerywana karta", "Zacznij obrysowywanie"],
-      ["Szara przerywana karta", "Pusty flipbook"],
+      ["Szara przerywana karta", "Pusty szkicownik"],
       ["Niebieski aparat", "Rysuj po nagranym przez siebie filmie"],
       ["Zielony film", "Dodaj film z aplikacji Zdjęcia"],
       ["Granatowy link", "Wklej link do pliku wideo"],
@@ -84,7 +84,6 @@
         "3 zestawy do obrysowania (piłka, króliczek, kwiat)",
         "3 zapisane prace",
         "1 dodany film",
-        "Puste flipbooki do 10 stron",
         "Nagrywanie głosu do 15 sekund",
         "Pieczątki, kolory, pędzle i zapis w Zdjęciach"
       ]
@@ -93,7 +92,7 @@
       "name": "Dostęp na zawsze",
       "items": [
         "Wszystkie zestawy do obrysowania, także przyszłe",
-        "Bez limitu prac, stron, filmów i czasu nagrywania",
+        "Bez limitu prac, filmów i czasu nagrywania",
         "Bez karty Palang Book na końcu zapisanych filmów"
       ],
       "note": "Jednorazowy zakup, nie subskrypcja. Dzięki Rodzinie działa na każdym iPadzie w rodzinie."

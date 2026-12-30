@@ -19,7 +19,7 @@
     "stop": "Parar",
     "prev": "Página anterior",
     "next": "Próxima página",
-    "note": "Funciona como o flipbook em branco do app, a 8 páginas por segundo. No app também dá para decalcar guias, colocar carimbos, gravar a voz e salvar um vídeo."
+    "note": "As páginas passam a 8 por segundo, igual às animações do app. No app também dá para decalcar guias, colocar carimbos, gravar a voz e salvar um vídeo."
   },
   "problem": {
     "title": "Não é uma pena um desenho tão lindo ficar parado?",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Sobre seus próprios vídeos ou no papel em branco",
-      "text": "Abra um vídeo que você gravou ou um do app Fotos e decalque por cima. Escondendo o fundo, só as cenas desenhadas aparecem, uma depois da outra, sobre o papel branco. Também tem um flipbook em branco, sem guia nenhum.\nToque no microfone para gravar a voz da criança junto, e salve a obra pronta como vídeo no Fotos para compartilhar com a família.",
+      "text": "Abra um vídeo que você gravou ou um do app Fotos e decalque por cima. Escondendo o fundo, só as cenas desenhadas aparecem, uma depois da outra, sobre o papel branco. Também tem um caderno em branco para desenhar à vontade, sem guia nenhum.\nToque no microfone para gravar a voz da criança junto, e salve a obra pronta como vídeo no Fotos para compartilhar com a família.",
       "shot": "04-home"
     }
   ],
@@ -63,7 +63,7 @@
     "title": "O que cada botão faz",
     "rows": [
       ["Cartão laranja pontilhado", "Começar um conjunto para decalcar"],
-      ["Cartão cinza pontilhado", "Flipbook em branco"],
+      ["Cartão cinza pontilhado", "Caderno em branco"],
       ["Câmera azul", "Desenhar sobre um vídeo que você gravar"],
       ["Vídeo verde", "Abrir um vídeo do Fotos"],
       ["Link anil", "Colar o link de um arquivo de vídeo"],
@@ -84,7 +84,6 @@
         "3 conjuntos para decalcar (bola, coelho e flor)",
         "Guarde 3 obras",
         "Abra 1 vídeo",
-        "Flipbooks em branco de até 10 páginas",
         "Gravação de voz de até 15 segundos",
         "Carimbos, cores, pincéis e salvar no Fotos"
       ]
@@ -93,7 +92,7 @@
       "name": "Acesso vitalício",
       "items": [
         "Todos os conjuntos para decalcar, inclusive os que vierem",
-        "Obras, páginas, vídeos e tempo de gravação sem limite",
+        "Obras, vídeos e tempo de gravação sem limite",
         "Sem o cartão do Palang Book no fim dos vídeos salvos"
       ],
       "note": "Pagamento único, não é assinatura. Funciona com o Compartilhamento Familiar em todos os iPads da família."
