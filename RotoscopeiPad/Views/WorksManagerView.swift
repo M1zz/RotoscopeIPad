@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// Settings ▸ 작품 정리 and 휴지통: a grown-up picks many works at once.
 ///
@@ -55,6 +56,7 @@ struct WorksManagerView: View {
                     if place == .trash {
                         Button { done { RotoProject.restoreFromTrash($0) } } label: {
                             Label("작품 \(selected.count)개 되살리기", systemImage: "arrow.uturn.backward")
+                                .leeoRolling(selected.count)
                                 .font(.headline)
                                 .frame(maxWidth: .infinity)
                                 .padding(.vertical, 8)
@@ -66,6 +68,7 @@ struct WorksManagerView: View {
                         if place == .shelf { done { RotoProject.moveToTrash($0) } } else { confirmDelete = true }
                     } label: {
                         Label("작품 \(selected.count)개 지우기", systemImage: "trash")
+                            .leeoRolling(selected.count)
                             .font(.headline)
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 8)
