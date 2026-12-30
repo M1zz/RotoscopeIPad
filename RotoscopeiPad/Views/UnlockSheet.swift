@@ -280,6 +280,7 @@ private struct PurchaseView: View {
                 .foregroundStyle(.white)
             }
             .disabled(store.purchasingProductID != nil)
+            .leeoShake(trigger: store.lastError, when: showError && store.lastError != nil)
 
             if familyShareable {
                 Label("가족 공유로 온 가족 기기에서 함께 써요", systemImage: "person.3.fill")

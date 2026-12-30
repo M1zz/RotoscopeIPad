@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// Settings ▸ 그리기 ▸ 도장 고르기: a grown-up picks which stamps the kid
 /// sees, up to `StampShape.limit`, from shapes, animals and things.
@@ -30,7 +31,7 @@ struct StampPickerView: View {
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
                 Text(verbatim: ltrIsolated("\(picked.count) / \(StampShape.limit)"))
-                    .monospacedDigit()
+                    .leeoRolling(picked.count)
                     .foregroundStyle(isFull ? .orange : .secondary)
             }
         }

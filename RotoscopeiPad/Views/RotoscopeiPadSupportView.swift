@@ -115,6 +115,7 @@ struct RotoscopeiPadSupportView: View {
             NavigationLink { StampPickerView() } label: {
                 LabeledContent {
                     Text(verbatim: "\(StampShape.chosen(stampIDs).count)")
+                        .leeoRolling(stampIDs)
                 } label: {
                     Label("도장 고르기", systemImage: "star.square.on.square")
                 }
@@ -122,6 +123,7 @@ struct RotoscopeiPadSupportView: View {
             NavigationLink { PicturesView() } label: {
                 LabeledContent {
                     Text(verbatim: "\(pictureCount)")
+                        .leeoRolling(pictureCount)
                 } label: {
                     Label("그림 넣기", systemImage: "photo.on.rectangle.angled")
                 }
@@ -140,6 +142,7 @@ struct RotoscopeiPadSupportView: View {
             NavigationLink { WorksManagerView() } label: {
                 LabeledContent {
                     Text(verbatim: "\(workCount)")
+                        .leeoRolling(workCount)
                 } label: {
                     Label("작품 정리", systemImage: "square.grid.2x2")
                 }
@@ -147,6 +150,7 @@ struct RotoscopeiPadSupportView: View {
             NavigationLink { WorksManagerView(place: .trash) } label: {
                 LabeledContent {
                     Text(verbatim: "\(trashCount)")
+                        .leeoRolling(trashCount)
                 } label: {
                     Label("휴지통", systemImage: "trash")
                 }

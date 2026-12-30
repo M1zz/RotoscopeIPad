@@ -441,8 +441,7 @@ struct ContentView: View {
     private var clearAskOverlay: some View {
         if askClear {
             ZStack {
-                Color.black.opacity(0.6)
-                    .ignoresSafeArea()
+                LeeoScrim(dim: 0.6)
                     .onTapGesture { withAnimation(.snappy) { askClear = false } }
                 VStack(spacing: 32) {
                     Image(systemName: "trash.fill")
@@ -704,7 +703,7 @@ struct ContentView: View {
     private var exportOverlay: some View {
         if project.isExporting {
             ZStack {
-                Color.black.opacity(0.45).ignoresSafeArea()
+                LeeoScrim(dim: 0.45)
                 VStack(spacing: 24) {
                     Image(systemName: "film")
                         .font(.system(size: 64))

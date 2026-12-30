@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 #if DEBUG
 import YouTubeKit
 #endif
@@ -34,6 +35,7 @@ struct VideoLinkImportSheet: View {
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
                 .disabled(isLoading)
+                .leeoShake(trigger: errorText, when: errorText != nil)
 
             HStack(spacing: 16) {
                 Button {
