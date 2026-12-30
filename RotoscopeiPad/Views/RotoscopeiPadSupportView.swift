@@ -45,6 +45,8 @@ struct RotoscopeiPadSupportView: View {
                 worksSection
                 supportSection
             }
+            // 피사계 심도: 평생 이용권 창이 뜬 동안 설정이 뒤로 물러난다.
+            .leeoDepth(showUnlock)
             .navigationTitle("설정")
             .onReceive(NotificationCenter.default.publisher(for: RotoProject.projectsDidChange)) { _ in
                 workCount = RotoProject.listProjects().count
