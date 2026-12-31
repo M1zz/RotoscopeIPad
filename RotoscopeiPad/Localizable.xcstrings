@@ -6601,6 +6601,12 @@
               }
             }
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "따라 그리기 %lld세트 전부, 앞으로 나올 세트도"
+          }
         }
       }
     },
@@ -7042,6 +7048,12 @@
                 }
               }
             }
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "따라 그리기 %lld세트는 무료, 나머지는 이용권으로 열려요."
           }
         }
       }
@@ -9122,6 +9134,12 @@
               }
             }
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "무료로는 목소리를 %lld초까지 녹음할 수 있어요."
+          }
         }
       }
     },
@@ -9564,6 +9582,12 @@
               }
             }
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "무료로는 빈 종이 플립북을 %lld장까지 그릴 수 있어요."
+          }
         }
       }
     },
@@ -10005,6 +10029,12 @@
                 }
               }
             }
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "무료로는 작품을 %lld개까지 보관할 수 있어요."
           }
         }
       }
@@ -16941,6 +16971,12 @@
               }
             }
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작품 %lld개 지우기"
+          }
         }
       }
     },
@@ -17317,6 +17353,12 @@
                 }
               }
             }
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작품 %lld개를 지울까요?"
           }
         }
       }
@@ -19700,6 +19742,12 @@
                 }
               }
             }
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "준비 완료! 장면이 %lld개 있어요. 그림을 그려보세요 🎨"
           }
         }
       }
@@ -26417,6 +26465,12 @@
                 }
               }
             }
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작품 %lld개 되살리기"
           }
         }
       }
