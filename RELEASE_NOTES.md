@@ -8,6 +8,7 @@
 따라 그리기 10세트의 그림을 모두 새로 그렸어요
 동영상 찍기가 더 안정적이에요
 아이폰에서 어른 확인 화면이 더 잘 보여요
+작품이 다 차면 무료로 이어 가는 길을 알려 드려요
 
 ### App Store (English)
 
@@ -15,6 +16,7 @@ Tap-to-fill coloring, in the Lifetime Pass
 New drawings in all 10 tracing sets
 Shooting a video is more reliable
 The grown-up check is clearer on iPhone
+Shelf full? See how to keep going for free
 
 ### App Store (Japanese, ja)
 
@@ -78,6 +80,7 @@ Tap-to-fill colouring, in the Lifetime Pass
 New drawings in all 10 tracing sets
 Shooting a video is more reliable
 The grown-up check is clearer on iPhone
+Shelf full? See how to keep going for free
 
 ### App Store (Russian, ru)
 
